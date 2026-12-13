@@ -116,6 +116,12 @@
       state.profile = savedProfile;
     }
     updateProfileButtons();
+
+    const urlPaper = new URLSearchParams(window.location.search).get("paper");
+    if (urlPaper && ["Ⅱ-1", "Ⅱ-2", "Ⅲ", "必須Ⅰ"].includes(urlPaper)) {
+      state.paper = urlPaper;
+      el.paperFilter.value = urlPaper;
+    }
   }
 
   function updateProfileButtons() {
