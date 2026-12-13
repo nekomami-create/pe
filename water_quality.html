@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>水道法 水質基準クイズ（全52項目・令和8年4月施行対応）</title>
+  <link rel="stylesheet" href="styles.css?v=20261213c">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">付録 水質基準</div>
+        <div>
+          <h1>水道法 水質基準クイズ（全52項目）</h1>
+          <p class="subtitle">水質基準に関する省令（令和8年4月1日 PFOS・PFOA 基準化施行版：健康32項目＋生活上支障20項目）</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-ghost">🗂 単語カードへ</a>
+        <a href="guide.html" class="btn btn-ghost">📝 論文構成・骨子DB</a>
+        <button id="wqThemeToggleBtn" class="btn btn-ghost" type="button" title="ライト/ダーク切替">🌙 テーマ</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container guide-container">
+    <!-- Mastery Progress -->
+    <section class="progress-panel card-surface" aria-label="水質基準の習得状況">
+      <div class="progress-stats">
+        <div class="stat-item"><span class="dot dot-mastered"></span>正解済み: <strong id="wqCountMastered">0</strong></div>
+        <div class="stat-item"><span class="dot dot-weak"></span>要復習（誤答）: <strong id="wqCountWrong">0</strong></div>
+        <div class="stat-item"><span class="dot dot-unseen"></span>未挑戦: <strong id="wqCountUnseen">52</strong></div>
+        <div class="stat-total">全<strong>52</strong>項目（現在スコア: <strong id="wqScoreStat">-</strong>）</div>
+      </div>
+      <div class="progress-bar-track" aria-hidden="true">
+        <div id="wqBarMastered" class="bar-seg bar-mastered"></div>
+        <div id="wqBarWrong" class="bar-seg bar-weak"></div>
+      </div>
+    </section>
+
+    <!-- Mode Selector & Controls -->
+    <section class="controls-panel card-surface" aria-label="クイズ設定">
+      <div id="wqModeTabs" class="wq-mode-tabs" role="tablist" aria-label="出題モード">
+        <button id="wqTabValue" class="wq-mode-btn active" type="button" data-mode="value">🎯 基準値クイズ（4択）</button>
+        <button id="wqTabGroup" class="wq-mode-btn" type="button" data-mode="group">⚖ 健康 vs 生活上支障</button>
+        <button id="wqTabClue" class="wq-mode-btn" type="button" data-mode="clue">🔍 特徴・論文急所 → 項目名</button>
+        <button id="wqTabTable" class="wq-mode-btn" type="button" data-mode="table">📋 全52項目 一覧＆暗記シート</button>
+      </div>
+
+      <div id="wqQuizControls" class="wq-controls-row">
+        <div class="select-group">
+          <label for="wqScopeSelect">出題範囲</label>
+          <select id="wqScopeSelect">
+            <option value="high">⭐ 論文頻出・最重要（27項目）</option>
+            <option value="all">全52項目（令和8年4月施行版）</option>
+            <option value="health">健康に関する項目（32項目）</option>
+            <option value="seikatsu">生活上支障・性状項目（20項目）</option>
+            <option value="dbp">消毒副生成物（11項目）</option>
+            <option value="revised">法改正・強化注目項目</option>
+            <option value="weak">未正解・要復習のみ</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label for="wqCountSelect">出題数</label>
+          <select id="wqCountSelect">
+            <option value="10">10問</option>
+            <option value="20">20問</option>
+            <option value="all">範囲の全問</option>
+          </select>
+        </div>
+
+        <div class="wq-btn-group">
+          <button id="wqStartBtn" class="btn btn-primary btn-sm" type="button">▶ 新しい問題セットを開始</button>
+          <button id="wqResetBtn" class="btn btn-ghost btn-sm btn-danger-text" type="button">↺ 記録リセット</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Stage -->
+    <section id="wqQuizSection" class="wq-quiz-section">
+      <div id="wqEmptyBox" class="card-surface empty-state" hidden>
+        <p id="wqEmptyMsg">該当する項目がありません。出題範囲を変更してください。</p>
+        <button id="wqFallbackAllBtn" class="btn btn-primary btn-sm" type="button">「論文頻出・最重要」に戻す</button>
+      </div>
+
+      <div id="wqQuestionCard" class="card-surface wq-card">
+        <div class="wq-card-top">
+          <span id="wqProgressLabel" class="card-counter">問 1 / 10</span>
+          <div class="wq-badges">
+            <span id="wqItemNoBadge" class="badge badge-cat">基準 No.20</span>
+            <span id="wqSubGroupBadge" class="badge badge-paper">有機フッ素化合物</span>
+            <span id="wqHighFreqBadge" class="badge badge-chars" hidden>⭐ 論文頻出</span>
+          </div>
+        </div>
+
+        <div class="wq-question-stem">
+          <p id="wqPromptInstruction" class="wq-instruction">次の水質基準項目の法定基準値を選んでください。</p>
+          <h2 id="wqQuestionMain" class="wq-question-title">項目名</h2>
+          <p id="wqQuestionHint" class="wq-question-hint" hidden></p>
+        </div>
+
+        <div id="wqChoicesGrid" class="wq-choices-grid" role="group" aria-label="選択肢"></div>
+
+        <div id="wqFeedbackBox" class="wq-feedback" hidden>
+          <div class="wq-feedback-head">
+            <strong id="wqFeedbackVerdict">⭕ 正解！</strong>
+            <span id="wqRevisionPill" class="wq-rev-pill" hidden></span>
+          </div>
+          <div class="wq-official-row">
+            <span class="wq-official-label">法定基準（分類）：</span>
+            <span id="wqOfficialValue" class="wq-official-val"></span>
+          </div>
+          <p id="wqFeedbackClue" class="wq-feedback-clue"></p>
+          <div class="wq-pe-box">
+            <span class="section-mini-title">🎯 技術士論文・試験の急所</span>
+            <p id="wqFeedbackPeNote" class="wq-pe-text"></p>
+          </div>
+          <div class="wq-feedback-actions">
+            <a id="wqRelatedCardLink" href="index.html" class="btn btn-outline btn-sm" hidden>🗂 関連カードで復習</a>
+            <button id="wqNextBtn" class="btn btn-primary" type="button">次の問題へ →</button>
+          </div>
+        </div>
+
+        <p class="shortcut-hint" style="margin-top:0.25rem;">
+          キーボード操作: <kbd>1</kbd>〜<kbd>4</kbd>（分類モードは <kbd>1</kbd><kbd>2</kbd>）で回答 / 回答後 <kbd>Enter</kbd> または <kbd>Space</kbd> で次へ
+        </p>
+      </div>
+
+      <!-- Result Box -->
+      <div id="wqResultBox" class="card-surface wq-result-card" hidden>
+        <h2>セット完了！</h2>
+        <div class="wq-result-score-wrap">
+          <div id="wqResultBigScore" class="wq-result-big">8 / 10</div>
+          <div id="wqResultPct" class="wq-result-pct">正答率 80%</div>
+        </div>
+        <div id="wqMissedSection" class="wq-missed-section" hidden>
+          <h3>今回間違えた項目（ここを重点復習）</h3>
+          <ul id="wqMissedList" class="wq-missed-list"></ul>
+        </div>
+        <div class="wq-result-actions">
+          <button id="wqRetryMissedBtn" class="btn btn-primary" type="button" hidden>🔁 間違えた問題だけ再挑戦</button>
+          <button id="wqRestartSameBtn" class="btn btn-secondary" type="button">▶ 同条件で新しいセットを開始</button>
+          <button id="wqGoTableBtn" class="btn btn-outline" type="button">📋 全52項目一覧で確認</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full 52-Item Reference & Red-Sheet Table -->
+    <section id="wqTableSection" class="card-surface guide-section" hidden>
+      <div class="explorer-head">
+        <div>
+          <h2>水道法 水質基準 全52項目一覧＆暗記シート（令和8年4月施行）</h2>
+          <p class="guide-lead">
+            項目番号1〜32が「健康に関する項目」、33〜52が「生活上支障に関する項目（性状）」です。暗記シートONで基準値を隠し、タップして確認できます。
+          </p>
+        </div>
+        <span id="wqTableCountBadge" class="badge badge-cat">52 / 52 項目表示中</span>
+      </div>
+
+      <div class="wq-table-controls">
+        <div class="search-box">
+          <input id="wqTableSearch" type="search" placeholder="項目名・基準値・改正メモ（例: PFOS, 0.01, 六価クロム, かび臭）で絞り込み..." autocomplete="off">
+        </div>
+        <div class="select-group">
+          <label for="wqTableFilter">分類</label>
+          <select id="wqTableFilter">
+            <option value="all">すべて（52項目）</option>
+            <option value="high">⭐ 論文頻出のみ</option>
+            <option value="health">健康に関する項目（No.1〜32）</option>
+            <option value="seikatsu">生活上支障項目（No.33〜52）</option>
+            <option value="dbp">消毒副生成物（11項目）</option>
+            <option value="revised">改正・強化注目項目</option>
+          </select>
+        </div>
+        <button id="wqMaskToggleBtn" class="btn btn-outline btn-sm" type="button">🟥 基準値を隠す（暗記シート）</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="guide-table wq-ref-table">
+          <thead>
+            <tr>
+              <th style="width:52px;">No.</th>
+              <th>項目名</th>
+              <th style="width:92px;">分類</th>
+              <th style="width:205px;">法定基準値（クリックで開示）</th>
+              <th>試験・実務上のポイント / 関連カード</th>
+            </tr>
+          </thead>
+          <tbody id="wqTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Companion Operational Thresholds Box -->
+      <details class="wq-companion-box">
+        <summary class="guide-summary"><h3>📌 あわせて暗記：水質基準（52項目）以外の重要数値（施行規則・対策指針・設計目標）</h3></summary>
+        <div class="table-wrap" style="margin-top:0.7rem;">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th>項目・基準の根拠</th>
+                <th>数値・要件</th>
+                <th>論文での使いどころ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>給水栓における残留塩素</strong>（水道法施行規則）</td>
+                <td>遊離残留塩素 <strong>0.1 mg/L以上</strong>（結合残留塩素 0.4 mg/L以上）</td>
+                <td>末端残塩維持とTHM・カルキ臭抑制のトレードオフ（Card #8・#19・#28）</td>
+              </tr>
+              <tr>
+                <td><strong>クリプトスポリジウム等対策指針（ろ過・UV）</strong></td>
+                <td>ろ過池出口濁度 <strong>0.1度以下</strong>／UV照射 <strong>10 mJ/cm²以上（99.9%・3Log不活化）</strong>・地表水UVは濁度2度以下・色度5度以下・UVT <strong>75%超</strong></td>
+                <td>水質基準の濁度「2度以下」との混同厳禁（Card #2・#14・#20）</td>
+              </tr>
+              <tr>
+                <td><strong>快適水質項目・目標設定項目の代表値</strong></td>
+                <td>アルミニウム <strong>0.1 mg/L以下</strong>／マンガン <strong>0.01 mg/L以下</strong>／硬度 <strong>10〜100 mg/L</strong>／臭気強度 <strong>TON 3以下</strong>／遊離残塩目標 <strong>1 mg/L以下程度</strong></td>
+                <td>安全基準（Al 0.2・Mn 0.05・硬度 300）に加え快適性や黒水防止で引用（Card #7・#34）</td>
+              </tr>
+              <tr>
+                <td><strong>配水管網の水圧基準</strong>（水道施設設計指針）</td>
+                <td>平常時（計画時間最大）最小動水圧 <strong>0.15 MPa以上</strong>／消火時 <strong>正圧維持（負圧禁止）</strong>／最大静水圧 <strong>0.74 MPa以下</strong></td>
+                <td>管径決定・ブロック化・ダウンサイジング・漏水防止で必須（Card #23・#24・#31）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <script src="data/water_quality.js?v=20261213c"></script>
+  <script src="water_quality.js?v=20261213c"></script>
+</body>
+</html>
