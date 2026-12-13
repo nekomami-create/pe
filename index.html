@@ -176,6 +176,7 @@
           <div class="nav-buttons">
             <button id="prevBtn" class="btn btn-secondary" type="button" title="ショートカット: ←">← 前へ</button>
             <button id="flipBtn" class="btn btn-primary" type="button" title="ショートカット: Space">🔄 カードを裏返す</button>
+            <button id="outlineBtn" class="btn btn-outline" type="button" title="ショートカット: O">📐 出題パターン・骨子</button>
             <button id="nextBtn" class="btn btn-secondary" type="button" title="ショートカット: →">次へ →</button>
           </div>
           <div class="rating-buttons" role="group" aria-label="習熟度評価">
@@ -186,7 +187,7 @@
         </div>
 
         <p class="shortcut-hint">
-          ショートカット: <kbd>Space</kbd> 裏返す / <kbd>←</kbd><kbd>→</kbd> 前後移動 / <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 習熟度評価 / <kbd>S</kbd> シャッフル
+          ショートカット: <kbd>Space</kbd> 裏返す / <kbd>←</kbd><kbd>→</kbd> 前後移動 / <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 習熟度評価 / <kbd>O</kbd> 骨子表示 / <kbd>S</kbd> シャッフル
         </p>
       </div>
     </section>
@@ -197,7 +198,33 @@
     </section>
   </main>
 
+  <!-- Outline Modal -->
+  <div id="outlineModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="outlineModalTitle">
+    <div class="modal-dialog card-surface">
+      <div class="modal-header">
+        <div>
+          <span id="outlineModalCategory" class="badge badge-cat">カテゴリ</span>
+          <h2 id="outlineModalTitle" class="modal-title">キーワード</h2>
+        </div>
+        <button id="outlineModalCloseBtn" class="btn btn-secondary btn-sm" type="button" aria-label="閉じる">✕ 閉じる</button>
+      </div>
+      <div class="modal-body">
+        <div class="pattern-analysis-box">
+          <span class="pa-label">出題パターン分析（Ⅰ・Ⅱ・Ⅲ）</span>
+          <span id="outlineModalAnalysis"></span>
+        </div>
+        <div id="outlineModalTabs" class="outline-tab-bar" role="tablist"></div>
+        <div id="outlineModalPanel" class="outline-panel"></div>
+      </div>
+      <div class="modal-footer">
+        <a id="outlineModalGuideLink" href="guide.html" class="btn btn-outline btn-sm">📚 全83テーマ骨子一覧で開く</a>
+        <span class="modal-esc-hint"><kbd>Esc</kbd> で閉じる</span>
+      </div>
+    </div>
+  </div>
+
   <script src="data/cards.js"></script>
+  <script src="data/outlines.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

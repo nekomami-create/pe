@@ -6,6 +6,10 @@
   const PROFILE_KEY = "pe_water_flashcards_profile_v1";
 
   const cards = Array.isArray(window.PE_WATER_CARDS) ? window.PE_WATER_CARDS : [];
+  const outlines = window.PE_WATER_OUTLINES && typeof window.PE_WATER_OUTLINES === "object"
+    ? window.PE_WATER_OUTLINES
+    : {};
+  const OUTLINE_PAPER_ORDER = ["必須Ⅰ", "Ⅱ-1", "Ⅱ-2", "Ⅲ"];
 
   const STATUS_LABELS = {
     unseen: "未学習",
@@ -80,10 +84,19 @@
     cardMemoInput: document.getElementById("cardMemoInput"),
     prevBtn: document.getElementById("prevBtn"),
     flipBtn: document.getElementById("flipBtn"),
+    outlineBtn: document.getElementById("outlineBtn"),
     nextBtn: document.getElementById("nextBtn"),
     rateWeakBtn: document.getElementById("rateWeakBtn"),
     rateReviewBtn: document.getElementById("rateReviewBtn"),
     rateMasteredBtn: document.getElementById("rateMasteredBtn"),
+    outlineModal: document.getElementById("outlineModal"),
+    outlineModalCategory: document.getElementById("outlineModalCategory"),
+    outlineModalTitle: document.getElementById("outlineModalTitle"),
+    outlineModalCloseBtn: document.getElementById("outlineModalCloseBtn"),
+    outlineModalAnalysis: document.getElementById("outlineModalAnalysis"),
+    outlineModalTabs: document.getElementById("outlineModalTabs"),
+    outlineModalPanel: document.getElementById("outlineModalPanel"),
+    outlineModalGuideLink: document.getElementById("outlineModalGuideLink"),
     listView: document.getElementById("listView"),
     listGrid: document.getElementById("listGrid")
   };
@@ -121,6 +134,12 @@
     if (urlPaper && ["Ⅱ-1", "Ⅱ-2", "Ⅲ", "必須Ⅰ"].includes(urlPaper)) {
       state.paper = urlPaper;
       el.paperFilter.value = urlPaper;
+    }
+
+    const urlCardId = Number(new URLSearchParams(window.location.search).get("card"));
+    if (Number.isInteger(urlCardId) && urlCardId >= 1) {
+      const idx = state.orderIds.indexOf(urlCardId);
+      if (idx >= 0) state.currentIndex = idx;
     }
   }
 
@@ -536,8 +555,100 @@
     el.flashcard.classList.toggle("is-flipped");
   });
 
+  function formatOutlineItem(text) {
+    const m = text.match(/^([^：:]+[：:])(.*)$/);
+    if (!m) {
+      const span = document.createElement("span");
+      span.textContent = text;
+      return span;
+    }
+    const frag = document.createDocumentFragment();
+    const head = document.createElement("strong");
+    head.className = "outline-step-head";
+    head.textContent = m[1];
+    const body = document.createElement("span");
+    body.textContent = m[2];
+    frag.appendChild(head);
+    frag.appendChild(body);
+    return frag;
+  }
+
+  function renderModalOutlinePanel(entry, pt) {
+    el.outlineModalTabs.querySelectorAll("button").forEach((b) => {
+      b.classList.toggle("active", b.dataset.paper === pt);
+    });
+    const pdata = entry && entry.patterns ? entry.patterns[pt] : null;
+    el.outlineModalPanel.innerHTML = "";
+    if (!pdata) return;
+
+    const promptBox = document.createElement("div");
+    promptBox.className = "prompt-pattern-box";
+    const promptLabel = document.createElement("span");
+    promptLabel.className = "prompt-pattern-label";
+    promptLabel.textContent = `${pt} 想定設問パターン`;
+    const promptText = document.createElement("p");
+    promptText.className = "prompt-pattern-text";
+    promptText.textContent = pdata.promptPattern;
+    promptBox.appendChild(promptLabel);
+    promptBox.appendChild(promptText);
+    el.outlineModalPanel.appendChild(promptBox);
+
+    const ul = document.createElement("ul");
+    ul.className = "outline-step-list";
+    for (const step of pdata.outline || []) {
+      const li = document.createElement("li");
+      li.appendChild(formatOutlineItem(step));
+      ul.appendChild(li);
+    }
+    el.outlineModalPanel.appendChild(ul);
+  }
+
+  function openOutlineModal() {
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    const card = filtered[state.currentIndex];
+    const entry = outlines[String(card.id)];
+
+    el.outlineModalCategory.textContent = `No.${card.id} ${card.category}`;
+    el.outlineModalTitle.textContent = card.keyword;
+    el.outlineModalAnalysis.textContent = entry ? entry.patternAnalysis : "骨子データがありません。";
+    el.outlineModalGuideLink.href = `guide.html#theme-${card.id}`;
+
+    el.outlineModalTabs.innerHTML = "";
+    el.outlineModalPanel.innerHTML = "";
+    if (entry && entry.patterns) {
+      const availableTabs = OUTLINE_PAPER_ORDER.filter((pt) => entry.patterns[pt]);
+      const defaultTab = state.paper !== "all" && availableTabs.includes(state.paper)
+        ? state.paper
+        : availableTabs[0];
+
+      for (const pt of availableTabs) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "outline-tab-btn" + (pt === defaultTab ? " active" : "");
+        btn.dataset.paper = pt;
+        btn.textContent = `${pt} の骨子`;
+        btn.addEventListener("click", () => renderModalOutlinePanel(entry, pt));
+        el.outlineModalTabs.appendChild(btn);
+      }
+      if (defaultTab) renderModalOutlinePanel(entry, defaultTab);
+    }
+
+    el.outlineModal.hidden = false;
+  }
+
+  function closeOutlineModal() {
+    el.outlineModal.hidden = true;
+  }
+
   el.flipBtn.addEventListener("click", () => {
     el.flashcard.classList.toggle("is-flipped");
+  });
+
+  el.outlineBtn.addEventListener("click", openOutlineModal);
+  el.outlineModalCloseBtn.addEventListener("click", closeOutlineModal);
+  el.outlineModal.addEventListener("click", (e) => {
+    if (e.target === el.outlineModal) closeOutlineModal();
   });
 
   el.prevBtn.addEventListener("click", () => moveCard(-1));
@@ -602,6 +713,14 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if (!el.outlineModal.hidden) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeOutlineModal();
+      }
+      return;
+    }
+
     const active = document.activeElement;
     if (active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.tagName === "SELECT")) {
       return;
@@ -623,6 +742,8 @@
       rateCurrent("review");
     } else if (e.key === "3") {
       rateCurrent("mastered");
+    } else if (e.key === "o" || e.key === "O") {
+      openOutlineModal();
     } else if (e.key === "s" || e.key === "S") {
       shuffleCards();
     }
