@@ -18,6 +18,21 @@
   --mastered-soft: #dcfce7;
   --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.05);
   --radius: 14px;
+  --svg-bg: #f8fafc;
+  --svg-card: #ffffff;
+  --svg-ink: #0f172a;
+  --svg-muted: #475569;
+  --svg-line: #cbd5e1;
+  --svg-blue: #0369a1;
+  --svg-blue-soft: #e0f2fe;
+  --svg-teal: #0f766e;
+  --svg-teal-soft: #ccfbf1;
+  --svg-amber: #b45309;
+  --svg-amber-soft: #fef3c7;
+  --svg-red: #dc2626;
+  --svg-red-soft: #fee2e2;
+  --svg-green: #15803d;
+  --svg-green-soft: #dcfce7;
 }
 
 [data-theme="dark"] {
@@ -39,6 +54,21 @@
   --mastered: #4ade80;
   --mastered-soft: rgba(74, 222, 128, 0.16);
   --shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.45);
+  --svg-bg: #0f172a;
+  --svg-card: #1e293b;
+  --svg-ink: #f1f5f9;
+  --svg-muted: #94a3b8;
+  --svg-line: #475569;
+  --svg-blue: #38bdf8;
+  --svg-blue-soft: rgba(56, 189, 248, 0.16);
+  --svg-teal: #2dd4bf;
+  --svg-teal-soft: rgba(45, 212, 191, 0.15);
+  --svg-amber: #fbbf24;
+  --svg-amber-soft: rgba(251, 191, 36, 0.16);
+  --svg-red: #f87171;
+  --svg-red-soft: rgba(248, 113, 113, 0.16);
+  --svg-green: #4ade80;
+  --svg-green-soft: rgba(74, 222, 128, 0.16);
 }
 
 * {
@@ -62,7 +92,7 @@ body {
 }
 
 .header-inner {
-  max-width: 1120px;
+  max-width: 1280px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -141,7 +171,7 @@ body {
 }
 
 .container {
-  max-width: 1120px;
+  max-width: 1280px;
   margin: 1.25rem auto 2.5rem;
   padding: 0 1rem;
   display: flex;
@@ -424,7 +454,7 @@ body {
 .flashcard-face {
   grid-area: 1 / 1;
   position: relative;
-  min-height: 620px;
+  min-height: 660px;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   display: flex;
@@ -1681,5 +1711,181 @@ kbd {
   }
   .wq-card {
     padding: 1rem;
+  }
+}
+
+/* Phase 2: Enlarged 2-Column Back Face & Technical SVG Diagram Styles */
+.back-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.45rem 0.8rem;
+}
+
+.back-body-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 1rem;
+  align-items: stretch;
+  margin-top: 0.25rem;
+}
+
+.back-text-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.52rem;
+  min-width: 0;
+}
+
+.back-diagram-col {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.72rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.diagram-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.diagram-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.diagram-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.diagram-canvas {
+  cursor: zoom-in;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--svg-bg);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.diagram-canvas:hover {
+  border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(3, 105, 161, 0.14);
+}
+
+.diagram-canvas svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.diagram-caption {
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.48;
+  color: var(--text-muted);
+}
+
+.diagram-placeholder {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.9rem;
+  border: 1.5px dashed var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.diagram-placeholder[hidden],
+.diagram-canvas[hidden],
+.diagram-caption[hidden],
+.outline-diagram-wrap[hidden] {
+  display: none;
+}
+
+.diagram-placeholder-lead {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+.diagram-placeholder-sub {
+  margin: 0;
+  font-size: 0.79rem;
+  color: var(--text-muted);
+}
+
+.diagram-proto-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.modal-dialog-wide {
+  width: min(1040px, 96vw);
+}
+
+.diagram-modal-canvas {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--svg-bg);
+  overflow: hidden;
+}
+
+.diagram-modal-canvas svg {
+  width: 100%;
+  max-height: 68vh;
+  height: auto;
+  display: block;
+}
+
+.diagram-modal-caption {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+  background: var(--surface-alt);
+  border-left: 3px solid var(--primary);
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px;
+}
+
+.outline-diagram-wrap {
+  margin-top: 0.35rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.outline-diagram-head {
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.outline-diagram-canvas {
+  max-width: 560px;
+}
+
+@media (max-width: 920px) {
+  .back-body-grid {
+    grid-template-columns: 1fr;
+  }
+  .flashcard-face {
+    min-height: 700px;
   }
 }

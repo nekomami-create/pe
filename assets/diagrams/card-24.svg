@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="配水管網の動水勾配線と適正水圧範囲 0.15から0.74MPaの図解">
+  <defs>
+    <marker id="arr-c24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">配水管網の動水勾配線（HGL）と設計水圧基準</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">平常時 0.15 MPa以上／消火時 正圧維持（負圧禁止）／最大静水圧 0.74 MPa以下（≒水頭 75m）</text>
+
+  <!-- Reservoir (Left) -->
+  <rect x="26" y="72" width="76" height="58" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.6" />
+  <line x1="26" y1="84" x2="102" y2="84" stroke="var(--svg-blue)" stroke-width="2" />
+  <text x="64" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">配水池</text>
+  <text x="64" y="121" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">12h分以上</text>
+
+  <!-- Max Static Hydrostatic Pressure Line (HGL 0) -->
+  <line x1="102" y1="84" x2="612" y2="84" stroke="var(--svg-blue)" stroke-width="1.8" stroke-dasharray="6 4" />
+  <text x="445" y="77" font-size="10.5" font-weight="700" fill="var(--svg-blue)">静水圧線（無流下時・最大静水圧 0.74 MPa以下）</text>
+
+  <!-- Normal Peak Hour HGL (Min 0.15 MPa) -->
+  <line x1="102" y1="84" x2="612" y2="148" stroke="var(--svg-teal)" stroke-width="2.2" />
+  <text x="455" y="121" font-size="10.5" font-weight="700" fill="var(--svg-teal)">平常時動水勾配線（計画時間最大時）</text>
+
+  <!-- Firefighting HGL (Positive pressure) -->
+  <line x1="102" y1="84" x2="430" y2="178" stroke="var(--svg-red)" stroke-width="2" />
+  <line x1="430" y1="178" x2="612" y2="210" stroke="var(--svg-red)" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="275" y="162" font-size="10.5" font-weight="700" fill="var(--svg-red)">消火時動水勾配線（計画1日最大＋消火水量）</text>
+
+  <!-- Ground Profile sloping down + High point + Low point -->
+  <path d="M 26 240 L 140 240 L 230 200 L 340 220 L 470 272 L 614 272 L 614 295 L 26 295 Z" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.4" />
+  <!-- Pipe beneath ground -->
+  <path d="M 64 130 L 64 252 L 230 212 L 340 232 L 470 282 L 592 282" fill="none" stroke="var(--svg-ink)" stroke-width="4" />
+
+  <!-- PRV (Pressure Reducing Valve) symbol at low zone transition -->
+  <polygon points="416,252 436,264 416,276" fill="var(--svg-amber)" />
+  <polygon points="456,252 436,264 456,276" fill="var(--svg-amber)" />
+  <text x="436" y="246" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">減圧弁（ブロック境界）</text>
+
+  <!-- Vertical Pressure Arrows -->
+  <line x1="230" y1="102" x2="230" y2="196" stroke="var(--svg-green)" stroke-width="2" marker-end="url(#arr-c24)" />
+  <rect x="172" y="114" width="116" height="20" rx="4" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1" />
+  <text x="230" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">高所でも ≧ 0.15 MPa</text>
+
+  <!-- Fire positive pressure label -->
+  <line x1="340" y1="154" x2="340" y2="216" stroke="var(--svg-red)" stroke-width="1.8" />
+  <text x="340" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">管より上＝正圧維持（負圧禁止）</text>
+
+  <!-- Low zone max pressure check -->
+  <line x1="570" y1="86" x2="570" y2="268" stroke="var(--svg-amber)" stroke-width="1.8" stroke-dasharray="3 2" />
+  <rect x="498" y="160" width="120" height="34" rx="5" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="558" y="175" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-amber)">低地は減圧しないと</text>
+  <text x="558" y="189" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-red)">0.74 MPa超過リスク</text>
+
+  <!-- Bottom Spec Cards -->
+  <rect x="20" y="308" width="194" height="98" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="117" y="329" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">設計目標の3基準</text>
+  <text x="30" y="349" font-size="10" fill="var(--svg-ink)">① 平常時（時間最大）：≧0.15MPa</text>
+  <text x="30" y="366" font-size="10" fill="var(--svg-ink)">② 消火時（1日最大＋消火）：正圧</text>
+  <text x="30" y="383" font-size="10" fill="var(--svg-ink)">③ 最大静水圧：≦0.74MPa</text>
+  <text x="30" y="399" font-size="9.5" fill="var(--svg-muted)">（直結増圧等で必要水圧確保）</text>
+
+  <rect x="223" y="308" width="194" height="98" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="320" y="329" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">管径決定の留意点</text>
+  <text x="233" y="349" font-size="10" fill="var(--svg-ink)">・Hazen-Williams式等で解析</text>
+  <text x="233" y="366" font-size="10" fill="var(--svg-ink)">・将来需要減を見込み過大口径</text>
+  <text x="233" y="381" font-size="10" fill="var(--svg-ink)">　を回避（滞留・残塩低下防止）</text>
+  <text x="233" y="399" font-size="9.5" fill="var(--svg-muted)">・ループ化で水圧平準・信頼性向上</text>
+
+  <rect x="426" y="308" width="194" height="98" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="523" y="329" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-amber)">排水設備の役割・注意</text>
+  <text x="436" y="349" font-size="10" fill="var(--svg-ink)">・管末や縦断低所に設置</text>
+  <text x="436" y="366" font-size="10" fill="var(--svg-ink)">・滞留水・赤水排出・洗管用</text>
+  <text x="436" y="383" font-size="10" fill="var(--svg-red)">・排水時の負圧発生／逆流防止</text>
+  <text x="436" y="399" font-size="9.5" fill="var(--svg-muted)">・放流先の残塩・濁水中和対応</text>
+</svg>

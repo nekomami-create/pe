@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="膜ろ過処理の孔径比較と全量ろ過・クロスフローろ過の仕組み">
+  <defs>
+    <marker id="arr-c18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c18-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Top Section: Pore Size & Removal Targets -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">膜の孔径と阻止対象（物理的篩分け）</text>
+
+  <rect x="20" y="42" width="142" height="92" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="91" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-blue)">MF膜（精密ろ過）</text>
+  <text x="91" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">孔径：約 0.1 µm</text>
+  <text x="91" y="100" text-anchor="middle" font-size="10" fill="var(--svg-ink)">阻止：濁質・細菌</text>
+  <text x="91" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">クリプト（約5µm）完全阻止</text>
+
+  <rect x="172" y="42" width="148" height="92" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="246" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-teal)">UF膜（限外ろ過）</text>
+  <text x="246" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">孔径：0.01〜0.001 µm</text>
+  <text x="246" y="100" text-anchor="middle" font-size="10" fill="var(--svg-ink)">阻止：上記＋ウイルス</text>
+  <text x="246" y="116" text-anchor="middle" font-size="10" fill="var(--svg-ink)">高分子有機物・コロイド</text>
+
+  <rect x="330" y="42" width="145" height="92" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="402" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-amber)">NF / RO膜（高圧）</text>
+  <text x="402" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">孔径：≦ 0.001 µm</text>
+  <text x="402" y="100" text-anchor="middle" font-size="10" fill="var(--svg-ink)">阻止：溶存イオン・硬度</text>
+  <text x="402" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">PFOS/PFOA・硝酸性N</text>
+
+  <rect x="485" y="42" width="135" height="92" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="552" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">前処理の目的</text>
+  <text x="495" y="80" font-size="9.8" fill="var(--svg-muted)">・凝集剤：有機物捕捉</text>
+  <text x="495" y="96" font-size="9.8" fill="var(--svg-muted)">・粉末炭：かび臭吸着</text>
+  <text x="495" y="112" font-size="9.8" fill="var(--svg-muted)">・粗ろ過/前沈殿：閉塞防</text>
+  <text x="495" y="126" font-size="9.5" font-weight="700" fill="var(--svg-blue)">→ ファウリング軽減</text>
+
+  <!-- Middle Section: Dead-end vs Cross-flow -->
+  <text x="20" y="158" font-size="13" font-weight="700" fill="var(--svg-ink)">ろ過方式の比較（全量ろ過 vs クロスフローろ過）</text>
+
+  <!-- Dead-end -->
+  <rect x="20" y="168" width="295" height="128" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="188" font-size="11.5" font-weight="700" fill="var(--svg-blue)">デッドエンド（全量）ろ過</text>
+  <rect x="85" y="200" width="165" height="44" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <line x1="168" y1="200" x2="168" y2="244" stroke="var(--svg-ink)" stroke-width="3" stroke-dasharray="4 2" />
+  <line x1="40" y1="222" x2="80" y2="222" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c18)" />
+  <text x="60" y="213" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">原水</text>
+  <line x1="252" y1="222" x2="294" y2="222" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c18-t)" />
+  <text x="274" y="213" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">透過水</text>
+  <text x="168" y="264" text-anchor="middle" font-size="10" fill="var(--svg-ink)">回収率高・省電力（循環ポンプ不要）</text>
+  <text x="168" y="281" text-anchor="middle" font-size="10" fill="var(--svg-muted)">低〜中濁度原水向け／定期逆圧洗浄＋薬洗</text>
+
+  <!-- Cross-flow -->
+  <rect x="325" y="168" width="295" height="128" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="339" y="188" font-size="11.5" font-weight="700" fill="var(--svg-teal)">クロスフロー（並行流）ろ過</text>
+  <rect x="390" y="200" width="165" height="40" rx="5" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <line x1="390" y1="224" x2="555" y2="224" stroke="var(--svg-ink)" stroke-width="2.5" stroke-dasharray="4 2" />
+  <line x1="346" y1="212" x2="386" y2="212" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c18)" />
+  <text x="366" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">原水</text>
+  <line x1="557" y1="212" x2="598" y2="212" stroke="var(--svg-amber)" stroke-width="2" marker-end="url(#arr-c18)" />
+  <text x="580" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">循環排水</text>
+  <line x1="472" y1="240" x2="472" y2="256" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c18-t)" />
+  <text x="515" y="253" font-size="9.5" font-weight="700" fill="var(--svg-teal)">透過水</text>
+  <text x="472" y="272" text-anchor="middle" font-size="10" fill="var(--svg-ink)">膜面掃流でケーク堆積抑制 → 高濁度向き</text>
+  <text x="472" y="287" text-anchor="middle" font-size="10" fill="var(--svg-muted)">循環動力増・濃縮水増加に留意</text>
+
+  <!-- Bottom Section: Organic vs Inorganic & Integrity Test -->
+  <rect x="20" y="308" width="380" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="328" font-size="11.5" font-weight="700" fill="var(--svg-ink)">膜材質の比較（有機膜 vs 無機膜）</text>
+  <text x="34" y="349" font-size="10.5" fill="var(--svg-blue)" font-weight="700">● 有機膜（PVDF・PES等）：</text>
+  <text x="172" y="349" font-size="10.5" fill="var(--svg-ink)">安価・高充填密度で省スペース / 耐薬品・強度に制約</text>
+  <text x="34" y="369" font-size="10.5" fill="var(--svg-teal)" font-weight="700">● 無機膜（セラミック等）：</text>
+  <text x="172" y="369" font-size="10.5" fill="var(--svg-ink)">高耐薬品性・高フラックス・長寿命 / イニシャルコスト高</text>
+  <text x="34" y="392" font-size="10" fill="var(--svg-muted)">※ファウリング（目詰まり・差圧上昇）には物理洗浄＋CEB・CIP薬品洗浄で対応</text>
+
+  <rect x="410" y="308" width="210" height="98" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <text x="515" y="330" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-red)">膜破断リスクへの必須対策</text>
+  <text x="515" y="352" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">完全性試験（インテグリティ）</text>
+  <text x="422" y="372" font-size="9.8" fill="var(--svg-ink)">・空気圧保持試験 / バブルポイント</text>
+  <text x="422" y="388" font-size="9.8" fill="var(--svg-ink)">・微粒子計・高感度濁度計で即時遮断</text>
+</svg>

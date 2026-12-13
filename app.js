@@ -9,6 +9,9 @@
   const outlines = window.PE_WATER_OUTLINES && typeof window.PE_WATER_OUTLINES === "object"
     ? window.PE_WATER_OUTLINES
     : {};
+  const diagrams = window.PE_WATER_DIAGRAMS && typeof window.PE_WATER_DIAGRAMS === "object"
+    ? window.PE_WATER_DIAGRAMS
+    : {};
   const OUTLINE_PAPER_ORDER = ["必須Ⅰ", "Ⅱ-1", "Ⅱ-2", "Ⅲ"];
 
   const STATUS_LABELS = {
@@ -82,6 +85,14 @@
     backCalloutTitle: document.getElementById("backCalloutTitle"),
     backBridge: document.getElementById("backBridge"),
     cardMemoInput: document.getElementById("cardMemoInput"),
+    backDiagramCol: document.getElementById("backDiagramCol"),
+    backDiagramType: document.getElementById("backDiagramType"),
+    backDiagramTitle: document.getElementById("backDiagramTitle"),
+    diagramZoomBtn: document.getElementById("diagramZoomBtn"),
+    backDiagramCanvas: document.getElementById("backDiagramCanvas"),
+    backDiagramCaption: document.getElementById("backDiagramCaption"),
+    backDiagramPlaceholder: document.getElementById("backDiagramPlaceholder"),
+    diagramProtoLinks: document.getElementById("diagramProtoLinks"),
     prevBtn: document.getElementById("prevBtn"),
     flipBtn: document.getElementById("flipBtn"),
     outlineBtn: document.getElementById("outlineBtn"),
@@ -96,7 +107,14 @@
     outlineModalAnalysis: document.getElementById("outlineModalAnalysis"),
     outlineModalTabs: document.getElementById("outlineModalTabs"),
     outlineModalPanel: document.getElementById("outlineModalPanel"),
+    outlineModalDiagramWrap: document.getElementById("outlineModalDiagramWrap"),
     outlineModalGuideLink: document.getElementById("outlineModalGuideLink"),
+    diagramModal: document.getElementById("diagramModal"),
+    diagramModalType: document.getElementById("diagramModalType"),
+    diagramModalTitle: document.getElementById("diagramModalTitle"),
+    diagramModalCloseBtn: document.getElementById("diagramModalCloseBtn"),
+    diagramModalCanvas: document.getElementById("diagramModalCanvas"),
+    diagramModalCaption: document.getElementById("diagramModalCaption"),
     listView: document.getElementById("listView"),
     listGrid: document.getElementById("listGrid")
   };
@@ -382,6 +400,27 @@
     }
     el.cardMemoInput.value = state.memos[String(card.id)] || "";
 
+    const diag = diagrams[String(card.id)];
+    if (diag) {
+      el.backDiagramType.textContent = diag.type;
+      el.backDiagramTitle.textContent = diag.title;
+      el.backDiagramCanvas.innerHTML = diag.svg;
+      el.backDiagramCanvas.hidden = false;
+      el.backDiagramCaption.textContent = diag.caption;
+      el.backDiagramCaption.hidden = false;
+      el.diagramZoomBtn.hidden = false;
+      el.backDiagramPlaceholder.hidden = true;
+    } else {
+      el.backDiagramType.textContent = "図解準備中";
+      el.backDiagramTitle.textContent = card.keyword.replace(/（[^）]+）/g, "").trim();
+      el.backDiagramCanvas.innerHTML = "";
+      el.backDiagramCanvas.hidden = true;
+      el.backDiagramCaption.hidden = true;
+      el.diagramZoomBtn.hidden = true;
+      el.backDiagramPlaceholder.hidden = false;
+      renderProtoDiagramLinks();
+    }
+
     el.rateWeakBtn.classList.toggle("active", st === "weak");
     el.rateReviewBtn.classList.toggle("active", st === "review");
     el.rateMasteredBtn.classList.toggle("active", st === "mastered");
@@ -551,8 +590,80 @@
   el.clearFiltersBtn.addEventListener("click", clearFilters);
 
   el.flashcard.addEventListener("click", (e) => {
-    if (e.target.closest("textarea, input, button, a, label")) return;
+    if (e.target.closest("textarea, input, button, a, label, .back-diagram-col")) return;
     el.flashcard.classList.toggle("is-flipped");
+  });
+
+  function jumpToCardId(targetId) {
+    clearFilters();
+    const filtered = getFilteredCards();
+    const idx = filtered.findIndex((c) => c.id === targetId);
+    if (idx >= 0) {
+      state.currentIndex = idx;
+      state.viewMode = "study";
+      setFlipped(true);
+      render();
+    }
+  }
+
+  function renderProtoDiagramLinks() {
+    el.diagramProtoLinks.innerHTML = "";
+    const protoIds = Object.keys(diagrams).map(Number).sort((a, b) => a - b);
+    for (const pid of protoIds) {
+      const d = diagrams[String(pid)];
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn";
+      btn.textContent = `No.${pid} ${d.title.slice(0, 14)}${d.title.length > 14 ? "…" : ""}`;
+      btn.title = `No.${pid} ${d.title}`;
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        jumpToCardId(pid);
+      });
+      el.diagramProtoLinks.appendChild(btn);
+    }
+  }
+
+  function openDiagramModal(cardId) {
+    const diag = diagrams[String(cardId)];
+    if (!diag) return;
+    el.diagramModalType.textContent = diag.type;
+    el.diagramModalTitle.textContent = `No.${cardId} ${diag.title}`;
+    el.diagramModalCanvas.innerHTML = diag.svg;
+    el.diagramModalCaption.textContent = diag.caption;
+    el.diagramModal.hidden = false;
+  }
+
+  function closeDiagramModal() {
+    el.diagramModal.hidden = true;
+  }
+
+  el.diagramZoomBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    openDiagramModal(filtered[state.currentIndex].id);
+  });
+
+  el.backDiagramCanvas.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    openDiagramModal(filtered[state.currentIndex].id);
+  });
+
+  el.backDiagramCanvas.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.code === "Space") {
+      e.preventDefault();
+      e.stopPropagation();
+      const filtered = getFilteredCards();
+      if (filtered.length > 0) openDiagramModal(filtered[state.currentIndex].id);
+    }
+  });
+
+  el.diagramModalCloseBtn.addEventListener("click", closeDiagramModal);
+  el.diagramModal.addEventListener("click", (e) => {
+    if (e.target === el.diagramModal) closeDiagramModal();
   });
 
   function formatOutlineItem(text) {
@@ -634,6 +745,23 @@
       if (defaultTab) renderModalOutlinePanel(entry, defaultTab);
     }
 
+    const diag = diagrams[String(card.id)];
+    el.outlineModalDiagramWrap.innerHTML = "";
+    if (diag) {
+      el.outlineModalDiagramWrap.hidden = false;
+      const head = document.createElement("div");
+      head.className = "outline-diagram-head";
+      head.textContent = `📐 関連図解（${diag.type}）：${diag.title}（クリックで拡大）`;
+      const canvas = document.createElement("div");
+      canvas.className = "diagram-canvas outline-diagram-canvas";
+      canvas.innerHTML = diag.svg;
+      canvas.addEventListener("click", () => openDiagramModal(card.id));
+      el.outlineModalDiagramWrap.appendChild(head);
+      el.outlineModalDiagramWrap.appendChild(canvas);
+    } else {
+      el.outlineModalDiagramWrap.hidden = true;
+    }
+
     el.outlineModal.hidden = false;
   }
 
@@ -713,6 +841,13 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if (!el.diagramModal.hidden) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeDiagramModal();
+      }
+      return;
+    }
     if (!el.outlineModal.hidden) {
       if (e.key === "Escape") {
         e.preventDefault();

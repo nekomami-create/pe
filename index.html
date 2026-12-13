@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>技術士（上下水道・水道）論文切り口 単語カードクイズ</title>
-  <link rel="stylesheet" href="styles.css?v=20261213c">
+  <link rel="stylesheet" href="styles.css?v=20261213d">
 </head>
 <body>
   <header class="app-header">
@@ -141,27 +141,50 @@
               </div>
 
               <div class="back-scroll">
-                <h2 id="backKeyword" class="back-keyword">キーワード</h2>
-                <div id="backExamRefs" class="exam-refs"></div>
-
-                <div class="essay-box">
-                  <div class="essay-box-label">論文回答の切り口（【本質】→【課題・留意点】→【解決策・リスク】）</div>
-                  <div id="backExplanation" class="essay-text"></div>
+                <div class="back-top-row">
+                  <h2 id="backKeyword" class="back-keyword">キーワード</h2>
+                  <div id="backExamRefs" class="exam-refs"></div>
                 </div>
 
-                <div class="angles-section">
-                  <div class="section-mini-title">多面的観点（Ⅰ・Ⅲでそのまま使える軸）</div>
-                  <div id="backAngles" class="angles-list"></div>
-                </div>
+                <div class="back-body-grid">
+                  <div class="back-text-col">
+                    <div class="essay-box">
+                      <div class="essay-box-label">論文回答の切り口（【本質】→【課題・留意点】→【解決策・リスク】）</div>
+                      <div id="backExplanation" class="essay-text"></div>
+                    </div>
 
-                <div id="backCalloutBox" class="bridge-box is-general">
-                  <div id="backCalloutTitle" class="section-mini-title">🎯 合格答案の着眼点（一般受験者向け）</div>
-                  <p id="backBridge" class="bridge-text"></p>
-                </div>
+                    <div class="angles-section">
+                      <div class="section-mini-title">多面的観点（Ⅰ・Ⅲでそのまま使える軸）</div>
+                      <div id="backAngles" class="angles-list"></div>
+                    </div>
 
-                <div class="memo-box">
-                  <label for="cardMemoInput" class="section-mini-title">📝 自分用メモ（自動保存）</label>
-                  <textarea id="cardMemoInput" rows="2" placeholder="関連基準・数値・自分の業務経験ネタなどをメモ..."></textarea>
+                    <div id="backCalloutBox" class="bridge-box is-general">
+                      <div id="backCalloutTitle" class="section-mini-title">🎯 合格答案の着眼点（一般受験者向け）</div>
+                      <p id="backBridge" class="bridge-text"></p>
+                    </div>
+
+                    <div class="memo-box">
+                      <label for="cardMemoInput" class="section-mini-title">📝 自分用メモ（自動保存）</label>
+                      <textarea id="cardMemoInput" rows="2" placeholder="関連基準・数値・自分の業務経験ネタなどをメモ..."></textarea>
+                    </div>
+                  </div>
+
+                  <aside id="backDiagramCol" class="back-diagram-col" aria-label="技術図解">
+                    <div class="diagram-head">
+                      <div class="diagram-title-wrap">
+                        <span id="backDiagramType" class="badge badge-chars">図解</span>
+                        <span id="backDiagramTitle" class="diagram-title">技術図解</span>
+                      </div>
+                      <button id="diagramZoomBtn" class="btn btn-outline btn-sm" type="button" title="図解を拡大">🔍 拡大</button>
+                    </div>
+                    <div id="backDiagramCanvas" class="diagram-canvas" role="button" tabindex="0" title="クリックで図解を拡大表示"></div>
+                    <p id="backDiagramCaption" class="diagram-caption"></p>
+                    <div id="backDiagramPlaceholder" class="diagram-placeholder" hidden>
+                      <p class="diagram-placeholder-lead">📐 このカードの技術図解は <strong>フェーズ3（全83枚展開）</strong> で追加予定です。</p>
+                      <p class="diagram-placeholder-sub">先行作成した代表プロトタイプ6枚をワンクリックで確認できます：</p>
+                      <div id="diagramProtoLinks" class="diagram-proto-links"></div>
+                    </div>
+                  </aside>
                 </div>
               </div>
 
@@ -216,6 +239,7 @@
         </div>
         <div id="outlineModalTabs" class="outline-tab-bar" role="tablist"></div>
         <div id="outlineModalPanel" class="outline-panel"></div>
+        <div id="outlineModalDiagramWrap" class="outline-diagram-wrap" hidden></div>
       </div>
       <div class="modal-footer">
         <a id="outlineModalGuideLink" href="guide.html" class="btn btn-outline btn-sm">📚 全83テーマ骨子一覧で開く</a>
@@ -224,8 +248,30 @@
     </div>
   </div>
 
-  <script src="data/cards.js?v=20261213c"></script>
-  <script src="data/outlines.js?v=20261213c"></script>
-  <script src="app.js?v=20261213c"></script>
+  <!-- Diagram Zoom Modal -->
+  <div id="diagramModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="diagramModalTitle">
+    <div class="modal-dialog modal-dialog-wide card-surface">
+      <div class="modal-header">
+        <div>
+          <span id="diagramModalType" class="badge badge-chars">図解</span>
+          <h2 id="diagramModalTitle" class="modal-title">図解タイトル</h2>
+        </div>
+        <button id="diagramModalCloseBtn" class="btn btn-secondary btn-sm" type="button" aria-label="閉じる">✕ 閉じる</button>
+      </div>
+      <div class="modal-body">
+        <div id="diagramModalCanvas" class="diagram-modal-canvas"></div>
+        <p id="diagramModalCaption" class="diagram-modal-caption"></p>
+      </div>
+      <div class="modal-footer">
+        <span class="modal-esc-hint">拡大表示中（ライト／ダークテーマ連動）</span>
+        <span class="modal-esc-hint"><kbd>Esc</kbd> で閉じる</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/cards.js?v=20261213d"></script>
+  <script src="data/outlines.js?v=20261213d"></script>
+  <script src="data/diagrams.js?v=20261213d"></script>
+  <script src="app.js?v=20261213d"></script>
 </body>
 </html>

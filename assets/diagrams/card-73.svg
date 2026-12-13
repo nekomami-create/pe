@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水の官民連携（旧ウォーターPPP）レベル3.5の位置づけと4要件">
+  <defs>
+    <marker id="arr-c73" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">「水の官民連携（旧ウォーターPPP）」レベル3.5の位置づけと4要件</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">令和7年度に呼称整理。コンセッション（Lv.4）の手前として管理・更新一体で導入促進</text>
+
+  <!-- Step Ladder Bar -->
+  <rect x="20" y="60" width="102" height="72" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="71" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.1</text>
+  <text x="71" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">仕様発注</text>
+  <text x="71" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">単年度委託</text>
+
+  <line x1="122" y1="96" x2="132" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
+
+  <rect x="136" y="60" width="102" height="72" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="187" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.2</text>
+  <text x="187" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">包括的民間委託</text>
+  <text x="187" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">維持管理（複数年）</text>
+
+  <line x1="238" y1="96" x2="248" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
+
+  <rect x="252" y="60" width="102" height="72" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="303" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">Lv.3</text>
+  <text x="303" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">DBO</text>
+  <text x="303" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">設計・建設＋運営</text>
+
+  <line x1="354" y1="96" x2="364" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
+
+  <!-- Highlighted Lv.3.5 -->
+  <rect x="368" y="54" width="132" height="84" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="2.2" />
+  <rect x="380" y="61" width="108" height="19" rx="4" fill="var(--svg-teal)" />
+  <text x="434" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">★ Lv.3.5（重点推進）</text>
+  <text x="434" y="97" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">管理・更新一体</text>
+  <text x="434" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">マネジメント方式</text>
+  <text x="434" y="128" text-anchor="middle" font-size="9.2" fill="var(--svg-muted)">料金改定・所有は官</text>
+
+  <line x1="500" y1="96" x2="510" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
+
+  <rect x="514" y="60" width="106" height="72" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="567" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">Lv.4</text>
+  <text x="567" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">コンセッション</text>
+  <text x="567" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">運営権付与＋利用料金</text>
+
+  <!-- Lv 3.5 Four Requirements -->
+  <text x="20" y="160" font-size="12.5" font-weight="700" fill="var(--svg-teal)">レベル3.5（管理・更新一体マネジメント方式）の必須4要件</text>
+
+  <rect x="20" y="170" width="142" height="84" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="91" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">① 長期契約</text>
+  <text x="91" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">原則 10年間</text>
+  <text x="91" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">中長期の計画投資・</text>
+  <text x="91" y="242" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">ノウハウ蓄積を実現</text>
+
+  <rect x="172" y="170" width="142" height="84" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="243" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">② 性能発注</text>
+  <text x="243" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">要求水準書＋KPI</text>
+  <text x="243" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">水質・水圧・漏水等の</text>
+  <text x="243" y="242" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">結果指標で民間創意工夫</text>
+
+  <rect x="324" y="170" width="142" height="84" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="395" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">③ 維持更新一体</text>
+  <text x="395" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">修繕・改築を統合</text>
+  <text x="395" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">維持情報から更新判断</text>
+  <text x="395" y="242" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">しLCC最適化を図る</text>
+
+  <rect x="476" y="170" width="144" height="84" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="548" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">④ 利益分配</text>
+  <text x="548" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-ink)">プロフィットシェア</text>
+  <text x="548" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">効率化のコスト縮減</text>
+  <text x="548" y="242" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">メリットを官民で共有</text>
+
+  <!-- Policy Requirement Banner -->
+  <rect x="20" y="268" width="600" height="58" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <text x="34" y="289" font-size="11.5" font-weight="700" fill="var(--svg-amber)">📌 令和9年度（2027年度）以降の国費支援要件化（ガイドライン上の留意点）</text>
+  <text x="34" y="308" font-size="10.5" fill="var(--svg-ink)">汚水管改築等の交付金・補助要件としてLv.3.5以上の導入決定（実施方針公表に留まらず「入札・公募開始済み」）が必須化。</text>
+
+  <!-- Essay Pitfalls & Risk -->
+  <rect x="20" y="338" width="600" height="68" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="34" y="358" font-size="11.5" font-weight="700" fill="var(--svg-blue)">論文での解決策・リスク対策の定石（広域連携＋ガバナンス）</text>
+  <text x="34" y="376" font-size="10.2" fill="var(--svg-ink)">・課題：小規模事業体単独ではVFMが出にくい → 解決策：広域バンドリング＋上下水道一体型契約＋DXデータ共有</text>
+  <text x="34" y="393" font-size="10.2" fill="var(--svg-ink)">・リスク：技術空洞化・更新先送り・途中撤退 → 対策：満了時健全度基準・ステップイン条項・自治体OJT兼監査体制</text>
+</svg>
