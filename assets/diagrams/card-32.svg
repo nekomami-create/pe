@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="管路布設工法（開削工法・推進工法・シールド工法・PIP工法）の断面比較">
+  <defs>
+    <marker id="arr-c32" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">管路布設工法の比較選定（開削・推進・シールド・PIP工法）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">交通影響・埋設物輻輳・地盤条件・土被り・支管分岐性・LCCに応じ最適工法を選定する</text>
+
+  <!-- Col 1: Open Cut -->
+  <rect x="20" y="56" width="144" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="20" y="56" width="144" height="26" rx="8" fill="var(--svg-blue)" />
+  <text x="92" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">① 開削工法</text>
+  <!-- Ground + Trench -->
+  <line x1="28" y1="106" x2="62" y2="106" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <line x1="122" y1="106" x2="156" y2="106" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <rect x="62" y="106" width="60" height="58" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="62" y1="120" x2="122" y2="120" stroke="var(--svg-muted)" stroke-width="1.5" />
+  <circle cx="92" cy="148" r="10" fill="var(--svg-blue)" />
+  <text x="92" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">土留め＋浅層掘削</text>
+  <text x="28" y="197" font-size="9.5" fill="var(--svg-ink)">○ 安価・支管分岐容易</text>
+  <text x="28" y="214" font-size="9.5" fill="var(--svg-ink)">○ 埋設物確認し易い</text>
+  <text x="28" y="231" font-size="9.5" fill="var(--svg-red)">× 交通規制・騒音大</text>
+  <text x="28" y="248" font-size="9.5" fill="var(--svg-muted)">適用：一般街路・浅層</text>
+
+  <!-- Col 2: Pipe Jacking -->
+  <rect x="172" y="56" width="144" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <rect x="172" y="56" width="144" height="26" rx="8" fill="var(--svg-teal)" />
+  <text x="244" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">② 推進工法</text>
+  <!-- Road/Rail on top + Shafts + Jacking -->
+  <line x1="180" y1="106" x2="308" y2="106" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <rect x="220" y="94" width="48" height="12" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="244" y="103" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">軌道・水路</text>
+  <rect x="184" y="106" width="22" height="58" fill="var(--svg-teal-soft)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <rect x="282" y="106" width="22" height="58" fill="var(--svg-teal-soft)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <rect x="206" y="140" width="76" height="16" fill="var(--svg-teal)" />
+  <line x1="194" y1="148" x2="216" y2="148" stroke="var(--svg-ink)" stroke-width="1.8" marker-end="url(#arr-c32)" />
+  <text x="244" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">立坑間をジャッキ圧入</text>
+  <text x="180" y="197" font-size="9.5" fill="var(--svg-ink)">○ 軌道・河川横断可</text>
+  <text x="180" y="214" font-size="9.5" fill="var(--svg-ink)">○ 泥水・土圧式で安定</text>
+  <text x="180" y="231" font-size="9.5" fill="var(--svg-red)">× 立坑用地・礫層注意</text>
+  <text x="180" y="248" font-size="9.5" fill="var(--svg-muted)">適用：小〜大口径中距離</text>
+
+  <!-- Col 3: Shield Tunnel -->
+  <rect x="324" y="56" width="144" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <rect x="324" y="56" width="144" height="26" rx="8" fill="var(--svg-amber)" />
+  <text x="396" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">③ シールド工法</text>
+  <line x1="332" y1="104" x2="460" y2="104" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <rect x="334" y="132" width="124" height="32" rx="3" fill="var(--svg-amber-soft)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <!-- Segments + inner pipe -->
+  <line x1="358" y1="132" x2="358" y2="164" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <line x1="384" y1="132" x2="384" y2="164" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <line x1="410" y1="132" x2="410" y2="164" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <rect x="340" y="141" width="96" height="14" fill="var(--svg-blue)" />
+  <path d="M 438 132 L 458 132 L 458 164 L 438 164 Z" fill="var(--svg-amber)" />
+  <text x="396" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">セグメント＋水道管挿入</text>
+  <text x="332" y="197" font-size="9.5" fill="var(--svg-ink)">○ 大深度・長距離・曲線</text>
+  <text x="332" y="214" font-size="9.5" fill="var(--svg-ink)">○ 高水圧・軟弱地盤可</text>
+  <text x="332" y="231" font-size="9.5" fill="var(--svg-red)">× 初期工費・設備大</text>
+  <text x="332" y="248" font-size="9.5" fill="var(--svg-muted)">適用：大口径基幹導送水</text>
+
+  <!-- Col 4: PIP Rehabilitation -->
+  <rect x="476" y="56" width="144" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <rect x="476" y="56" width="144" height="26" rx="8" fill="var(--svg-green)" />
+  <text x="548" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">④ PIP（管内更生）</text>
+  <line x1="484" y1="106" x2="612" y2="106" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <!-- Existing outer pipe + new inner pipe -->
+  <rect x="492" y="128" width="112" height="36" fill="var(--svg-line)" stroke="var(--svg-muted)" stroke-width="1.4" stroke-dasharray="4 2" />
+  <rect x="492" y="137" width="112" height="18" fill="var(--svg-green)" />
+  <text x="548" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">既設管内に新管を挿入</text>
+  <text x="484" y="197" font-size="9.5" fill="var(--svg-ink)">○ 掘削最小・交通影響小</text>
+  <text x="484" y="214" font-size="9.5" fill="var(--svg-ink)">○ 縮径更新・間詰充填</text>
+  <text x="484" y="231" font-size="9.5" fill="var(--svg-red)">× 口径縮小・既設線形依存</text>
+  <text x="484" y="248" font-size="9.5" fill="var(--svg-muted)">適用：老朽幹線更新</text>
+
+  <!-- Bottom: Selection Matrix & Risk Controls -->
+  <rect x="20" y="270" width="368" height="136" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="290" font-size="11.5" font-weight="700" fill="var(--svg-ink)">工法選定の判断軸と技術的留意点</text>
+  <text x="32" y="311" font-size="9.8" font-weight="700" fill="var(--svg-blue)">・地下埋設物・支管分岐：</text>
+  <text x="164" y="311" font-size="9.8" fill="var(--svg-ink)">輻輳路線や給水分岐多→開削優位</text>
+  <text x="32" y="331" font-size="9.8" font-weight="700" fill="var(--svg-teal)">・路面条件・近接構造物：</text>
+  <text x="164" y="331" font-size="9.8" fill="var(--svg-ink)">幹線道路・鉄道・河川→非開削</text>
+  <text x="32" y="351" font-size="9.8" font-weight="700" fill="var(--svg-amber)">・立坑・弁室配置：</text>
+  <text x="164" y="351" font-size="9.8" fill="var(--svg-ink)">非開削は空気弁・遮断弁配置制約</text>
+  <text x="32" y="371" font-size="9.8" font-weight="700" fill="var(--svg-green)">・LCC評価：</text>
+  <text x="164" y="371" font-size="9.8" fill="var(--svg-ink)">初期工費＋交通渋滞・社会的費用</text>
+  <text x="32" y="392" font-size="9.5" fill="var(--svg-muted)">※水道管は勾配制約なく縦断変更が柔軟だが、耐震継手・スラスト防護が必須</text>
+
+  <rect x="398" y="270" width="222" height="136" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="509" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-red)">事前調査・施工リスク管理</text>
+  <text x="408" y="311" font-size="9.8" fill="var(--svg-ink)">① 試掘・地中レーダで埋設物</text>
+  <text x="418" y="327" font-size="9.8" fill="var(--svg-ink)">を事前確認（損傷事故防止）</text>
+  <text x="408" y="347" font-size="9.8" fill="var(--svg-ink)">② 推進・シールドの泥水圧管理</text>
+  <text x="418" y="363" font-size="9.8" fill="var(--svg-ink)">による地盤変位・逸泥防止</text>
+  <text x="408" y="383" font-size="9.8" fill="var(--svg-ink)">③ 立坑周辺の止水・薬液注入</text>
+  <text x="418" y="398" font-size="9.8" fill="var(--svg-ink)">管理と近接構造物沈下監視</text>
+</svg>

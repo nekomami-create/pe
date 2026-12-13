@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="漏水防止対策の3区分（基礎・対症・予防的対策）と有収率向上の図解">
+  <defs>
+    <marker id="arr-c29" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">漏水防止対策の3区分連携と有収率向上フレームワーク</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">有収率（％）＝ 有収水量 ÷ 給水量 × 100（料金収入確保・動力費削減・陥没防止を同時達成）</text>
+
+  <!-- Top Water Balance Bar -->
+  <rect x="20" y="56" width="600" height="62" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="74" font-size="10.5" font-weight="700" fill="var(--svg-ink)">配水量の内訳（有収率向上＝無効水量の圧縮）</text>
+
+  <rect x="32" y="82" width="380" height="24" rx="4" fill="var(--svg-blue)" />
+  <text x="222" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">有収水量（料金対象：約90%以上目標）</text>
+
+  <rect x="414" y="82" width="68" height="24" rx="2" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1" />
+  <text x="448" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">無収有効</text>
+
+  <rect x="484" y="82" width="124" height="24" rx="4" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="546" y="98" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">無効(漏水・不感)</text>
+
+  <!-- 3-Stage Framework Cards -->
+  <!-- Stage 1 -->
+  <rect x="20" y="130" width="184" height="172" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <rect x="20" y="130" width="184" height="28" rx="8" fill="var(--svg-blue)" />
+  <text x="112" y="148" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">① 基礎的対策（常時管理）</text>
+  <text x="30" y="177" font-size="10" font-weight="700" fill="var(--svg-blue)">配水管理・水圧適正化</text>
+  <text x="30" y="196" font-size="9.8" fill="var(--svg-ink)">・配水ブロック化と流量計</text>
+  <text x="30" y="213" font-size="9.8" fill="var(--svg-ink)">・最小夜間流量（MNF）監視</text>
+  <text x="30" y="230" font-size="9.8" fill="var(--svg-ink)">・減圧弁による過大水圧是正</text>
+  <text x="30" y="247" font-size="9.8" fill="var(--svg-ink)">・メータ検針・不感メータ解消</text>
+  <rect x="30" y="262" width="164" height="28" rx="4" fill="var(--svg-blue-soft)" />
+  <text x="112" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">漏水発生エリアを早期特定</text>
+
+  <line x1="206" y1="216" x2="224" y2="216" stroke="var(--svg-teal)" stroke-width="2.2" marker-end="url(#arr-c29)" />
+
+  <!-- Stage 2 -->
+  <rect x="228" y="130" width="184" height="172" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <rect x="228" y="130" width="184" height="28" rx="8" fill="var(--svg-amber)" />
+  <text x="320" y="148" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">② 対症療法的対策（探知）</text>
+  <text x="238" y="177" font-size="10" font-weight="700" fill="var(--svg-amber)">計画的漏水調査・迅速修繕</text>
+  <text x="238" y="196" font-size="9.8" fill="var(--svg-ink)">・戸別音聴調査・路面音聴</text>
+  <text x="238" y="213" font-size="9.8" fill="var(--svg-ink)">・相関式漏水探知（樹脂管等）</text>
+  <text x="238" y="230" font-size="9.8" fill="var(--svg-ink)">・衛星SAR＋AIによる広域抽出</text>
+  <text x="238" y="247" font-size="9.8" fill="var(--svg-ink)">・地下漏水箇所の迅速修繕</text>
+  <rect x="238" y="262" width="164" height="28" rx="4" fill="var(--svg-amber-soft)" />
+  <text x="320" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">潜伏漏水の顕在化・即時止水</text>
+
+  <line x1="414" y1="216" x2="432" y2="216" stroke="var(--svg-teal)" stroke-width="2.2" marker-end="url(#arr-c29)" />
+
+  <!-- Stage 3 -->
+  <rect x="436" y="130" width="184" height="172" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="436" y="130" width="184" height="28" rx="8" fill="var(--svg-teal)" />
+  <text x="528" y="148" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">③ 予防的対策（恒久更新）</text>
+  <text x="446" y="177" font-size="10" font-weight="700" fill="var(--svg-teal)">老朽管・鉛管の計画更新</text>
+  <text x="446" y="196" font-size="9.8" fill="var(--svg-ink)">・経年管（ACP・CIP等）の更新</text>
+  <text x="446" y="213" font-size="9.8" fill="var(--svg-ink)">・耐震管（GX形・PE管等）採用</text>
+  <text x="446" y="230" font-size="9.8" fill="var(--svg-ink)">・鉛製給水管の計画的解消</text>
+  <text x="446" y="247" font-size="9.8" fill="var(--svg-ink)">・電食・腐食環境への防食工</text>
+  <rect x="446" y="262" width="164" height="28" rx="4" fill="var(--svg-teal-soft)" />
+  <text x="528" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">漏水しにくい管網へ根本再構築</text>
+
+  <!-- Bottom: Multi-faceted Effects & Risks -->
+  <rect x="20" y="314" width="600" height="92" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="334" font-size="11" font-weight="700" fill="var(--svg-ink)">漏水防止の複合効果と実施時のリスク管理</text>
+
+  <rect x="32" y="344" width="136" height="52" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="100" y="361" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">経営・環境効果</text>
+  <text x="100" y="377" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">動力・薬品費削減</text>
+  <text x="100" y="391" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">省エネ・水源保全</text>
+
+  <rect x="178" y="344" width="136" height="52" rx="6" fill="var(--svg-green-soft)" />
+  <text x="246" y="361" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">安全・衛生効果</text>
+  <text x="246" y="377" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">地下空洞陥没防止</text>
+  <text x="246" y="391" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">負圧時汚水吸込防</text>
+
+  <rect x="324" y="344" width="136" height="52" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="392" y="361" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">計画外修繕の低減</text>
+  <text x="392" y="377" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">漏水多発路線を優先</text>
+  <text x="392" y="391" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">アセットマネジメント</text>
+
+  <rect x="470" y="344" width="138" height="52" rx="6" fill="var(--svg-red-soft)" />
+  <text x="539" y="361" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">留意すべきリスク</text>
+  <text x="539" y="377" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">減圧時の高台圧不足</text>
+  <text x="539" y="391" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">修繕通水時の濁水</text>
+</svg>

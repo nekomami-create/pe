@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="下水道管と水道管の劣化・道路陥没メカニズム対比およびストックマネジメントDB図">
+  <defs>
+    <marker id="arr-c83" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+    <marker id="arr-c83-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c83-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">管路劣化・道路陥没メカニズム対比とストックマネジメント（上下一体DB）</text>
+  <text x="20" y="45" font-size="10.5" fill="var(--svg-muted)">下水道管（自然流下・H₂S硫酸腐食）と水道管（圧力管・外面腐食/噴出洗掘）の違いを押さえ計画更新</text>
+
+  <!-- Left Panel: Sewerage Pipe (Gravity, H2S Corrosion, Collapse) -->
+  <rect x="20" y="56" width="292" height="224" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <rect x="20" y="56" width="292" height="24" rx="8" fill="var(--svg-amber)" />
+  <rect x="20" y="68" width="292" height="12" fill="var(--svg-amber)" />
+  <text x="166" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">下水道管（自然流下・H₂S硫酸腐食）</text>
+
+  <!-- Road Surface with Sinkhole Dip -->
+  <path d="M 32 104 L 120 104 Q 166 122 212 104 L 300 104" fill="none" stroke="var(--svg-ink)" stroke-width="2.5" />
+  <rect x="108" y="85" width="116" height="16" rx="4" fill="var(--svg-red)" />
+  <text x="166" y="97" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">道路陥没（八潮市事例等）</text>
+
+  <!-- Soil Cavity -->
+  <ellipse cx="166" cy="134" rx="42" ry="18" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" stroke-dasharray="4 2" />
+  <text x="166" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">路面下空洞</text>
+
+  <!-- Gravity Pipe Cross Section -->
+  <circle cx="166" cy="184" r="34" fill="var(--svg-bg)" stroke="var(--svg-ink)" stroke-width="2.2" />
+  <!-- Sewage at bottom half -->
+  <path d="M 134 192 A 34 34 0 0 0 198 192 Z" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <!-- Crown corrosion -->
+  <path d="M 146 156 Q 166 146 186 156" fill="none" stroke="var(--svg-red)" stroke-width="4" />
+  <line x1="166" y1="186" x2="166" y2="162" stroke="var(--svg-red)" stroke-width="1.5" marker-end="url(#arr-c83-r)" />
+  <text x="166" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">汚水(嫌気)</text>
+
+  <!-- Annotations Left/Right of Pipe -->
+  <text x="34" y="162" font-size="9.5" font-weight="700" fill="var(--svg-red)">管頂：H₂S酸化</text>
+  <text x="34" y="179" font-size="9.5" fill="var(--svg-ink)">→硫酸(H₂SO₄)腐食</text>
+  <text x="34" y="196" font-size="9.5" fill="var(--svg-ink)">→破損・土砂吸込</text>
+
+  <text x="208" y="162" font-size="9.5" font-weight="700" fill="var(--svg-ink)">大口径・伏越</text>
+  <text x="208" y="179" font-size="9.5" fill="var(--svg-muted)">気相部で腐食集中</text>
+  <text x="208" y="196" font-size="9.5" fill="var(--svg-muted)">不明水浸入も誘発</text>
+
+  <!-- Inspection & Rehab Pills -->
+  <rect x="30" y="226" width="272" height="46" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="38" y="243" font-size="9.8" font-weight="700" fill="var(--svg-amber)">点検DX：</text>
+  <text x="90" y="243" font-size="9.8" fill="var(--svg-ink)">TVカメラ・潜行目視・空洞探査・AI診断</text>
+  <text x="38" y="262" font-size="9.8" font-weight="700" fill="var(--svg-teal)">更生策：</text>
+  <text x="90" y="262" font-size="9.8" fill="var(--svg-ink)">管更生（反転/形成/製管）・防食被覆</text>
+
+  <!-- Right Panel: Water Supply Pipe (Pressurized, External Corrosion, Washout) -->
+  <rect x="328" y="56" width="292" height="224" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <rect x="328" y="56" width="292" height="24" rx="8" fill="var(--svg-blue)" />
+  <rect x="328" y="68" width="292" height="12" fill="var(--svg-blue)" />
+  <text x="474" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">水道管（圧力管・外面腐食/噴出洗掘）</text>
+
+  <!-- Road Surface -->
+  <path d="M 340 104 L 428 104 Q 474 118 520 104 L 608 104" fill="none" stroke="var(--svg-ink)" stroke-width="2.5" />
+  <rect x="416" y="85" width="116" height="16" rx="4" fill="var(--svg-red)" />
+  <text x="474" y="97" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">噴出洗掘陥没＋断水</text>
+
+  <!-- Washout Cavity -->
+  <ellipse cx="474" cy="134" rx="42" ry="18" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" stroke-dasharray="4 2" />
+  <text x="474" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">洗掘・空洞化</text>
+
+  <!-- Pressurized Pipe Cross Section -->
+  <circle cx="474" cy="184" r="28" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="2.5" />
+  <text x="474" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">満水</text>
+  <text x="474" y="197" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">高水圧</text>
+  <!-- Water jet upward -->
+  <line x1="474" y1="156" x2="474" y2="144" stroke="var(--svg-blue)" stroke-width="2.2" marker-end="url(#arr-c83-b)" />
+
+  <text x="342" y="162" font-size="9.5" font-weight="700" fill="var(--svg-red)">外面腐食・継手離脱</text>
+  <text x="342" y="179" font-size="9.5" fill="var(--svg-ink)">→高圧漏水で土砂流出</text>
+  <text x="342" y="196" font-size="9.5" fill="var(--svg-ink)">→負圧時は汚水吸込</text>
+
+  <text x="512" y="162" font-size="9.5" font-weight="700" fill="var(--svg-blue)">重点管路</text>
+  <text x="512" y="179" font-size="9.5" fill="var(--svg-muted)">老朽鋳鉄管・</text>
+  <text x="512" y="196" font-size="9.5" fill="var(--svg-muted)">重要施設接続管</text>
+
+  <!-- Inspection & Rehab Pills -->
+  <rect x="338" y="226" width="272" height="46" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="346" y="243" font-size="9.8" font-weight="700" fill="var(--svg-blue)">点検DX：</text>
+  <text x="398" y="243" font-size="9.8" fill="var(--svg-ink)">衛星SAR・音聴調査・漏水センサー</text>
+  <text x="346" y="262" font-size="9.8" font-weight="700" fill="var(--svg-teal)">更新策：</text>
+  <text x="398" y="262" font-size="9.8" fill="var(--svg-ink)">不断水更新・耐震管(GX形等)へ布設替</text>
+
+  <!-- Bottom Unified Stock Management & Joint DB -->
+  <rect x="20" y="290" width="600" height="116" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="32" y="311" font-size="11.5" font-weight="700" fill="var(--svg-teal)">ストックマネジメント（アセットマネジメント）と上下水道一体データベース</text>
+
+  <rect x="32" y="320" width="174" height="78" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="119" y="338" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">① リスク評価・優先順位</text>
+  <text x="42" y="357" font-size="9.5" fill="var(--svg-ink)">・影響度×健全度マトリクス</text>
+  <text x="42" y="373" font-size="9.5" fill="var(--svg-ink)">・大口径/重要施設管を優先</text>
+  <text x="42" y="389" font-size="9.5" fill="var(--svg-muted)">・調査漏れは定期見直し</text>
+
+  <line x1="206" y1="357" x2="226" y2="357" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c83)" />
+
+  <rect x="230" y="320" width="174" height="78" rx="6" fill="var(--svg-green-soft)" />
+  <text x="317" y="338" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">② LCC平準化と改築計画</text>
+  <text x="240" y="357" font-size="9.5" fill="var(--svg-ink)">・劣化予測から修繕/改築</text>
+  <text x="240" y="373" font-size="9.5" fill="var(--svg-ink)">　コストの集中山を平準化</text>
+  <text x="240" y="389" font-size="9.5" fill="var(--svg-muted)">・予防保全型への転換</text>
+
+  <line x1="404" y1="357" x2="424" y2="357" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c83)" />
+
+  <rect x="428" y="320" width="180" height="78" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="518" y="338" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">③ 上下水道一体DB</text>
+  <text x="438" y="357" font-size="9.5" fill="var(--svg-ink)">・管路電子台帳・点検履歴統合</text>
+  <text x="438" y="373" font-size="9.5" fill="var(--svg-ink)">・共同掘削・同時更新の調整</text>
+  <text x="438" y="389" font-size="9.5" fill="var(--svg-muted)">・DXロードマップ(R9末100%)</text>
+</svg>

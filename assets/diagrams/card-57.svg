@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道事業のカーボンニュートラル戦略（消費電力内訳と省エネ・創エネ・BCP両立）">
+  <defs>
+    <marker id="arr-c57" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">水道事業のカーボンニュートラル（2050年GHG排出実質ゼロ戦略）</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">国内総電力の約1%（約74億kWh/年）を消費。送配水ポンプ約7〜8割の削減と創エネ・BCPを統合</text>
+
+  <!-- Left Panel: Power Consumption Breakdown -->
+  <rect x="20" y="56" width="276" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="34" y="78" font-size="11.5" font-weight="700" fill="var(--svg-blue)">水道事業の消費電力内訳（主戦場）</text>
+
+  <!-- Stacked Horizontal Bar -->
+  <rect x="34" y="94" width="184" height="36" fill="var(--svg-blue)" />
+  <rect x="218" y="94" width="44" height="36" fill="var(--svg-teal)" />
+  <rect x="262" y="94" width="20" height="36" fill="var(--svg-amber)" />
+  <text x="126" y="117" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">送配水ポンプ 約7〜8割</text>
+  <text x="240" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">浄水</text>
+
+  <!-- Breakdown Details -->
+  <rect x="34" y="142" width="248" height="48" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="44" y="161" font-size="10.2" font-weight="700" fill="var(--svg-blue)">① 送配水・導水ポンプ動力（約70〜80%）</text>
+  <text x="44" y="179" font-size="9.5" fill="var(--svg-ink)">漏水による無効動力＋過剰水圧損失が焦点</text>
+
+  <rect x="34" y="198" width="248" height="48" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="44" y="217" font-size="10.2" font-weight="700" fill="var(--svg-teal)">② 浄水処理動力（約15〜20%）</text>
+  <text x="44" y="235" font-size="9.5" fill="var(--svg-ink)">高度浄水（オゾン等）は電力増加要因に注意</text>
+
+  <rect x="34" y="254" width="248" height="30" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="44" y="273" font-size="9.8" font-weight="700" fill="var(--svg-amber)">③ 管理棟空調・照明等（約5〜10%）</text>
+
+  <!-- Right Panel: Energy Saving x Generation x Procurement -->
+  <rect x="308" y="56" width="312" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <text x="322" y="78" font-size="11.5" font-weight="700" fill="var(--svg-green)">脱炭素の3アプローチ（省エネ × 創エネ × 調達）</text>
+
+  <rect x="320" y="90" width="288" height="76" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.1" />
+  <text x="330" y="108" font-size="10.5" font-weight="700" fill="var(--svg-green)">① 省エネ（需要・無効動力とポンプ損失削減）</text>
+  <text x="330" y="126" font-size="9.5" fill="var(--svg-ink)">・高効率ポンプ・インバータ導入・適正規模化</text>
+  <text x="330" y="143" font-size="9.5" fill="var(--svg-ink)">・配水ブロック再編（自然流下活用）</text>
+  <text x="330" y="160" font-size="9.5" fill="var(--svg-ink)">・漏水防止（有収率向上）で無効送水量を圧縮</text>
+
+  <rect x="320" y="172" width="288" height="60" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="330" y="190" font-size="10.5" font-weight="700" fill="var(--svg-teal)">② 創エネ（未利用エネルギー活用）</text>
+  <text x="330" y="208" font-size="9.5" fill="var(--svg-ink)">・導水路・着水井等の余剰落差で小水力発電</text>
+  <text x="330" y="225" font-size="9.5" fill="var(--svg-ink)">・浄水場・配水池の広大な上部空間で太陽光発電</text>
+
+  <rect x="320" y="238" width="288" height="46" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="330" y="256" font-size="10.5" font-weight="700" fill="var(--svg-blue)">③ 再エネ電力調達（PPA・非化石証書）</text>
+  <text x="330" y="274" font-size="9.5" fill="var(--svg-ink)">・オンサイト/オフサイトPPA＋地域新電力連携</text>
+
+  <!-- Bottom Band: Constraints (BCP, Water Pressure, Residual Chlorine) -->
+  <rect x="20" y="304" width="600" height="102" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <text x="34" y="325" font-size="11.5" font-weight="700" fill="var(--svg-amber)">トレードオフ解消：安定給水制約（水圧・水質）と災害時強靱化（BCP）の両立</text>
+
+  <rect x="34" y="336" width="184" height="58" rx="6" fill="var(--svg-card)" />
+  <text x="126" y="354" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">① 給水制約（絶対優先）</text>
+  <text x="126" y="372" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">過度な減圧・滞留を禁止し</text>
+  <text x="126" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">≧0.15MPa・残塩≧0.1mg/L</text>
+
+  <rect x="228" y="336" width="184" height="58" rx="6" fill="var(--svg-card)" />
+  <text x="320" y="354" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">② 系統変動・処理優先</text>
+  <text x="320" y="372" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">再エネ出力変動は蓄電池で吸収</text>
+  <text x="320" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水量・水質優先の運転ルール化</text>
+
+  <rect x="422" y="336" width="184" height="58" rx="6" fill="var(--svg-card)" />
+  <text x="514" y="354" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">③ 災害時非常用電源(BCP)</text>
+  <text x="514" y="372" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">太陽光＋小水力＋蓄電池を</text>
+  <text x="514" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">停電時の自立給水電源に活用</text>
+</svg>

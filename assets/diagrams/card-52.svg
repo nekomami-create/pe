@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="広域連携メニューの段階的選択と連絡管融通・滞留水質対策">
+  <defs>
+    <marker id="arr-c52" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+    <marker id="arr-c52-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">広域連携の段階的メニュー（ハード・ソフト連携とネットワーク化）</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">料金格差等で直ちに事業統合できなくても、地域実情に応じた段階導入でスケールメリットを発揮</text>
+
+  <!-- Spectrum Header Bar -->
+  <text x="24" y="65" font-size="10" font-weight="700" fill="var(--svg-green)">低障壁・早期着手（ソフト中心）</text>
+  <line x1="205" y1="61" x2="430" y2="61" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c52)" />
+  <text x="618" y="65" text-anchor="end" font-size="10" font-weight="700" fill="var(--svg-amber)">高度連携・経営統合（要合意形成）</text>
+
+  <!-- 5 Spectrum Cards -->
+  <rect x="20" y="74" width="112" height="102" rx="7" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.3" />
+  <text x="76" y="93" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">① 事務・検査</text>
+  <text x="76" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">共同委託</text>
+  <text x="76" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水質検査・料金徴収</text>
+  <text x="76" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・資材調達を共同化</text>
+  <text x="76" y="164" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">料金統一不要</text>
+
+  <line x1="132" y1="125" x2="140" y2="125" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c52)" />
+
+  <rect x="142" y="74" width="112" height="102" rx="7" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="198" y="93" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">② 連絡管による</text>
+  <text x="198" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">相互融通</text>
+  <text x="198" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">隣接管網を接続し</text>
+  <text x="198" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">災害・渇水時に融通</text>
+  <text x="198" y="164" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">強靱化に即効性</text>
+
+  <line x1="254" y1="125" x2="262" y2="125" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c52)" />
+
+  <rect x="264" y="74" width="112" height="102" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="320" y="93" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">③ 施設共同化</text>
+  <text x="320" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">・統廃合</text>
+  <text x="320" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場を共同設置・</text>
+  <text x="320" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">更新し遊休施設廃止</text>
+  <text x="320" y="164" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">投資・維持費圧縮</text>
+
+  <line x1="376" y1="125" x2="384" y2="125" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c52)" />
+
+  <rect x="386" y="74" width="112" height="102" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <text x="442" y="93" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">④ 管理一体運営</text>
+  <text x="442" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">（一部事務組合等）</text>
+  <text x="442" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">SCADA監視制御と</text>
+  <text x="442" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">技術職員・PPPを統合</text>
+  <text x="442" y="164" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">資産所有は各市町</text>
+
+  <line x1="498" y1="125" x2="506" y2="125" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c52)" />
+
+  <rect x="508" y="74" width="112" height="102" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="564" y="93" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">⑤ 事業統合</text>
+  <text x="564" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">（経営一体化）</text>
+  <text x="564" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">企業団等へ統合し</text>
+  <text x="564" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">会計・料金を一体化</text>
+  <text x="564" y="164" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">料金格差が最大障壁</text>
+
+  <!-- Lower Left: Network Schematic -->
+  <rect x="20" y="188" width="320" height="218" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="34" y="209" font-size="11.5" font-weight="700" fill="var(--svg-teal)">施設共同化・連絡管ネットワーク模式図</text>
+
+  <!-- City A Plant -->
+  <rect x="34" y="226" width="88" height="62" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="78" y="246" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-blue)">A市 共同浄水場</text>
+  <text x="78" y="263" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">（更新・集約）</text>
+  <text x="78" y="279" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">適正規模へ最適化</text>
+
+  <!-- Town B Old Plant (Decommissioned) -->
+  <rect x="34" y="314" width="88" height="48" rx="6" fill="var(--svg-bg)" stroke="var(--svg-muted)" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="78" y="334" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-muted)">B町 老朽浄水場</text>
+  <text x="78" y="352" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">廃止・統廃合</text>
+
+  <!-- Connecting Pipe -->
+  <line x1="122" y1="257" x2="236" y2="257" stroke="var(--svg-blue)" stroke-width="3.5" marker-end="url(#arr-c52-b)" />
+  <path d="M 160 257 L 160 326 L 236 326" fill="none" stroke="var(--svg-blue)" stroke-width="3" marker-end="url(#arr-c52-b)" />
+
+  <!-- Valve & Booster Chlorination on Connecting Pipe -->
+  <rect x="144" y="224" width="86" height="22" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="187" y="239" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">流量計・制御弁</text>
+
+  <circle cx="195" cy="326" r="10" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="195" y="330" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">Cl</text>
+  <text x="195" y="352" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">追加塩素注入</text>
+
+  <!-- Distribution Reservoirs -->
+  <rect x="240" y="232" width="88" height="48" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="284" y="252" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-teal)">A市 配水池</text>
+  <text x="284" y="269" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水質・残塩監視</text>
+
+  <rect x="240" y="302" width="88" height="48" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="284" y="322" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-teal)">B町 配水池</text>
+  <text x="284" y="339" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">連絡管相互融通</text>
+
+  <text x="34" y="390" font-size="9.8" font-weight="700" fill="var(--svg-red)">注意：管路延伸により滞留時間増・流向反転・残塩低下</text>
+
+  <!-- Lower Right: Barriers & Technical Measures -->
+  <rect x="350" y="188" width="270" height="218" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="364" y="209" font-size="11.5" font-weight="700" fill="var(--svg-amber)">障壁と技術・制度上のリスク対策</text>
+
+  <rect x="362" y="219" width="246" height="60" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="372" y="237" font-size="10.2" font-weight="700" fill="var(--svg-amber)">① 制度・合意障壁（料金格差・負担）</text>
+  <text x="372" y="254" font-size="9.5" fill="var(--svg-ink)">水源構成や老朽度差で料金格差が大きい場合、</text>
+  <text x="372" y="271" font-size="9.5" fill="var(--svg-ink)">統合に固執せず①〜④から段階導入＋協定化</text>
+
+  <rect x="362" y="285" width="246" height="60" rx="6" fill="var(--svg-red-soft)" />
+  <text x="372" y="303" font-size="10.2" font-weight="700" fill="var(--svg-red)">② 水質・水理リスク（滞留・残塩低下）</text>
+  <text x="372" y="320" font-size="9.5" fill="var(--svg-ink)">送水距離延伸や相互融通の流向変化に対し、</text>
+  <text x="372" y="337" font-size="9.5" fill="var(--svg-ink)">管網水理・水質解析、追加塩素、洗管を徹底</text>
+
+  <rect x="362" y="351" width="246" height="46" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="372" y="369" font-size="10.2" font-weight="700" fill="var(--svg-blue)">③ 災害時・平時の責任境界明確化</text>
+  <text x="372" y="387" font-size="9.5" fill="var(--svg-ink)">受水点水質基準・緊急遮断操作・費用分担</text>
+</svg>

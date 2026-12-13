@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="上下水道DX推進ロードマップの4つの柱と令和9年度末100%目標の図解">
+  <defs>
+    <marker id="arr-c72" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">上下水道DX推進ロードマップ：4つの柱とR9年度末100%目標</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">国交省が上下水道共通で推進するデジタル基盤転換（業務標準化・電子台帳・技術カタログ・可視化）</text>
+
+  <!-- Milestone KPI Banner -->
+  <rect x="20" y="56" width="600" height="54" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <rect x="30" y="64" width="142" height="38" rx="6" fill="var(--svg-blue)" />
+  <text x="101" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">マイルストーン</text>
+  <text x="101" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">令和9年度末(2027)</text>
+
+  <rect x="184" y="64" width="206" height="38" rx="6" fill="var(--svg-card)" stroke="var(--svg-blue)" />
+  <text x="287" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">KPI① メンテナンスDX導入</text>
+  <text x="287" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">全国事業体で 100% 達成</text>
+
+  <rect x="400" y="64" width="210" height="38" rx="6" fill="var(--svg-card)" stroke="var(--svg-teal)" />
+  <text x="505" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">KPI② 管路情報の電子管理</text>
+  <text x="505" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">全自治体で 100% 電子化</text>
+
+  <!-- 4 Official Pillars (2x2 Grid) -->
+  <!-- Pillar 1 -->
+  <rect x="20" y="120" width="294" height="96" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="30" y="128" width="274" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="167" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">柱① 業務の共通化</text>
+  <text x="32" y="168" font-size="10" font-weight="700" fill="var(--svg-blue)">課題：自治体独自仕様の乱立による非効率</text>
+  <text x="32" y="186" font-size="9.8" fill="var(--svg-ink)">・点検・修繕・申請様式の標準フォーマット統一</text>
+  <text x="32" y="203" font-size="9.8" fill="var(--svg-ink)">・広域での業務共同化・システム共同利用を促進</text>
+
+  <!-- Pillar 2 -->
+  <rect x="326" y="120" width="294" height="96" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <rect x="336" y="128" width="274" height="22" rx="4" fill="var(--svg-teal)" />
+  <text x="473" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">柱② 情報整備・管理の標準化</text>
+  <text x="338" y="168" font-size="10" font-weight="700" fill="var(--svg-teal)">課題：紙台帳・データ連携不全</text>
+  <text x="338" y="186" font-size="9.8" fill="var(--svg-ink)">・紙台帳からGIS/電子管路台帳への完全移行</text>
+  <text x="338" y="203" font-size="9.8" fill="var(--svg-ink)">・上下水道・道路埋設物データの連携標準化</text>
+
+  <!-- Pillar 3 -->
+  <rect x="20" y="224" width="294" height="96" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <rect x="30" y="232" width="274" height="22" rx="4" fill="var(--svg-amber)" />
+  <text x="167" y="247" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">柱③ DX技術の普及促進（技術カタログ）</text>
+  <text x="32" y="272" font-size="10" font-weight="700" fill="var(--svg-amber)">課題：中小事業体のDX技術選定ノウハウ不足</text>
+  <text x="32" y="290" font-size="9.8" fill="var(--svg-ink)">・「上下水道DX技術カタログ」で実装技術を一覧化</text>
+  <text x="32" y="307" font-size="9.8" fill="var(--svg-ink)">・AI漏水検知・衛星・ドローン・スマートメーター普及</text>
+
+  <!-- Pillar 4 -->
+  <rect x="326" y="224" width="294" height="96" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <rect x="336" y="232" width="274" height="22" rx="4" fill="var(--svg-green)" />
+  <text x="473" y="247" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">柱④ 現状の可視化（政策ダッシュボード）</text>
+  <text x="338" y="272" font-size="10" font-weight="700" fill="var(--svg-green)">課題：老朽度・耐震化・DX進捗の把握遅れ</text>
+  <text x="338" y="290" font-size="9.8" fill="var(--svg-ink)">・「政策ダッシュボード」で全国事業体の状況可視化</text>
+  <text x="338" y="307" font-size="9.8" fill="var(--svg-ink)">・類似団体比較・住民説明・国費支援判断に活用</text>
+
+  <!-- Bottom Cybersecurity & BCP Panel -->
+  <rect x="20" y="330" width="600" height="76" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="34" y="350" font-size="11.5" font-weight="700" fill="var(--svg-red)">DX統合に伴うサイバーリスク対策（ゼロトラスト＋障害時BCP）</text>
+  <text x="34" y="369" font-size="10" fill="var(--svg-ink)">・ゼロトラスト対策：監視制御系（OT）と情報系（IT）のネットワーク分離・多要素認証・異常検知監視</text>
+  <text x="34" y="387" font-size="10" fill="var(--svg-ink)">・ローカル代替手順：通信途絶・システム停止時でも現場手動運転とオフライン図面で給水を継続するBCP</text>
+</svg>

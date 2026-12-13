@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="地盤液状化対策と耐震管路 鎖構造と砕石埋戻しの断面図">
+  <defs>
+    <marker id="arr-c47" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c47-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">地盤液状化対策と耐震管路（離脱防止継手・鎖構造）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">過剰間隙水圧上昇による浮上・側方流動に対し、砕石埋戻しと鎖構造化・可とう継手で通水を維持</text>
+
+  <!-- Left Panel: Unprotected Liquefaction Damage -->
+  <rect x="20" y="58" width="292" height="236" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="32" y="78" font-size="11.5" font-weight="700" fill="var(--svg-red)">① 液状化被害機構（未対策管路）</text>
+
+  <!-- Ground & Saturated Sand -->
+  <rect x="32" y="114" width="268" height="114" fill="var(--svg-amber-soft)" />
+  <path d="M 32 114 L 110 114 L 122 124 L 154 124 L 166 114 L 300 114" fill="none" stroke="var(--svg-ink)" stroke-width="1.6" />
+  <text x="138" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">噴砂・地盤沈下</text>
+  <line x1="32" y1="136" x2="300" y2="136" stroke="var(--svg-blue)" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="294" y="132" text-anchor="end" font-size="9.5" fill="var(--svg-blue)">地下水位（飽和砂質土）</text>
+
+  <!-- Rigid Structure on left -->
+  <rect x="34" y="104" width="44" height="124" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <text x="56" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">構造物</text>
+  <text x="56" y="174" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">配水池</text>
+
+  <!-- Uplifted / Pulled Pipe -->
+  <path d="M 78 188 L 112 182 L 176 154 L 242 158 L 288 164" fill="none" stroke="var(--svg-red)" stroke-width="5" />
+  <!-- Joint Pull-out Break -->
+  <rect x="172" y="148" width="12" height="12" fill="var(--svg-bg)" stroke="var(--svg-red)" stroke-width="2" />
+  <text x="178" y="143" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">継手抜出し・漏水</text>
+
+  <!-- Shear Break at structure interface -->
+  <circle cx="82" cy="187" r="7" fill="none" stroke="var(--svg-red)" stroke-width="2" />
+  <text x="128" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">境界の不等沈下破断</text>
+
+  <!-- Pore pressure & lateral flow arrows -->
+  <line x1="210" y1="214" x2="210" y2="170" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c47)" />
+  <line x1="252" y1="214" x2="252" y2="170" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c47)" />
+  <line x1="224" y1="186" x2="282" y2="186" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c47)" />
+  <text x="248" y="202" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">側方流動</text>
+
+  <text x="166" y="250" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">過剰間隙水圧上昇 → 有効応力消失</text>
+  <text x="166" y="267" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">管の浮上・沈下・継手離脱（内圧も抜出し助長）</text>
+  <text x="166" y="283" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">※剛構造物接合部が最大の弱点</text>
+
+  <!-- Right Panel: Countermeasures -->
+  <rect x="328" y="58" width="292" height="236" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="340" y="78" font-size="11.5" font-weight="700" fill="var(--svg-teal)">② 液状化対策（鎖構造＋砕石埋戻し）</text>
+
+  <!-- Ground & Crushed Stone Backfill Trench -->
+  <rect x="340" y="114" width="268" height="114" fill="var(--svg-blue-soft)" />
+  <line x1="340" y1="114" x2="608" y2="114" stroke="var(--svg-ink)" stroke-width="1.6" />
+  <rect x="392" y="140" width="212" height="68" rx="4" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" stroke-dasharray="4 2" />
+  <text x="504" y="155" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">砕石埋戻し（間隙水圧消散・浮上抑制）</text>
+
+  <!-- Rigid Structure -->
+  <rect x="342" y="104" width="44" height="124" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <text x="364" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">構造物</text>
+  <text x="364" y="174" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">配水池</text>
+
+  <!-- Flexible Joint + Seismic Pipe (Chain Structure) -->
+  <rect x="386" y="172" width="22" height="16" rx="3" fill="var(--svg-amber)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <line x1="408" y1="180" x2="598" y2="180" stroke="var(--svg-teal)" stroke-width="5.5" />
+  <!-- Lock ring joints -->
+  <rect x="468" y="173" width="12" height="14" rx="2" fill="var(--svg-blue)" stroke="var(--svg-ink)" stroke-width="1" />
+  <rect x="538" y="173" width="12" height="14" rx="2" fill="var(--svg-blue)" stroke="var(--svg-ink)" stroke-width="1" />
+
+  <text x="412" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">可とう継手</text>
+  <line x1="397" y1="136" x2="397" y2="170" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="508" y="201" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">離脱防止継手（NS形・GX形等）</text>
+
+  <!-- Chain capability arrows -->
+  <line x1="454" y1="220" x2="494" y2="220" stroke="var(--svg-teal)" stroke-width="1.6" marker-start="url(#arr-c47-t)" marker-end="url(#arr-c47-t)" />
+  <text x="504" y="224" font-size="9.5" fill="var(--svg-ink)">伸縮・屈曲＋抜出し阻止</text>
+
+  <text x="474" y="250" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">耐震管種で「鎖構造化」し地盤変位に追従</text>
+  <text x="474" y="267" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・NS形・GX形ダクタイル鋳鉄管</text>
+  <text x="474" y="283" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・配水用ポリエチレン管（PE管）・溶接鋼管</text>
+
+  <!-- Bottom 3 Cards -->
+  <rect x="20" y="306" width="194" height="102" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="117" y="326" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">① 危険区域の抽出</text>
+  <text x="30" y="346" font-size="10" fill="var(--svg-ink)">・液状化ハザードマップ参照</text>
+  <text x="30" y="363" font-size="10" fill="var(--svg-ink)">・埋戻し材（砕石・固化処理）</text>
+  <text x="30" y="380" font-size="10" fill="var(--svg-ink)">　による過剰間隙水圧消散</text>
+  <text x="30" y="398" font-size="9.5" fill="var(--svg-muted)">・重要路線を優先布設替</text>
+
+  <rect x="223" y="306" width="194" height="102" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="320" y="326" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">② 鎖構造と接合部対策</text>
+  <text x="233" y="346" font-size="10" fill="var(--svg-ink)">・伸縮量（管長±1%）と曲げ角</text>
+  <text x="233" y="363" font-size="10" fill="var(--svg-ink)">・離脱阻止力（3D kN級）</text>
+  <text x="233" y="380" font-size="10" fill="var(--svg-ink)">・配水池・橋台等の境界へ</text>
+  <text x="233" y="398" font-size="9.5" fill="var(--svg-ink)">　可とう継手を必ず設置</text>
+
+  <rect x="426" y="306" width="194" height="102" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="523" y="326" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">③ 残余リスクへの備え</text>
+  <text x="436" y="346" font-size="10" fill="var(--svg-ink)">・過大な側方流動（許容曲げ</text>
+  <text x="436" y="363" font-size="10" fill="var(--svg-ink)">　超過）の恐れがある箇所は</text>
+  <text x="436" y="380" font-size="10" fill="var(--svg-ink)">　迂回ルート・連絡管を確保</text>
+  <text x="436" y="398" font-size="9.5" fill="var(--svg-muted)">・発災後の点検・応急資機材整備</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="下水汚泥の資源化・創エネとN2O対策および水道脱炭素連携のフロー図">
+  <defs>
+    <marker id="arr-c82" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+    <marker id="arr-c82-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+    <marker id="arr-c82-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c82-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">下水汚泥の創エネ・資源化とN₂O抑制（脱炭素・カーボンニュートラル）</text>
+  <text x="20" y="45" font-size="10.5" fill="var(--svg-muted)">バイオガス発電・850℃以上高温焼却・リン回収を軸に、水道の省エネ/小水力とあわせ部門全体でGHG削減</text>
+
+  <!-- Left Input Column: Sludge -->
+  <rect x="20" y="96" width="110" height="164" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.6" />
+  <text x="75" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-amber)">下水汚泥</text>
+  <text x="75" y="141" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">生汚泥・余剰汚泥</text>
+  <line x1="32" y1="152" x2="118" y2="152" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="75" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">濃縮・前処理</text>
+  <text x="75" y="189" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">夾雑物除去・</text>
+  <text x="75" y="205" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">バイオマス混合消化</text>
+  <rect x="30" y="218" width="90" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="75" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">B-DASH技術活用</text>
+
+  <!-- Branch Arrows from Sludge -->
+  <path d="M 130 130 L 160 130 L 160 94 L 184 94" fill="none" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arr-c82-g)" />
+  <line x1="130" y1="180" x2="184" y2="180" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c82-r)" />
+  <path d="M 130 230 L 160 230 L 160 268 L 184 268" fill="none" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c82-t)" />
+
+  <!-- Row 1: Anaerobic Digestion & Biogas Power -->
+  <rect x="188" y="56" width="432" height="78" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.5" />
+  <rect x="198" y="64" width="120" height="62" rx="6" fill="var(--svg-green-soft)" />
+  <text x="258" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">嫌気性消化</text>
+  <text x="258" y="101" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">中温(約37℃)等</text>
+  <text x="258" y="117" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">有機物減量・安定化</text>
+
+  <line x1="318" y1="95" x2="342" y2="95" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arr-c82-g)" />
+
+  <rect x="346" y="64" width="124" height="62" rx="6" fill="var(--svg-green-soft)" />
+  <text x="408" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">バイオガス発電</text>
+  <text x="408" y="101" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">コージェネ（電＋熱）</text>
+  <text x="408" y="117" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">都市ガス導管注入</text>
+
+  <rect x="480" y="64" width="130" height="62" rx="6" fill="var(--svg-bg)" stroke="var(--svg-green)" stroke-width="1" />
+  <text x="545" y="83" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">投資効率・消化不良</text>
+  <text x="545" y="101" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">小規模場は広域集約</text>
+  <text x="545" y="117" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・食品残渣混合消化</text>
+
+  <!-- Row 2: High-efficiency Dewatering + High-temp Incineration (N2O) -->
+  <rect x="188" y="142" width="432" height="82" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <rect x="198" y="152" width="114" height="62" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="255" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">高効率脱水</text>
+  <text x="255" y="189" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">低含水率ケーキ</text>
+  <text x="255" y="205" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">補助燃料削減</text>
+
+  <line x1="312" y1="183" x2="334" y2="183" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c82-r)" />
+
+  <rect x="338" y="152" width="136" height="62" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="406" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-red)">高温焼却（≧850℃）</text>
+  <text x="406" y="188" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">N₂O を熱分解抑制</text>
+  <text x="406" y="204" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">廃熱回収・燃料化</text>
+
+  <!-- GWP 265 Badge -->
+  <rect x="482" y="152" width="128" height="62" rx="6" fill="var(--svg-red)" />
+  <text x="546" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">N₂O GWP = 265倍</text>
+  <text x="546" y="187" text-anchor="middle" font-size="9.5" fill="#ffffff">（R6.4温対法改正</text>
+  <text x="546" y="203" text-anchor="middle" font-size="9.5" fill="#ffffff">・AR5値に準拠）</text>
+
+  <!-- Row 3: Phosphorus Recovery, Fertilizer, Energy-saving Aeration -->
+  <rect x="188" y="232" width="432" height="76" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="198" y="240" width="204" height="60" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="300" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">リン回収・肥料化（資源循環）</text>
+  <text x="300" y="276" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">消化脱離液・焼却灰からリン回収（MAP等）</text>
+  <text x="300" y="292" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">菌体りん酸肥料化で輸入リン資源依存を低減</text>
+
+  <rect x="412" y="240" width="198" height="60" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="511" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">反応タンク 省エネ曝気</text>
+  <text x="511" y="276" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">最大電力消費源の送風機を最適化</text>
+  <text x="511" y="292" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">アンモニア・DO制御（B-DASH）</text>
+
+  <!-- Bottom Paired Section: Water Supply Coupling + Risk Management -->
+  <rect x="20" y="318" width="294" height="88" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="32" y="339" font-size="11.5" font-weight="700" fill="var(--svg-blue)">水道側の脱炭素主戦場との対比連携</text>
+  <text x="32" y="357" font-size="9.8" fill="var(--svg-ink)">・送配水ポンプの高効率化・インバータ回転数制御</text>
+  <text x="32" y="374" font-size="9.8" fill="var(--svg-ink)">・管路余剰水圧を活かした小水力発電・太陽光PPA</text>
+  <text x="32" y="391" font-size="9.8" fill="var(--svg-ink)">・浄水発生土の有効利用（下水汚泥と一体でCN推進）</text>
+
+  <rect x="326" y="318" width="294" height="88" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="338" y="339" font-size="11.5" font-weight="700" fill="var(--svg-amber)">懸念事項・リスク対策</text>
+  <text x="338" y="357" font-size="9.8" fill="var(--svg-ink)">・消化不良/ガス設備故障：前処理徹底＋定期点検・冗長化</text>
+  <text x="338" y="374" font-size="9.8" fill="var(--svg-ink)">・小規模単独処理場の低効率：近隣集約・広域汚泥処理</text>
+  <text x="338" y="391" font-size="9.8" fill="var(--svg-ink)">・肥料化物の品質・重金属管理：用途別基準と販路確保</text>
+</svg>

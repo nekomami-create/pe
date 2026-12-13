@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="浄水場排水・スラッジ処理フロー（排泥池・排水池・濃縮槽・脱水機・有効利用）とクリプト再循環防止の図解">
+  <defs>
+    <marker id="arr-c22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c22-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-amber)" />
+    </marker>
+    <marker id="arr-c22-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c22-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">浄水場排水・スラッジ処理フローと脱水効率・再循環対策</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">排泥・逆洗排水を濃縮（98→95%）・脱水し、放流水質遵守と発生土の減量化・有効利用を図る</text>
+
+  <!-- Main Process Flow Card -->
+  <rect x="20" y="56" width="600" height="214" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 浄水排水・発生土（産業廃棄物）の処理系統</text>
+
+  <!-- Left Inputs: Sludge & Backwash -->
+  <rect x="34" y="92" width="106" height="44" rx="5" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="87" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">沈殿池排泥</text>
+  <text x="87" y="126" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">→ 排泥池(98〜99%)</text>
+
+  <rect x="34" y="156" width="106" height="44" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="87" y="174" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">ろ過逆洗排水</text>
+  <text x="87" y="190" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">→ 排水池(沈降分離)</text>
+
+  <!-- Arrows to Thickener -->
+  <line x1="140" y1="114" x2="184" y2="128" stroke="var(--svg-amber)" stroke-width="1.8" marker-end="url(#arr-c22-a)" />
+  <line x1="140" y1="170" x2="184" y2="152" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c22)" />
+
+  <!-- Thickener -->
+  <rect x="188" y="92" width="114" height="66" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <text x="245" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">濃縮槽</text>
+  <text x="245" y="129" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">含水率 98→95%</text>
+  <text x="245" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">体積 約1/2〜1/3減</text>
+
+  <!-- Arrow Thickener -> Dewatering -->
+  <line x1="302" y1="125" x2="338" y2="125" stroke="var(--svg-amber)" stroke-width="2" marker-end="url(#arr-c22-a)" />
+
+  <!-- Dewatering Machine -->
+  <rect x="342" y="92" width="128" height="66" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="406" y="111" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">脱水機</text>
+  <text x="406" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">加圧・遠心・天日</text>
+  <text x="406" y="144" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">スクリュープレス等</text>
+
+  <!-- Arrow Dewatering -> Reuse -->
+  <line x1="470" y1="125" x2="500" y2="125" stroke="var(--svg-green)" stroke-width="2" marker-end="url(#arr-c22-g)" />
+
+  <!-- Reuse / Cake -->
+  <rect x="504" y="92" width="102" height="66" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <text x="555" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">脱水ケーキ有効利用</text>
+  <text x="555" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">含水率 60〜75%</text>
+  <text x="555" y="144" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">園芸土・セメント</text>
+
+  <!-- Supernatant / Return / Discharge Path (clean bus at y=184 above bottom boxes) -->
+  <path d="M 140 184 L 406 184" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" stroke-dasharray="4 2" />
+  <line x1="245" y1="158" x2="245" y2="184" stroke="var(--svg-blue)" stroke-width="1.6" stroke-dasharray="4 2" />
+  <line x1="406" y1="158" x2="406" y2="184" stroke="var(--svg-blue)" stroke-width="1.6" stroke-dasharray="4 2" />
+  <text x="325" y="178" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">上澄水・脱水分離液</text>
+  <line x1="190" y1="184" x2="190" y2="208" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c22-r)" />
+  <line x1="370" y1="184" x2="370" y2="208" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c22)" />
+
+  <!-- Return Water vs Discharge -->
+  <rect x="34" y="212" width="248" height="46" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="158" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">上澄水返送時のクリプト再循環防止</text>
+  <text x="158" y="245" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">返送系濁度監視・非常時は返送停止し放流</text>
+
+  <rect x="296" y="212" width="310" height="46" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="451" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">放流系統（水質汚濁防止法・SS/pH遵守）</text>
+  <text x="451" y="245" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">分離液・上澄水を安定沈降後に公共用水域へ放流</text>
+
+  <!-- Bottom Section: Efficiency Improvement & Risks -->
+  <rect x="20" y="280" width="600" height="126" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="300" font-size="11.5" font-weight="700" fill="var(--svg-ink)">② 濃縮・脱水効率の低下要因と改善策（藻類・高濁度変動・無毒性配慮）</text>
+
+  <rect x="34" y="310" width="182" height="84" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="125" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">原水変動による比抵抗上昇</text>
+  <text x="42" y="345" font-size="9.5" fill="var(--svg-ink)">・高濁度や藻類・有機物増で</text>
+  <text x="42" y="360" font-size="9.5" fill="var(--svg-ink)">　親水性が増し脱水性急落</text>
+  <text x="42" y="376" font-size="9.5" fill="var(--svg-red)">・凝集剤過多も脱水阻害要因</text>
+
+  <rect x="229" y="310" width="182" height="84" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="320" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">薬注・脱水機最適化</text>
+  <text x="237" y="345" font-size="9.5" fill="var(--svg-ink)">・ポリ塩化アルミニウム（PAC）</text>
+  <text x="237" y="360" font-size="9.5" fill="var(--svg-ink)">・無毒性確認済の高分子添加</text>
+  <text x="237" y="376" font-size="9.5" fill="var(--svg-teal)">・スクリュープレス等で省エネ</text>
+
+  <rect x="424" y="310" width="182" height="84" rx="6" fill="var(--svg-green-soft)" />
+  <text x="515" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">リスク管理・資源化</text>
+  <text x="432" y="345" font-size="9.5" fill="var(--svg-ink)">・返送系統への原虫濃縮防止</text>
+  <text x="432" y="360" font-size="9.5" fill="var(--svg-ink)">・非常時の場外搬出ルート確保</text>
+  <text x="432" y="376" font-size="9.5" fill="var(--svg-green)">・脱水ケーキのセメント/土壌化</text>
+</svg>

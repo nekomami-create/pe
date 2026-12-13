@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="改正水道法と水道事業の基盤強化（令和6年4月行政移管・3大義務・施設再編）">
+  <defs>
+    <marker id="arr-c51" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c51-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">改正水道法と水道事業の基盤強化（R6.4行政移管・施設再編）</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">三重苦（人口減・老朽化・職員不足）に対し、改正法の義務化と国交省・環境省移管を連動させて持続性を確保</text>
+
+  <!-- Top Band: R6.4 Administrative Transfer -->
+  <rect x="20" y="56" width="600" height="86" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="28" y="63" width="176" height="20" rx="4" fill="var(--svg-blue)" />
+  <text x="116" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">R6.4 行政移管（厚労省から）</text>
+  <text x="214" y="77" font-size="10.5" font-weight="700" fill="var(--svg-blue)">上下水道の整備・管理を一元化し、水質・衛生は環境行政と連携</text>
+
+  <rect x="30" y="90" width="286" height="44" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="42" y="107" font-size="11" font-weight="700" fill="var(--svg-blue)">整備・管理・広域・PPP → 国土交通省</text>
+  <text x="42" y="125" font-size="9.8" fill="var(--svg-ink)">下水道と一元化 → 上下水道一体の施設再編・AM推進</text>
+
+  <rect x="326" y="90" width="284" height="44" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="338" y="107" font-size="11" font-weight="700" fill="var(--svg-teal)">水質基準・衛生監視 → 環境省</text>
+  <text x="338" y="125" font-size="9.8" fill="var(--svg-ink)">PFOS/PFOA等水質基準策定・水循環一体保全</text>
+
+  <!-- Middle Band: 3 Pillars of Revised Waterworks Act -->
+  <text x="20" y="162" font-size="11.5" font-weight="700" fill="var(--svg-ink)">改正水道法の3大義務（事業基盤強化・アセットマネジメント）</text>
+
+  <rect x="20" y="170" width="192" height="86" rx="7" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="116" y="189" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">① 維持・修繕義務</text>
+  <text x="30" y="207" font-size="10" fill="var(--svg-ink)">・適切な資産管理の実施</text>
+  <text x="30" y="224" font-size="10" fill="var(--svg-ink)">・R6.4施行：コンクリート構造物＋</text>
+  <text x="30" y="241" font-size="10" fill="var(--svg-ink)">　水管橋はおおむね5年に1回以上点検</text>
+
+  <rect x="224" y="170" width="192" height="86" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="320" y="189" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">② 施設台帳の整備・保存</text>
+  <text x="234" y="207" font-size="10" fill="var(--svg-ink)">・構造・点検・修繕履歴を記録</text>
+  <text x="234" y="224" font-size="10" fill="var(--svg-ink)">・施設の利用期間中継続保存</text>
+  <text x="234" y="241" font-size="10" fill="var(--svg-ink)">・GIS台帳標準化・DX基盤に直結</text>
+
+  <rect x="428" y="170" width="192" height="86" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="524" y="189" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">③ 収支・更新見通し公表</text>
+  <text x="438" y="207" font-size="10" fill="var(--svg-ink)">・中長期の更新投資試算を作成</text>
+  <text x="438" y="224" font-size="10" fill="var(--svg-ink)">・収益見通しを住民へ公表</text>
+  <text x="438" y="241" font-size="10" fill="var(--svg-ink)">・適正料金改定の合意形成</text>
+
+  <!-- Downward Arrows -->
+  <line x1="116" y1="256" x2="116" y2="276" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c51-t)" />
+  <line x1="320" y1="256" x2="320" y2="276" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c51)" />
+  <line x1="524" y1="256" x2="524" y2="276" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c51)" />
+
+  <!-- Bottom Band: Implementation & Risk Countermeasures -->
+  <rect x="20" y="280" width="356" height="126" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="34" y="301" font-size="11.5" font-weight="700" fill="var(--svg-teal)">小規模単独の限界突破 → 3つの構造改革へ展開</text>
+
+  <rect x="32" y="312" width="104" height="82" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="84" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">広域連携</text>
+  <text x="84" y="348" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">推進協議会を軸に</text>
+  <text x="84" y="364" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">基幹管路接続・</text>
+  <text x="84" y="380" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">共同化を推進</text>
+
+  <rect x="146" y="312" width="104" height="82" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="198" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">施設再編</text>
+  <text x="198" y="348" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場統廃合・</text>
+  <text x="198" y="364" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">ダウンサイジング・</text>
+  <text x="198" y="380" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">上下水道一体更新</text>
+
+  <rect x="260" y="312" width="104" height="82" rx="6" fill="var(--svg-green-soft)" />
+  <text x="312" y="330" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">官民連携</text>
+  <text x="312" y="348" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">広域バンドリング＋</text>
+  <text x="312" y="364" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水の官民連携</text>
+  <text x="312" y="380" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">(Lv.3.5等)で効率化</text>
+
+  <rect x="386" y="280" width="234" height="126" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="400" y="301" font-size="11.5" font-weight="700" fill="var(--svg-red)">再編時の技術リスクと対策</text>
+  <text x="398" y="322" font-size="10" font-weight="700" fill="var(--svg-ink)">① 統廃合・管路延伸のリスク</text>
+  <text x="398" y="339" font-size="9.8" fill="var(--svg-ink)">　滞留時間増・残留塩素低下・赤水</text>
+  <text x="398" y="356" font-size="9.8" fill="var(--svg-teal)">→ 対策：水理水質解析・段階的移行</text>
+  <text x="398" y="376" font-size="10" font-weight="700" fill="var(--svg-ink)">② 事業体間合意・料金格差リスク</text>
+  <text x="398" y="393" font-size="9.8" fill="var(--svg-teal)">→ 対策：投資見通し公表・財政調整</text>
+</svg>

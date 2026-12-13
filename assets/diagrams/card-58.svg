@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="送配水施設の省エネルギー運用（配水池ピークシフト曲線とインバータ・水圧残塩制約）">
+  <defs>
+    <marker id="arr-c58" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c58-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">送配水施設の省エネルギー運用（電力高騰対応と負荷平準化）</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">配水池容量を活かしたピークシフト運用とインバータ・羽根車切削・適正減圧で動力と漏水を削減</text>
+
+  <!-- Left Panel: 24h Peak-Shift Load Curve -->
+  <rect x="20" y="56" width="332" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="34" y="77" font-size="11.5" font-weight="700" fill="var(--svg-blue)">配水池容量を活用したピークシフト運用（24時間）</text>
+
+  <!-- Graph Axes -->
+  <line x1="60" y1="240" x2="336" y2="240" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="60" y1="94" x2="60" y2="240" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <text x="34" y="106" font-size="9.5" fill="var(--svg-muted)">流量</text>
+  <text x="34" y="123" font-size="9.5" fill="var(--svg-muted)">水位</text>
+  <text x="64" y="256" font-size="9.5" fill="var(--svg-muted)">0時</text>
+  <text x="126" y="256" font-size="9.5" fill="var(--svg-muted)">6時</text>
+  <text x="190" y="256" font-size="9.5" fill="var(--svg-muted)">12時</text>
+  <text x="256" y="256" font-size="9.5" fill="var(--svg-muted)">18時</text>
+  <text x="316" y="256" font-size="9.5" fill="var(--svg-muted)">24時</text>
+
+  <!-- Night low-tariff zone highlight -->
+  <rect x="61" y="94" width="76" height="145" fill="var(--svg-blue-soft)" opacity="0.5" />
+  <text x="99" y="110" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">夜間貯留帯</text>
+
+  <!-- Demand Curve (Morning & Evening Peaks) -->
+  <path d="M 60 218 C 84 218, 104 205, 134 142 C 154 108, 178 156, 204 165 C 228 170, 250 128, 274 135 C 298 142, 316 195, 332 215" fill="none" stroke="var(--svg-blue)" stroke-width="2.4" />
+  <text x="150" y="118" font-size="9.5" font-weight="700" fill="var(--svg-blue)">需要水量</text>
+
+  <!-- Optimized Pump Flow (Flat / Night-shifted) -->
+  <path d="M 60 168 L 134 168 L 158 186 L 288 186 L 332 168" fill="none" stroke="var(--svg-teal)" stroke-width="2.4" stroke-dasharray="6 3" />
+  <text x="220" y="203" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">最適ポンプ送水量（平準化）</text>
+
+  <!-- Reservoir Buffer Level -->
+  <path d="M 60 205 C 94 190, 118 175, 138 175 C 168 185, 228 222, 278 226 C 302 222, 318 208, 332 202" fill="none" stroke="var(--svg-amber)" stroke-width="2" />
+  <text x="278" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">配水池水位（安全範囲）</text>
+
+  <text x="34" y="279" font-size="9.6" fill="var(--svg-ink)">効果：電力デマンドピーク抑制＋ポンプ高効率運転</text>
+
+  <!-- Right Panel: 4 Hardware & Network Measures -->
+  <rect x="364" y="56" width="256" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="378" y="77" font-size="11.5" font-weight="700" fill="var(--svg-teal)">機器・管網の4つの省エネ施策</text>
+
+  <rect x="376" y="88" width="232" height="48" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="386" y="106" font-size="10" font-weight="700" fill="var(--svg-teal)">① インバータ（VFD）回転数制御</text>
+  <text x="386" y="124" font-size="9.5" fill="var(--svg-ink)">軸動力∝回転数³（弁絞り損失を解消）</text>
+
+  <rect x="376" y="142" width="232" height="48" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="386" y="160" font-size="10" font-weight="700" fill="var(--svg-blue)">② 羽根車切削・ダウンサイジング</text>
+  <text x="386" y="178" font-size="9.5" fill="var(--svg-ink)">過大能力ポンプを実需要に適合化</text>
+
+  <rect x="376" y="196" width="232" height="48" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="386" y="214" font-size="10" font-weight="700" fill="var(--svg-amber)">③ 時間帯別適正減圧（管網制御）</text>
+  <text x="386" y="232" font-size="9.5" fill="var(--svg-ink)">夜間過剰水圧を下げ漏水・動力削減</text>
+
+  <rect x="376" y="250" width="232" height="34" rx="6" fill="var(--svg-green-soft)" />
+  <text x="386" y="271" font-size="10" font-weight="700" fill="var(--svg-green)">④ 漏水抑制・自然流下ブロック拡大</text>
+
+  <!-- Bottom Safety Guardrails -->
+  <rect x="20" y="304" width="600" height="102" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <text x="34" y="325" font-size="11.5" font-weight="700" fill="var(--svg-red)">省エネ運用の必須制約：過度な減圧・滞留による給水サービス低下の監視</text>
+
+  <rect x="34" y="336" width="280" height="58" rx="6" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="46" y="355" font-size="10.5" font-weight="700" fill="var(--svg-red)">制約① 最小動水圧 0.15 MPa 以上の確保</text>
+  <text x="46" y="372" font-size="9.5" fill="var(--svg-ink)">過度な減圧・ポンプ停止による末端水圧不足を</text>
+  <text x="46" y="388" font-size="9.5" fill="var(--svg-teal)">管網解析＋末端水圧計の連続監視で防止</text>
+
+  <rect x="326" y="336" width="280" height="58" rx="6" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="338" y="355" font-size="10.5" font-weight="700" fill="var(--svg-amber)">制約② 残留塩素 0.1 mg/L 以上の維持</text>
+  <text x="338" y="372" font-size="9.5" fill="var(--svg-ink)">配水池水位運用に伴う滞留時間延長に対し、</text>
+  <text x="338" y="388" font-size="9.5" fill="var(--svg-teal)">水質計連続監視＋滞留時間上限管理・追加塩素</text>
+</svg>

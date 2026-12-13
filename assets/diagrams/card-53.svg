@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="官民連携 PPP/PFI の方式比較とウォーターPPPのガバナンス要件">
+  <defs>
+    <marker id="arr-c53" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">官民連携（PPP/PFI）の方式比較とガバナンス・技術継承</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">事業規模とリスク分担に応じ方式を選定し、性能発注（要求水準書）・モニタリング・技術継承で質を担保</text>
+
+  <!-- Comparison Table Header -->
+  <rect x="20" y="54" width="600" height="26" rx="6" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="63" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-muted)">比較項目</text>
+  <text x="155" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">第三者委託</text>
+  <text x="262" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">包括委託(Lv.1〜3)</text>
+  <text x="372" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">DBO方式</text>
+  <text x="477" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">水の官民連携Lv.3.5</text>
+  <text x="575" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">Lv.4 コンセッション</text>
+
+  <!-- Table Body Grid -->
+  <rect x="20" y="84" width="600" height="178" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <rect x="424" y="84" width="106" height="178" fill="var(--svg-teal-soft)" />
+  <line x1="106" y1="84" x2="106" y2="262" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="204" y1="84" x2="204" y2="262" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="320" y1="84" x2="320" y2="262" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="424" y1="84" x2="424" y2="262" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <line x1="530" y1="84" x2="530" y2="262" stroke="var(--svg-teal)" stroke-width="1.3" />
+
+  <line x1="20" y1="112" x2="620" y2="112" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="20" y1="152" x2="620" y2="152" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="20" y1="192" x2="620" y2="192" stroke="var(--svg-line)" stroke-width="1" />
+  <line x1="20" y1="222" x2="620" y2="222" stroke="var(--svg-line)" stroke-width="1" />
+
+  <!-- Row 1: Contract Period -->
+  <text x="63" y="102" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">契約期間</text>
+  <text x="155" y="102" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">1〜5年</text>
+  <text x="262" y="102" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">3〜5年</text>
+  <text x="372" y="102" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">15〜20年</text>
+  <text x="477" y="102" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">原則 10年</text>
+  <text x="575" y="102" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">15〜20年</text>
+
+  <!-- Row 2: Scope -->
+  <text x="63" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">業務範囲</text>
+  <text x="155" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">技術上の業務</text>
+  <text x="155" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">(水道法24条の3)</text>
+  <text x="262" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">運転＋調達＋</text>
+  <text x="262" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">小修繕(Lv.3)</text>
+  <text x="372" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">設計・建設</text>
+  <text x="372" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">＋維持管理</text>
+  <text x="477" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">管理・更新一体</text>
+  <text x="477" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">(実施型/支援型)</text>
+  <text x="575" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">運営権設定</text>
+  <text x="575" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">＋料金収受</text>
+
+  <!-- Row 3: Ordering -->
+  <text x="63" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">発注・対価</text>
+  <text x="155" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">仕様中心・委託料</text>
+  <text x="262" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">性能発注・委託料</text>
+  <text x="372" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">性能発注・公設</text>
+  <text x="477" y="168" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">性能発注・KPI</text>
+  <text x="477" y="185" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">＋利益分配</text>
+  <text x="575" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">利用料金収入</text>
+
+  <!-- Row 4: Finance -->
+  <text x="63" y="211" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">資金・所有</text>
+  <text x="155" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
+  <text x="262" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
+  <text x="372" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
+  <text x="477" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公費支援対象</text>
+  <text x="575" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">民間資金・公有</text>
+
+  <!-- Row 5: Fit & Scale -->
+  <text x="63" y="246" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">適性・留意</text>
+  <text x="155" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">小〜中規模</text>
+  <text x="155" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">業務責任も移転</text>
+  <text x="262" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">段階導入に好適</text>
+  <text x="262" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">短期で更新分離</text>
+  <text x="372" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場新設・</text>
+  <text x="372" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模更新</text>
+  <text x="477" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">旧ウォーターPPP</text>
+  <text x="477" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">R9以降支援要件</text>
+  <text x="575" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模・広域</text>
+  <text x="575" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">議会・住民合意</text>
+
+  <!-- Bottom 3 Governance Pillars -->
+  <text x="20" y="280" font-size="11.5" font-weight="700" fill="var(--svg-ink)">小規模課題の克服と長期契約ガバナンスの3要件</text>
+
+  <rect x="20" y="289" width="192" height="119" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="116" y="308" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--svg-blue)">① VFM確保・要求水準書</text>
+  <text x="30" y="328" font-size="9.5" fill="var(--svg-ink)">・小規模単独は採算難 →</text>
+  <text x="30" y="345" font-size="9.5" font-weight="700" fill="var(--svg-blue)">　広域バンドリング＋上下水道</text>
+  <text x="30" y="362" font-size="9.5" fill="var(--svg-ink)">・水質・水圧・漏水率をKPI化し</text>
+  <text x="30" y="379" font-size="9.5" fill="var(--svg-ink)">　民間創意工夫を引出す性能発注</text>
+  <text x="30" y="397" font-size="9.5" fill="var(--svg-muted)">・適切な官民リスク分担明文化</text>
+
+  <rect x="224" y="289" width="192" height="119" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="320" y="308" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--svg-teal)">② モニタリング・合同監査</text>
+  <text x="234" y="328" font-size="9.5" fill="var(--svg-ink)">・KPI達成状況を定期監視・評価</text>
+  <text x="234" y="345" font-size="9.5" fill="var(--svg-ink)">・維持更新の手抜き防止に</text>
+  <text x="234" y="362" font-size="9.5" font-weight="700" fill="var(--svg-teal)">　満了時健全度基準を設定</text>
+  <text x="234" y="379" font-size="9.5" fill="var(--svg-ink)">・官民合同監査と情報公開で</text>
+  <text x="234" y="397" font-size="9.5" fill="var(--svg-muted)">　水質事故・透明性低下防止</text>
+
+  <rect x="428" y="289" width="192" height="119" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="524" y="308" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--svg-amber)">③ 技術継承・撤退備え</text>
+  <text x="438" y="328" font-size="9.5" fill="var(--svg-ink)">・長期契約下の技術空洞化 →</text>
+  <text x="438" y="345" font-size="9.5" font-weight="700" fill="var(--svg-amber)">　職員OJT・照査能力を保持</text>
+  <text x="438" y="362" font-size="9.5" fill="var(--svg-ink)">・民間途中撤退・倒産リスク →</text>
+  <text x="438" y="379" font-size="9.5" fill="var(--svg-red)">　事業継続・ステップイン条項</text>
+  <text x="438" y="397" font-size="9.5" fill="var(--svg-muted)">・災害時の給水義務・応援協定</text>
+</svg>

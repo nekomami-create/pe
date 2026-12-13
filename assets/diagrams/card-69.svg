@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="配水系統の滞留水・赤水・異物対策と管路洗浄（洗管）工法の図解">
+  <defs>
+    <marker id="arr-c69" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c69-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">配水系統の滞留水・赤水対策と管路洗浄（洗管）工法</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">ループ化・排水・縮径の恒久策と、水洗管・ポリピグ・アイスピグ洗浄による付着物除去を併用</text>
+
+  <!-- Upper Left: Degradation Mechanism & Permanent Fixes -->
+  <rect x="20" y="56" width="292" height="170" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="32" y="75" font-size="11.5" font-weight="700" fill="var(--svg-red)">① 滞留・赤水・濁水発生の機構と恒久策</text>
+
+  <!-- Pipe showing rust & stagnation -->
+  <rect x="34" y="88" width="264" height="36" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <path d="M 38 118 Q 70 110 110 120 Q 150 112 200 120 Q 250 110 294 118" fill="none" stroke="var(--svg-red)" stroke-width="3" />
+  <line x1="48" y1="102" x2="96" y2="102" stroke="var(--svg-blue)" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arr-c69)" />
+  <text x="195" y="105" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">低流速・行止まり→鉄錆・Mn付着</text>
+
+  <text x="34" y="142" font-size="9.8" fill="var(--svg-ink)">・滞留増：遊離残塩消失・THM増・異臭味</text>
+  <text x="34" y="159" font-size="9.8" fill="var(--svg-red)">・流向急変(断水復旧/消火栓)：錆剥離→赤水</text>
+  <rect x="34" y="170" width="264" height="46" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="44" y="188" font-size="9.8" font-weight="700" fill="var(--svg-teal)">恒久対策：滞留させない管網構造へ</text>
+  <text x="44" y="205" font-size="9.5" fill="var(--svg-ink)">ループ化・ダウンサイジング・自動排水設備・耐食管化</text>
+
+  <!-- Upper Right: 3 Flushing Methods -->
+  <rect x="324" y="56" width="296" height="170" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="336" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 計画洗管3工法の比較選定</text>
+
+  <!-- Method 1: Water Flushing -->
+  <rect x="336" y="84" width="272" height="42" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="346" y="100" font-size="10" font-weight="700" fill="var(--svg-blue)">1. 水洗管（高速排水）</text>
+  <text x="346" y="117" font-size="9.5" fill="var(--svg-ink)">簡易・低コストだが排水量多。固着錆は残存。</text>
+
+  <!-- Method 2: Poly Pig / Swab -->
+  <rect x="336" y="131" width="272" height="42" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="346" y="147" font-size="10" font-weight="700" fill="var(--svg-teal)">2. スワブ（ポリピグ）洗浄</text>
+  <text x="346" y="164" font-size="9.5" fill="var(--svg-ink)">発泡樹脂弾性体を水圧推進。バイオフィルム除去◎。</text>
+
+  <!-- Method 3: Ice Pigging -->
+  <rect x="336" y="178" width="272" height="42" rx="5" fill="var(--svg-green-soft)" />
+  <text x="346" y="194" font-size="10" font-weight="700" fill="var(--svg-green)">3. アイスピグ洗浄（氷スラリー）</text>
+  <text x="346" y="211" font-size="9.5" fill="var(--svg-ink)">異口径・曲管通過◎／高せん断力で剥離／融解残留ゼロ。</text>
+
+  <!-- Bottom: Safe Execution & Turbidity/Negative Pressure Control -->
+  <rect x="20" y="238" width="600" height="168" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="258" font-size="11.5" font-weight="700" fill="var(--svg-ink)">洗管作業の濁水波及・負圧防止手順（安全かつ衛生的な運用）</text>
+
+  <!-- Step 1 -->
+  <rect x="32" y="270" width="132" height="122" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="98" y="289" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">Step 1 事前準備</text>
+  <text x="40" y="309" font-size="9.5" fill="var(--svg-ink)">・洗管区画と流向設定</text>
+  <text x="40" y="326" font-size="9.5" fill="var(--svg-ink)">・需要家へ事前広報</text>
+  <text x="40" y="343" font-size="9.5" fill="var(--svg-ink)">　(断水・濁水注意)</text>
+  <text x="40" y="360" font-size="9.5" fill="var(--svg-ink)">・ピグ発進/回収口</text>
+  <text x="40" y="377" font-size="9.5" fill="var(--svg-ink)">　(消火栓等)の確認</text>
+
+  <line x1="166" y1="331" x2="178" y2="331" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c69-t)" />
+
+  <!-- Step 2 -->
+  <rect x="180" y="270" width="132" height="122" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="246" y="289" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">Step 2 段階的弁操作</text>
+  <text x="188" y="309" font-size="9.5" fill="var(--svg-ink)">・区間遮断弁を順次閉</text>
+  <text x="188" y="326" font-size="9.5" fill="var(--svg-red)">・急開/急閉の厳禁</text>
+  <text x="188" y="343" font-size="9.5" fill="var(--svg-ink)">　(水撃・周辺管への</text>
+  <text x="188" y="360" font-size="9.5" fill="var(--svg-ink)">　赤水波及を防止)</text>
+  <text x="188" y="377" font-size="9.5" fill="var(--svg-ink)">・上流から順序よく洗管</text>
+
+  <line x1="314" y1="331" x2="326" y2="331" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c69-t)" />
+
+  <!-- Step 3 -->
+  <rect x="328" y="270" width="132" height="122" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="394" y="289" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">Step 3 負圧・排水管理</text>
+  <text x="336" y="309" font-size="9.5" fill="var(--svg-red)">・排水中の負圧禁止</text>
+  <text x="336" y="326" font-size="9.5" fill="var(--svg-ink)">　(地中汚水逆流防止)</text>
+  <text x="336" y="343" font-size="9.5" fill="var(--svg-ink)">・圧力計で正圧監視</text>
+  <text x="336" y="360" font-size="9.5" fill="var(--svg-ink)">・排水の中和・沈砂</text>
+  <text x="336" y="377" font-size="9.5" fill="var(--svg-ink)">　(残塩・濁度規制対応)</text>
+
+  <line x1="462" y1="331" x2="474" y2="331" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c69-t)" />
+
+  <!-- Step 4 -->
+  <rect x="476" y="270" width="132" height="122" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.1" />
+  <text x="542" y="289" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">Step 4 水質確認復帰</text>
+  <text x="484" y="309" font-size="9.5" fill="var(--svg-ink)">・濁度・色度・鉄/Mn</text>
+  <text x="484" y="326" font-size="9.5" fill="var(--svg-ink)">　の低下を現場測定</text>
+  <text x="484" y="343" font-size="9.5" fill="var(--svg-green)">・遊離残塩0.1mg/L</text>
+  <text x="484" y="360" font-size="9.5" fill="var(--svg-green)">　以上確認後に通水</text>
+  <text x="484" y="377" font-size="9.5" fill="var(--svg-ink)">・洗管履歴を台帳記録</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="必須科目Ⅰ設問(4)の技術者倫理と社会の持続可能性の2本柱">
+  <defs>
+    <marker id="arr-c79" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+    <marker id="arr-c79-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c79-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">必須科目Ⅰ 設問(4)：技術者倫理と社会の持続可能性の業務要件</text>
+  <text x="20" y="46" font-size="10.5" fill="var(--svg-muted)">一般論の丸暗記を避け、(2)解決策と(3)リスク対策に直結させて記述（一般20技術部門では必須Ⅰの免除なし）</text>
+
+  <!-- Top Flow: (1)(2)(3) -> (4) -->
+  <rect x="20" y="56" width="166" height="40" rx="6" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="103" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">(1) 多面的課題・観点</text>
+  <text x="103" y="89" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">技術・財政・環境・社会</text>
+
+  <line x1="186" y1="76" x2="210" y2="76" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c79)" />
+
+  <rect x="214" y="56" width="192" height="40" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <text x="310" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">(2) 解決策（自案の設計）</text>
+  <text x="310" y="89" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">最も重要な課題に対する提案</text>
+
+  <line x1="406" y1="76" x2="430" y2="76" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c79)" />
+
+  <rect x="434" y="56" width="186" height="40" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <text x="527" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">(3) 波及リスクと対策</text>
+  <text x="527" y="89" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">新たな懸念事項への備え</text>
+
+  <!-- Direct Coupling Arrows to Two Pillars -->
+  <path d="M 310 96 L 310 109 L 165 109 L 165 121" fill="none" stroke="var(--svg-blue)" stroke-width="1.7" marker-end="url(#arr-c79-b)" />
+  <path d="M 527 96 L 527 109 L 475 109 L 475 121" fill="none" stroke="var(--svg-teal)" stroke-width="1.7" marker-end="url(#arr-c79-t)" />
+  <rect x="234" y="100" width="172" height="17" rx="4" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1" />
+  <text x="320" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">自案の遂行条件へ落とし込む</text>
+
+  <!-- Left Pillar: Engineering Ethics -->
+  <rect x="20" y="124" width="292" height="218" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.6" />
+  <rect x="20" y="124" width="292" height="28" rx="8" fill="var(--svg-blue)" />
+  <rect x="20" y="140" width="292" height="12" fill="var(--svg-blue)" />
+  <text x="166" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">柱1：技術者倫理（技術士法・倫理綱領）</text>
+
+  <rect x="32" y="162" width="268" height="40" rx="6" fill="var(--svg-blue-soft)" />
+  <rect x="40" y="170" width="22" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="51" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1</text>
+  <text x="70" y="178" font-size="11" font-weight="700" fill="var(--svg-blue)">公衆の安全・健康・福利の最優先</text>
+  <text x="70" y="194" font-size="9.8" fill="var(--svg-ink)">水質安全・耐震・浸水防護 ＞ 納期・発注者/自社利益</text>
+
+  <rect x="32" y="207" width="268" height="40" rx="6" fill="var(--svg-blue-soft)" />
+  <rect x="40" y="215" width="22" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="51" y="230" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2</text>
+  <text x="70" y="223" font-size="11" font-weight="700" fill="var(--svg-blue)">法令遵守・守秘義務・利益相反排除</text>
+  <text x="70" y="239" font-size="9.8" fill="var(--svg-ink)">水道法/下水道法・資機材基準厳守、情報管理と公正性</text>
+
+  <rect x="32" y="252" width="268" height="40" rx="6" fill="var(--svg-blue-soft)" />
+  <rect x="40" y="260" width="22" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="51" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">3</text>
+  <text x="70" y="268" font-size="11" font-weight="700" fill="var(--svg-blue)">説明責任と透明な情報公表・合意形成</text>
+  <text x="70" y="284" font-size="9.8" fill="var(--svg-ink)">リスクや費用根拠の住民公開、真摯な対話と合意形成</text>
+
+  <rect x="32" y="297" width="268" height="38" rx="6" fill="var(--svg-blue-soft)" />
+  <rect x="40" y="305" width="22" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="51" y="320" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">4</text>
+  <text x="70" y="313" font-size="11" font-weight="700" fill="var(--svg-blue)">継続研鑽（CPD）と能力限界の認識</text>
+  <text x="70" y="329" font-size="9.8" fill="var(--svg-ink)">DX・新知見習得、専門外事項は他専門家と協働</text>
+
+  <!-- Right Pillar: Sustainability -->
+  <rect x="328" y="124" width="292" height="218" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.6" />
+  <rect x="328" y="124" width="292" height="28" rx="8" fill="var(--svg-teal)" />
+  <rect x="328" y="140" width="292" height="12" fill="var(--svg-teal)" />
+  <text x="474" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">柱2：社会の持続可能性（トリプルボトムライン）</text>
+
+  <!-- Visual 3-axis Balance Schematic -->
+  <rect x="340" y="160" width="268" height="44" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1" />
+  <rect x="348" y="168" width="76" height="26" rx="13" fill="var(--svg-green)" />
+  <text x="386" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">環境 (LCA)</text>
+  <text x="433" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">⇄</text>
+  <rect x="442" y="168" width="74" height="26" rx="13" fill="var(--svg-amber)" />
+  <text x="479" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">経済 (LCC)</text>
+  <text x="524" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">⇄</text>
+  <rect x="532" y="168" width="68" height="26" rx="13" fill="var(--svg-blue)" />
+  <text x="566" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">世代公平</text>
+
+  <rect x="340" y="210" width="268" height="40" rx="6" fill="var(--svg-green-soft)" />
+  <text x="350" y="226" font-size="11" font-weight="700" fill="var(--svg-green)">① LCA視点の環境負荷低減・脱炭素</text>
+  <text x="350" y="242" font-size="9.8" fill="var(--svg-ink)">建設〜維持〜廃棄を通じたGHG削減・汚泥/発生土循環</text>
+
+  <rect x="340" y="255" width="268" height="40" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="350" y="271" font-size="11" font-weight="700" fill="var(--svg-amber)">② ライフサイクルコスト平準化と健全経営</text>
+  <text x="350" y="287" font-size="9.8" fill="var(--svg-ink)">アセットマネジメント・広域連携で将来財政負担を抑制</text>
+
+  <rect x="340" y="298" width="268" height="37" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="350" y="314" font-size="11" font-weight="700" fill="var(--svg-teal)">③ 世代間公平性と水循環の継承</text>
+  <text x="350" y="330" font-size="9.8" fill="var(--svg-ink)">将来世代へ過大債務・老朽インフラを残さぬ計画更新</text>
+
+  <!-- Bottom Risk & Cross-Domain Bar -->
+  <rect x="20" y="352" width="600" height="54" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <rect x="30" y="361" width="122" height="20" rx="4" fill="var(--svg-red)" />
+  <text x="91" y="375" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">形骸化リスクへの備え</text>
+  <text x="160" y="375" font-size="10.5" font-weight="700" fill="var(--svg-ink)">第三者評価・チェックリスト運用と住民対話で実効性を担保</text>
+  <text x="30" y="396" font-size="10" fill="var(--svg-muted)">※制度要点：同一部門の別科目受験でも必須Ⅰは免除なし → 下水道・水道双方で培った倫理・持続可能性の視座をそのまま活用可能</text>
+</svg>

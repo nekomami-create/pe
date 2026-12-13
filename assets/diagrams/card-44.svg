@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道事業の災害リスクマネジメント 予防対策と応急対策の体系図">
+  <defs>
+    <marker id="arr-c44" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
+    </marker>
+    <marker id="arr-c44-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c44-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">水道事業の災害リスクマネジメント（水道法第15条・ISO31000）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">生命維持インフラとして、事前予防と発災後の影響最小化を体系的に管理する</text>
+
+  <!-- Legal Foundation Banner -->
+  <rect x="20" y="56" width="600" height="36" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <rect x="28" y="63" width="110" height="22" rx="4" fill="var(--svg-blue)" />
+  <text x="83" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">水道法第15条</text>
+  <text x="148" y="78" font-size="10.5" font-weight="700" fill="var(--svg-ink)">災害時等のやむを得ない断水は容認されるが、給水義務の下で断水期間・影響を最小化する責務</text>
+
+  <!-- Left Panel: ISO31000 Risk Management Cycle -->
+  <rect x="20" y="102" width="286" height="214" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.4" />
+  <text x="32" y="122" font-size="11.5" font-weight="700" fill="var(--svg-ink)">ISO31000 に基づくリスク管理プロセス</text>
+
+  <!-- Step 1 -->
+  <rect x="34" y="132" width="242" height="34" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="44" y="147" font-size="10.5" font-weight="700" fill="var(--svg-blue)">① リスクの特定</text>
+  <text x="140" y="147" font-size="9.5" fill="var(--svg-ink)">地震・水害等の外力</text>
+  <text x="44" y="161" font-size="9.5" fill="var(--svg-muted)">受電・薬品・通信等の外部依存脆弱性を抽出</text>
+
+  <line x1="155" y1="166" x2="155" y2="177" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c44)" />
+
+  <!-- Step 2 -->
+  <rect x="34" y="180" width="242" height="34" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="44" y="195" font-size="10.5" font-weight="700" fill="var(--svg-teal)">② リスク分析</text>
+  <text x="132" y="195" font-size="9.5" fill="var(--svg-ink)">発生確率 × 断水被害規模</text>
+  <text x="44" y="209" font-size="9.5" fill="var(--svg-muted)">重要施設・人口集中域への波及影響を定量把握</text>
+
+  <line x1="155" y1="214" x2="155" y2="225" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c44)" />
+
+  <!-- Step 3 -->
+  <rect x="34" y="228" width="242" height="34" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="44" y="243" font-size="10.5" font-weight="700" fill="var(--svg-amber)">③ リスク評価</text>
+  <text x="132" y="243" font-size="9.5" fill="var(--svg-ink)">予算・人員制約下の優先度決定</text>
+  <text x="44" y="257" font-size="9.5" fill="var(--svg-muted)">許容可能水準と緊急対策対象の切り分け</text>
+
+  <line x1="155" y1="262" x2="155" y2="273" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c44)" />
+
+  <!-- Step 4 -->
+  <rect x="34" y="276" width="242" height="28" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.3" />
+  <text x="155" y="294" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">④ リスク対応（予防＋応急の組合せ）</text>
+
+  <!-- Feedback PDCA Loop arrow on left margin -->
+  <path d="M 276 290 L 294 290 L 294 149 L 281 149" fill="none" stroke="var(--svg-muted)" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arr-c44)" />
+  <text x="296" y="122" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-muted)">PDCA見直し</text>
+
+  <!-- Connecting arrows to Right Panel -->
+  <path d="M 276 286 L 312 286 L 312 152 L 328 152" fill="none" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c44-b)" />
+  <path d="M 276 294 L 318 294 L 318 262 L 328 262" fill="none" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c44-t)" />
+
+  <!-- Right Top Panel: Prevention (Hard) -->
+  <rect x="332" y="102" width="288" height="102" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <rect x="342" y="110" width="136" height="20" rx="4" fill="var(--svg-blue)" />
+  <text x="410" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">予防対策（ハード対策）</text>
+  <text x="488" y="124" font-size="10" font-weight="700" fill="var(--svg-blue)">被害の未然防止・軽減</text>
+  <text x="342" y="146" font-size="10" fill="var(--svg-ink)">・基幹施設・管路の耐震化（NS形等・急所優先）</text>
+  <text x="342" y="163" font-size="10" fill="var(--svg-ink)">・浄水場の耐水化（受変電・薬注上階移設・防水扉）</text>
+  <text x="342" y="180" font-size="10" fill="var(--svg-ink)">・送配水系統の複線化・連絡管・緊急遮断弁整備</text>
+  <text x="342" y="196" font-size="9.5" fill="var(--svg-muted)">・非常用発電設備・燃料72時間備蓄の確保</text>
+
+  <!-- Right Bottom Panel: Emergency Response (Soft) -->
+  <rect x="332" y="214" width="288" height="102" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="342" y="222" width="136" height="20" rx="4" fill="var(--svg-teal)" />
+  <text x="410" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">応急対策（ソフト対策）</text>
+  <text x="488" y="236" font-size="10" font-weight="700" fill="var(--svg-teal)">断水影響の最小化</text>
+  <text x="342" y="258" font-size="10" fill="var(--svg-ink)">・実効性あるBCP策定（優先業務・目標復旧時間）</text>
+  <text x="342" y="275" font-size="10" fill="var(--svg-ink)">・応急給水拠点（耐震性貯水槽）・資機材備蓄</text>
+  <text x="342" y="292" font-size="10" fill="var(--svg-ink)">・広域応援協定と「受援計画」の事前整備</text>
+  <text x="342" y="308" font-size="9.5" fill="var(--svg-muted)">・衛星通信配備による連絡途絶回避</text>
+
+  <!-- Bottom Bar: Residual Risk & Continual Improvement -->
+  <rect x="20" y="326" width="600" height="82" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="32" y="345" font-size="11" font-weight="700" fill="var(--svg-amber)">残余リスク（想定外災害・長期停電・同時多発破損）への備えとPDCA</text>
+
+  <rect x="32" y="354" width="184" height="44" rx="5" fill="var(--svg-amber-soft)" />
+  <text x="124" y="371" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">① 定期的な実動訓練</text>
+  <text x="124" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">停電・参集制限・通信断を想定</text>
+
+  <rect x="228" y="354" width="184" height="44" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="320" y="371" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">② 訓練結果・教訓の反映</text>
+  <text x="320" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">BCP・資機材・受援計画を改訂</text>
+
+  <rect x="424" y="354" width="184" height="44" rx="5" fill="var(--svg-green-soft)" />
+  <text x="516" y="371" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">③ 上下水道連携の視点</text>
+  <text x="516" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水道＝飲用水供給を最優先維持</text>
+</svg>

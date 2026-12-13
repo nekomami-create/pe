@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="非管路送水・分散型水道システムのLCC分岐点と運用構成図">
+  <defs>
+    <marker id="arr-c41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c41-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">小規模集落への非管路送水・分散型水道とLCC最適選択</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">中山間地等の人口減少地域では、長距離管路更新とのLCC比較により「集約と分散」を最適配置</text>
+
+  <!-- Left Panel: LCC Breakeven Chart -->
+  <rect x="20" y="58" width="295" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="32" y="78" font-size="12" font-weight="700" fill="var(--svg-blue)">① 給水方式のLCC分岐点（概念図）</text>
+
+  <!-- Axes -->
+  <line x1="66" y1="226" x2="296" y2="226" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="66" y1="96" x2="66" y2="226" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <text x="60" y="108" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">LCC</text>
+  <text x="60" y="122" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">(費用)</text>
+  <text x="184" y="241" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">1戸あたり管路延長（密・短 → 疎・長）</text>
+
+  <!-- Lines -->
+  <!-- Centralized pipe renewal (steep red) -->
+  <line x1="66" y1="214" x2="262" y2="100" stroke="var(--svg-red)" stroke-width="2.2" />
+  <text x="230" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">集約型（管路更新）</text>
+
+  <!-- Decentralized membrane (moderate blue) -->
+  <line x1="66" y1="168" x2="292" y2="146" stroke="var(--svg-blue)" stroke-width="2.2" />
+  <text x="242" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">分散型（膜ろ過）</text>
+
+  <!-- Trucked water (teal) -->
+  <line x1="66" y1="190" x2="292" y2="176" stroke="var(--svg-teal)" stroke-width="2.2" stroke-dasharray="6 3" />
+  <text x="240" y="192" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">非管路（運搬給水）</text>
+
+  <!-- Breakeven marker -->
+  <circle cx="144" cy="162" r="4.5" fill="var(--svg-amber)" />
+  <line x1="144" y1="162" x2="144" y2="226" stroke="var(--svg-amber)" stroke-width="1.3" stroke-dasharray="3 2" />
+  <text x="106" y="218" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">集約有利</text>
+  <text x="216" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">分散・非管路が有利</text>
+
+  <rect x="32" y="252" width="271" height="34" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="167" y="267" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">LCC＝建設費＋更新費＋運転維持費（電力・運搬）</text>
+  <text x="167" y="281" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">長大管路の更新投資を回避し最適ミックスを選択</text>
+
+  <!-- Right Panel: System Architecture -->
+  <rect x="325" y="58" width="295" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="337" y="78" font-size="12" font-weight="700" fill="var(--svg-teal)">② 非管路・分散型の安全・維持管理要件</text>
+
+  <!-- Package Membrane Box -->
+  <rect x="337" y="90" width="128" height="58" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="401" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">分散型浄水装置</text>
+  <text x="401" y="124" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">パッケージMF/UF膜</text>
+  <text x="401" y="139" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">自動運転・省力化</text>
+
+  <!-- Trucked Water Box -->
+  <rect x="337" y="158" width="128" height="58" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="401" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">運搬給水（給水車）</text>
+  <text x="401" y="192" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場から補給輸送</text>
+  <text x="401" y="207" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">※道路寸断備え必須</text>
+
+  <!-- Arrows to Reservoir -->
+  <line x1="465" y1="119" x2="486" y2="144" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c41-b)" />
+  <line x1="465" y1="187" x2="486" y2="162" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c41)" />
+
+  <!-- Local Reservoir Box -->
+  <rect x="488" y="96" width="120" height="120" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="548" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">集落配水池</text>
+  <text x="548" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">予備貯留 2〜3日分</text>
+  <text x="548" y="149" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">塩素再注入設備</text>
+  <text x="548" y="165" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">（残塩消失防止）</text>
+  <text x="548" y="183" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">断熱・凍結防止</text>
+  <text x="548" y="201" text-anchor="middle" font-size="9.5" fill="var(--svg-blue)">↓ 集落内給水</text>
+
+  <!-- IoT Monitoring Bar -->
+  <rect x="337" y="228" width="271" height="58" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="472" y="246" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">遠隔IoT監視 ＋ バックアップ体制</text>
+  <text x="472" y="263" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水位・残留塩素・濁度・膜差圧を遠隔常時監視</text>
+  <text x="472" y="278" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">近隣事業者・住民組織との連携で維持負担軽減</text>
+
+  <!-- Bottom Panel -->
+  <rect x="20" y="308" width="600" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="328" font-size="12" font-weight="700" fill="var(--svg-ink)">論文（必須Ⅰ・Ⅱ-1）での課題・対策整理</text>
+
+  <rect x="34" y="338" width="184" height="58" rx="6" fill="var(--svg-red-soft)" />
+  <text x="126" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">水質・残塩消失リスク</text>
+  <text x="126" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">滞留・運搬による残塩低下には</text>
+  <text x="126" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">配水池での塩素再注入で対処</text>
+
+  <rect x="228" y="338" width="184" height="58" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="320" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">冬季凍結・道路寸断リスク</text>
+  <text x="320" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">2〜3日分の予備貯留容量確保と</text>
+  <text x="320" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">複数系統バックアップで備える</text>
+
+  <rect x="422" y="338" width="184" height="58" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="514" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">下水道との思想共通点</text>
+  <text x="514" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">集約と分散のベストミックスだが</text>
+  <text x="514" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">飲用直結のため水質基準が厳格</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道BCPと受援計画・上下水道一体復旧 能登半島地震教訓の対比図">
+  <defs>
+    <marker id="arr-c78" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">水道BCP（業務継続計画）と受援計画・上下水道一体復旧</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">能登半島地震での実態乖離を教訓に、優先業務絞り込み・受援統合・上下水道連動復旧へ改訂</text>
+
+  <!-- Top Comparison: Before (Noto Lessons) vs After (Revised BCP) -->
+  <!-- Left: Noto Lessons / Failure Modes -->
+  <rect x="20" y="58" width="276" height="162" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <rect x="30" y="67" width="256" height="22" rx="4" fill="var(--svg-red)" />
+  <text x="158" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">能登半島地震で露呈した課題（従来BCP）</text>
+  <text x="30" y="106" font-size="9.8" font-weight="700" fill="var(--svg-red)">① 実態との乖離・参集不能</text>
+  <text x="38" y="121" font-size="9.5" fill="var(--svg-ink)">職員被災・道路寸断で計画通りの初動不可</text>
+  <text x="30" y="139" font-size="9.8" font-weight="700" fill="var(--svg-red)">② 詳細査定調査待ちによる遅延</text>
+  <text x="38" y="154" font-size="9.5" fill="var(--svg-ink)">災害査定前提の詳細調査で応急復旧が停滞</text>
+  <text x="30" y="172" font-size="9.8" font-weight="700" fill="var(--svg-red)">③ 受援不備・上下水道の非連動</text>
+  <text x="38" y="187" font-size="9.5" fill="var(--svg-ink)">応援隊の指揮・資機材混乱、水道と下水で復旧</text>
+  <text x="38" y="202" font-size="9.5" fill="var(--svg-ink)">足並みが揃わず避難所の衛生環境が悪化</text>
+
+  <!-- Transition Arrow -->
+  <line x1="298" y1="139" x2="338" y2="139" stroke="var(--svg-teal)" stroke-width="2.5" marker-end="url(#arr-c78)" />
+  <text x="318" y="127" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">再構築</text>
+
+  <!-- Right: Revised Effective BCP -->
+  <rect x="344" y="58" width="276" height="162" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="354" y="67" width="256" height="22" rx="4" fill="var(--svg-teal)" />
+  <text x="482" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">新BCP（国交省R6-R7改訂の方向性）</text>
+  <text x="354" y="106" font-size="9.8" font-weight="700" fill="var(--svg-teal)">① 非常時優先業務の徹底絞り込み</text>
+  <text x="362" y="121" font-size="9.5" fill="var(--svg-ink)">現実的な資源・目標復旧時間へ見直し即応</text>
+  <text x="354" y="139" font-size="9.8" font-weight="700" fill="var(--svg-teal)">② 受援計画をBCPへ一体統合</text>
+  <text x="362" y="154" font-size="9.5" fill="var(--svg-ink)">要請トリガー・指揮系統・資機材規格を統一</text>
+  <text x="354" y="172" font-size="9.8" font-weight="700" fill="var(--svg-teal)">③ 避難所連動の上下水道一体復旧</text>
+  <text x="362" y="187" font-size="9.5" fill="var(--svg-ink)">詳細調査より水道復旧・避難所ニーズに合わせた</text>
+  <text x="362" y="202" font-size="9.5" fill="var(--svg-ink)">上下水道一体の応急復旧を最優先実施</text>
+
+  <!-- Bottom 4 Operational Pillars -->
+  <rect x="20" y="234" width="600" height="174" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="255" font-size="11.5" font-weight="700" fill="var(--svg-ink)">実効性ある水道BCPを機能させる4つの重要実装要素</text>
+
+  <!-- Box 1 -->
+  <rect x="32" y="268" width="138" height="128" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="101" y="287" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">① 優先業務の絞込</text>
+  <text x="40" y="307" font-size="9.5" fill="var(--svg-ink)">・少数参集を前提に</text>
+  <text x="40" y="322" font-size="9.5" fill="var(--svg-ink)">　停止・縮小業務を</text>
+  <text x="40" y="337" font-size="9.5" fill="var(--svg-ink)">　事前決定</text>
+  <text x="40" y="356" font-size="9.5" fill="var(--svg-ink)">・病院給水・重要</text>
+  <text x="40" y="371" font-size="9.5" fill="var(--svg-ink)">　管路復旧に集中</text>
+  <text x="40" y="388" font-size="9.5" fill="var(--svg-muted)">・目標時間現実化</text>
+
+  <!-- Box 2 -->
+  <rect x="178" y="268" width="138" height="128" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="247" y="287" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">② 受援計画の統合</text>
+  <text x="186" y="307" font-size="9.5" fill="var(--svg-ink)">・応援要請トリガー</text>
+  <text x="186" y="322" font-size="9.5" fill="var(--svg-ink)">　（自動発動基準）</text>
+  <text x="186" y="337" font-size="9.5" fill="var(--svg-ink)">・庁内・本部指揮</text>
+  <text x="186" y="356" font-size="9.5" fill="var(--svg-ink)">・継手・給水資機材</text>
+  <text x="186" y="371" font-size="9.5" fill="var(--svg-ink)">　規格統一と配置</text>
+  <text x="186" y="388" font-size="9.5" fill="var(--svg-muted)">・日水協等連携</text>
+
+  <!-- Box 3 -->
+  <rect x="324" y="268" width="138" height="128" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="393" y="287" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">③ 上下水道一体</text>
+  <text x="332" y="307" font-size="9.5" fill="var(--svg-ink)">・水道通水再開と</text>
+  <text x="332" y="322" font-size="9.5" fill="var(--svg-ink)">　下水道復旧同期</text>
+  <text x="332" y="337" font-size="9.5" fill="var(--svg-ink)">・避難所トイレ・</text>
+  <text x="332" y="356" font-size="9.5" fill="var(--svg-ink)">　排水衛生を確保</text>
+  <text x="332" y="371" font-size="9.5" fill="var(--svg-ink)">・情報・工程共有</text>
+  <text x="332" y="388" font-size="9.5" fill="var(--svg-muted)">・災害廃棄物連携</text>
+
+  <!-- Box 4 -->
+  <rect x="470" y="268" width="138" height="128" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="539" y="287" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">④ 通信・訓練強化</text>
+  <text x="478" y="307" font-size="9.5" fill="var(--svg-ink)">・携帯・固定断に</text>
+  <text x="478" y="322" font-size="9.5" fill="var(--svg-ink)">　備える衛星通信</text>
+  <text x="478" y="337" font-size="9.5" fill="var(--svg-ink)">・GIS管路情報共有</text>
+  <text x="478" y="356" font-size="9.5" fill="var(--svg-ink)">・受援・遮断等の</text>
+  <text x="478" y="371" font-size="9.5" fill="var(--svg-ink)">　実動訓練とPDCA</text>
+  <text x="478" y="388" font-size="9.5" fill="var(--svg-muted)">・計画形骸化防止</text>
+</svg>

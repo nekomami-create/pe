@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="急速ろ過池の断面構造・洗浄方式比較・通水初期の捨水措置の図解">
+  <defs>
+    <marker id="arr-c14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c14-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c14-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">急速ろ過池の断面構造・逆洗方式と捨水・スロースタート</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">抑留と付着で微小濁質を除去し、水温に応じた洗浄と通水初期の捨水で出口濁度 0.1 度以下を担保</text>
+
+  <!-- Left Panel: Cross-section of Rapid Sand Filter -->
+  <rect x="20" y="56" width="296" height="222" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="34" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 急速ろ過池の構造と除去機構（120〜150 m/日）</text>
+
+  <!-- Tank wall -->
+  <rect x="38" y="88" width="166" height="142" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <line x1="38" y1="96" x2="204" y2="96" stroke="var(--svg-blue)" stroke-width="1.4" stroke-dasharray="4 3" />
+
+  <!-- Troughs -->
+  <rect x="64" y="88" width="20" height="16" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <rect x="158" y="88" width="20" height="16" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <text x="121" y="99" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">排水トラフ</text>
+
+  <!-- Surface wash pipe -->
+  <line x1="50" y1="126" x2="192" y2="126" stroke="var(--svg-teal)" stroke-width="2" />
+  <circle cx="80" cy="126" r="2.5" fill="var(--svg-teal)" />
+  <circle cx="121" cy="126" r="2.5" fill="var(--svg-teal)" />
+  <circle cx="162" cy="126" r="2.5" fill="var(--svg-teal)" />
+  <text x="121" y="121" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">表面洗浄管</text>
+
+  <!-- Sand Layer -->
+  <rect x="38" y="136" width="166" height="58" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="121" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">ろ過砂層（60〜70 cm）</text>
+  <text x="121" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">有効径 0.45〜0.7 mm / 均等係数≦1.7</text>
+
+  <!-- Gravel Layer -->
+  <rect x="38" y="194" width="166" height="18" fill="var(--svg-line)" />
+  <text x="121" y="207" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">支持砂利層（粒大〜小）</text>
+
+  <!-- Underdrain -->
+  <rect x="38" y="212" width="166" height="18" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1" />
+  <text x="121" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">集水装置（有孔管/ブロック）</text>
+
+  <!-- Flow Arrows -->
+  <line x1="80" y1="230" x2="80" y2="254" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c14)" />
+  <text x="88" y="248" font-size="9.5" font-weight="700" fill="var(--svg-blue)">ろ過水（≦0.1度）</text>
+  <line x1="176" y1="254" x2="176" y2="234" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c14-t)" />
+  <text x="184" y="248" font-size="9.5" font-weight="700" fill="var(--svg-teal)">逆洗水</text>
+
+  <!-- Right annotations inside left panel -->
+  <text x="212" y="112" font-size="9.8" font-weight="700" fill="var(--svg-ink)">【除去機構】</text>
+  <text x="212" y="128" font-size="9.5" fill="var(--svg-ink)">・間隙での抑留</text>
+  <text x="212" y="144" font-size="9.5" fill="var(--svg-ink)">・砂粒への付着</text>
+  <text x="212" y="168" font-size="9.8" font-weight="700" fill="var(--svg-red)">【洗浄不良時】</text>
+  <text x="212" y="184" font-size="9.5" fill="var(--svg-red)">・マッドボール</text>
+  <text x="212" y="200" font-size="9.5" fill="var(--svg-red)">・砂層ひび割れ</text>
+  <text x="212" y="216" font-size="9.5" fill="var(--svg-red)">・砂流出・短絡流</text>
+
+  <text x="34" y="268" font-size="9.5" font-weight="700" fill="var(--svg-ink)">※ 損失水頭上昇・通水時間・濁度上昇のいずれかで洗浄開始</text>
+
+  <!-- Right Panel: Initial Turbidity & Discard / Slow Start -->
+  <rect x="326" y="56" width="294" height="222" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="340" y="75" font-size="11.5" font-weight="700" fill="var(--svg-red)">② 逆洗後の初期濁度漏出と捨水・スロースタート</text>
+
+  <!-- Graph Axes -->
+  <line x1="364" y1="96" x2="364" y2="210" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="364" y1="210" x2="600" y2="210" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <text x="356" y="104" text-anchor="end" font-size="9.5" fill="var(--svg-ink)">濁度</text>
+  <text x="580" y="224" text-anchor="end" font-size="9.5" fill="var(--svg-ink)">通水時間</text>
+
+  <!-- 0.1 degree threshold line -->
+  <line x1="364" y1="168" x2="600" y2="168" stroke="var(--svg-red)" stroke-width="1.4" stroke-dasharray="5 3" />
+  <text x="360" y="171" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-red)">0.1度</text>
+
+  <!-- Discard zone -->
+  <rect x="364" y="96" width="66" height="114" fill="var(--svg-red-soft)" opacity="0.65" />
+  <text x="397" y="110" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">捨水区間</text>
+
+  <!-- Initial spike curve (without slow start) -->
+  <path d="M 366 130 Q 382 104 404 150 Q 422 184 460 192 L 594 195" fill="none" stroke="var(--svg-red)" stroke-width="2.2" />
+  <text x="415" y="128" font-size="9.5" font-weight="700" fill="var(--svg-red)">初期漏出ピーク</text>
+
+  <!-- Slow start curve -->
+  <path d="M 366 178 Q 395 168 430 186 L 594 196" fill="none" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 2" />
+  <text x="458" y="182" font-size="9.5" font-weight="700" fill="var(--svg-teal)">スロースタート時</text>
+
+  <text x="340" y="242" font-size="10" font-weight="700" fill="var(--svg-ink)">● クリプト対策の必須措置（出口濁度 ≦ 0.1度）</text>
+  <text x="340" y="258" font-size="9.5" fill="var(--svg-ink)">・捨水（初期排水）：残留濁水を浄水池へ送らず廃棄</text>
+  <text x="340" y="272" font-size="9.5" fill="var(--svg-ink)">・スロースタート：徐々に定格ろ速へ上げ剥離抑止</text>
+
+  <!-- Bottom Panel: 3 Backwash Methods -->
+  <rect x="20" y="288" width="600" height="120" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="307" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 逆流洗浄方式の比較（水温による粘性変化＝膨張率20〜30%管理が鍵）</text>
+
+  <rect x="34" y="316" width="182" height="82" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="125" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">水単独逆洗</text>
+  <text x="42" y="350" font-size="9.5" fill="var(--svg-ink)">・高速逆流のみで砂層を流動化</text>
+  <text x="42" y="366" font-size="9.5" fill="var(--svg-ink)">・機構単純だが洗浄水量が大</text>
+  <text x="42" y="382" font-size="9.5" fill="var(--svg-red)">・表層泥塊（マッドボール）残存</text>
+
+  <rect x="229" y="316" width="182" height="82" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="320" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">表面洗浄併用逆洗（標準）</text>
+  <text x="237" y="350" font-size="9.5" fill="var(--svg-ink)">・表洗（固定/回転）＋水逆洗</text>
+  <text x="237" y="366" font-size="9.5" fill="var(--svg-ink)">・表層の泥塊・付着物を強力破砕</text>
+  <text x="237" y="382" font-size="9.5" fill="var(--svg-teal)">・砂層膨張率・トラフ水平度管理</text>
+
+  <rect x="424" y="316" width="182" height="82" rx="6" fill="var(--svg-green-soft)" />
+  <text x="515" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">空気洗浄併用逆洗</text>
+  <text x="432" y="350" font-size="9.5" fill="var(--svg-ink)">・空気攪拌で砂粒同士を擦り洗い</text>
+  <text x="432" y="366" font-size="9.5" fill="var(--svg-ink)">・洗浄水量を大幅節減（多層向き）</text>
+  <text x="432" y="382" font-size="9.5" fill="var(--svg-amber)">・空気＋水同時時の砂流出に注意</text>
+</svg>

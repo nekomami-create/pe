@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="スマート水道メーターの通信構成と3大便益・計量法8年満期対応">
+  <defs>
+    <marker id="arr-c55" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c55-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">スマート水道メーターのシステム構成と導入課題・多目的活用</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">高頻度遠隔検針により省力化だけでなく、早期漏水検知・見守り・管網解析高度化を実現</text>
+
+  <!-- System Architecture Top Diagram -->
+  <rect x="20" y="56" width="600" height="154" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="76" font-size="11" font-weight="700" fill="var(--svg-ink)">データ取得・通信システム全体像（プライバシー保護・バックアップ確保）</text>
+
+  <!-- Node 1: Underground Pit Meter -->
+  <rect x="32" y="86" width="156" height="114" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="110" y="105" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">電子式スマートメーター</text>
+  <circle cx="66" cy="133" r="16" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <text x="66" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">m³</text>
+  <rect x="88" y="114" width="92" height="38" rx="4" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="134" y="129" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">無線通信端末</text>
+  <text x="134" y="146" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">IP68防水電池</text>
+  <text x="110" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">地下ピット・過酷環境対応</text>
+  <text x="110" y="189" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">計量法：8年検定満期交換</text>
+
+  <!-- Wireless link 1 -->
+  <line x1="188" y1="140" x2="246" y2="140" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-c55)" />
+  <text x="217" y="114" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-teal)">LPWA</text>
+  <text x="217" y="131" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">(920MHz)</text>
+  <text x="217" y="160" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">暗号化送信</text>
+
+  <!-- Node 2: Gateway / Joint Metering -->
+  <rect x="250" y="86" width="142" height="114" rx="7" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="321" y="105" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">通信網・共同検針</text>
+  <rect x="262" y="114" width="118" height="40" rx="5" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="321" y="130" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">電気・ガスと</text>
+  <text x="321" y="147" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">共同ゲートウェイ</text>
+  <text x="321" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">通信費・機器費を低減</text>
+  <text x="321" y="189" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">難電波箇所は中継器補完</text>
+
+  <!-- Wireless link 2 -->
+  <line x1="392" y1="140" x2="438" y2="140" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c55-b)" />
+  <text x="415" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">時間値</text>
+
+  <!-- Node 3: Cloud & Data Platform -->
+  <rect x="442" y="86" width="166" height="114" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="525" y="105" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">クラウドデータ基盤</text>
+  <text x="525" y="125" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・自動検針データ収集</text>
+  <text x="525" y="142" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・異常流量アラート判定</text>
+  <text x="525" y="159" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・管網解析・需要予測連携</text>
+  <text x="525" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">・下水道使用料算定連動</text>
+
+  <!-- Bottom Left: 3 Major Benefits -->
+  <rect x="20" y="220" width="318" height="186" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="34" y="241" font-size="11.5" font-weight="700" fill="var(--svg-teal)">導入による3つの便益（省力化＋高度化＋サービス）</text>
+
+  <rect x="32" y="250" width="294" height="45" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="42" y="268" font-size="10.2" font-weight="700" fill="var(--svg-teal)">① 自動検針による省力化・難検針解消</text>
+  <text x="42" y="285" font-size="9.5" fill="var(--svg-ink)">検針員不足・閉鎖宅・積雪/災害時も遠隔検針</text>
+
+  <rect x="32" y="301" width="294" height="45" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="42" y="319" font-size="10.2" font-weight="700" fill="var(--svg-blue)">② 早期漏水検知（夜間最小・連続使用）</text>
+  <text x="42" y="336" font-size="9.5" fill="var(--svg-ink)">時間別値から宅内・配水管漏水を早期発見</text>
+
+  <rect x="32" y="352" width="294" height="45" rx="6" fill="var(--svg-green-soft)" />
+  <text x="42" y="370" font-size="10.2" font-weight="700" fill="var(--svg-green)">③ 高齢者見守り・管網解析精度向上</text>
+  <text x="42" y="387" font-size="9.5" fill="var(--svg-ink)">使用異常通知＋時間別需要で管網モデル高精度化</text>
+
+  <!-- Bottom Right: Challenges & Measures -->
+  <rect x="348" y="220" width="272" height="186" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="362" y="241" font-size="11.5" font-weight="700" fill="var(--svg-amber)">導入課題と技術・制度的対策</text>
+
+  <rect x="360" y="250" width="248" height="54" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="370" y="267" font-size="10" font-weight="700" fill="var(--svg-red)">課題① 計量法8年満期交換コスト</text>
+  <text x="370" y="284" font-size="9.5" fill="var(--svg-ink)">電子部は8年超再利用・電気ガス共同検針</text>
+  <text x="370" y="300" font-size="9.5" fill="var(--svg-teal)">＋難検針地区優先導入で投資最適化</text>
+
+  <rect x="360" y="310" width="248" height="43" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="370" y="327" font-size="10" font-weight="700" fill="var(--svg-blue)">課題② 地下ピット浸水・通信・電池</text>
+  <text x="370" y="344" font-size="9.5" fill="var(--svg-ink)">IP68防水・LPWA省電力・8年超電池保証</text>
+
+  <rect x="360" y="359" width="248" height="39" rx="6" fill="var(--svg-red-soft)" />
+  <text x="370" y="375" font-size="10" font-weight="700" fill="var(--svg-red)">課題③ 通信途絶・情報漏洩リスク</text>
+  <text x="370" y="392" font-size="9.5" fill="var(--svg-ink)">暗号化＋欠測補完・現地読取バックアップ</text>
+</svg>

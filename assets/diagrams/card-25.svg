@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="送配水管のバルブ選定と配置：遮断用・制御用・保護用の図解">
+  <defs>
+    <marker id="arr-c25" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c25-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-amber)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">送配水管のバルブ分類（遮断用・制御用・保護用）と配置原則</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">口径・差圧・埋設空間に応じ適材選定し、水撃・キャビテーション・固着を防止する</text>
+
+  <!-- Card 1: Isolation Valves -->
+  <rect x="20" y="56" width="194" height="196" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="20" y="56" width="194" height="28" rx="8" fill="var(--svg-blue)" />
+  <text x="117" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">① 遮断用バルブ（断水局所化）</text>
+
+  <!-- Gate Valve Symbol -->
+  <line x1="36" y1="110" x2="94" y2="110" stroke="var(--svg-ink)" stroke-width="2.2" />
+  <polygon points="52,102 65,110 52,118" fill="var(--svg-blue)" />
+  <polygon points="78,102 65,110 78,118" fill="var(--svg-blue)" />
+  <line x1="65" y1="110" x2="65" y2="95" stroke="var(--svg-ink)" stroke-width="2" />
+  <line x1="57" y1="95" x2="73" y2="95" stroke="var(--svg-ink)" stroke-width="2" />
+  <text x="65" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">仕切弁 / ソフトシール</text>
+
+  <!-- Butterfly Valve Symbol -->
+  <line x1="126" y1="110" x2="194" y2="110" stroke="var(--svg-ink)" stroke-width="2.2" />
+  <circle cx="160" cy="110" r="11" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.8" />
+  <line x1="153" y1="103" x2="167" y2="117" stroke="var(--svg-ink)" stroke-width="2.2" />
+  <text x="160" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">バタフライ弁</text>
+
+  <text x="30" y="154" font-size="10" font-weight="700" fill="var(--svg-ink)">・仕切弁 / ソフトシール弁：</text>
+  <text x="36" y="170" font-size="9.5" fill="var(--svg-muted)">全開時低損失。小〜中口径向け</text>
+  <text x="30" y="188" font-size="10" font-weight="700" fill="var(--svg-ink)">・バタフライ弁（大口径）：</text>
+  <text x="36" y="204" font-size="9.5" fill="var(--svg-muted)">省スペース・操作トルク小</text>
+  <text x="30" y="222" font-size="10" font-weight="700" fill="var(--svg-ink)">・副弁付仕切弁：</text>
+  <text x="36" y="238" font-size="9.5" fill="var(--svg-muted)">大差圧緩和・水撃抑制に有効</text>
+
+  <!-- Card 2: Control Valves -->
+  <rect x="223" y="56" width="194" height="196" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <rect x="223" y="56" width="194" height="28" rx="8" fill="var(--svg-amber)" />
+  <text x="320" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">② 制御用バルブ（水圧・流量）</text>
+
+  <!-- Two-stage PRV Schematic -->
+  <line x1="238" y1="112" x2="402" y2="112" stroke="var(--svg-ink)" stroke-width="2.2" marker-end="url(#arr-c25-a)" />
+  <polygon points="266,104 278,112 266,120" fill="var(--svg-amber)" />
+  <polygon points="290,104 278,112 290,120" fill="var(--svg-amber)" />
+  <path d="M 271 102 A 7 7 0 0 1 285 102 Z" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <polygon points="340,104 352,112 340,120" fill="var(--svg-amber)" />
+  <polygon points="364,104 352,112 364,120" fill="var(--svg-amber)" />
+  <path d="M 345 102 A 7 7 0 0 1 359 102 Z" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="315" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">二段減圧（P1→Pm→P2）</text>
+
+  <text x="233" y="154" font-size="10" font-weight="700" fill="var(--svg-ink)">・減圧弁 / 定流量弁 / 水位弁</text>
+  <text x="239" y="170" font-size="9.5" fill="var(--svg-muted)">ブロック境界水圧・配水池制御</text>
+  <text x="233" y="188" font-size="10" font-weight="700" fill="var(--svg-red)">・キャビテーション対策：</text>
+  <text x="239" y="204" font-size="9.5" fill="var(--svg-muted)">高差圧は二段減圧・耐キャビ弁</text>
+  <text x="233" y="222" font-size="10" font-weight="700" fill="var(--svg-ink)">・水撃・騒音振動の抑制：</text>
+  <text x="239" y="238" font-size="9.5" fill="var(--svg-muted)">開度制限・バイパス並列設置</text>
+
+  <!-- Card 3: Protection Valves -->
+  <rect x="426" y="56" width="194" height="196" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <rect x="426" y="56" width="194" height="28" rx="8" fill="var(--svg-teal)" />
+  <text x="523" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">③ 保護用バルブ（管路保護）</text>
+
+  <!-- Air Valve Symbol -->
+  <line x1="452" y1="122" x2="594" y2="122" stroke="var(--svg-ink)" stroke-width="2.5" />
+  <rect x="513" y="96" width="20" height="22" rx="3" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.6" />
+  <circle cx="523" cy="107" r="5" fill="var(--svg-teal)" />
+  <text x="523" y="136" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">保護用空気弁（縦断凸部）</text>
+
+  <text x="436" y="156" font-size="10" font-weight="700" fill="var(--svg-ink)">・空気弁（管路保護用）：</text>
+  <text x="442" y="172" font-size="9.5" fill="var(--svg-muted)">充水時の排気・空気溜り解消</text>
+  <text x="442" y="188" font-size="9.5" fill="var(--svg-red)">断水・水撃時の急速吸気(負圧防)</text>
+  <text x="436" y="206" font-size="10" font-weight="700" fill="var(--svg-ink)">・排水弁（縦断凹部・管末）：</text>
+  <text x="442" y="222" font-size="9.5" fill="var(--svg-muted)">洗管排水・濁水排出・滞留防止</text>
+  <text x="442" y="238" font-size="9.5" fill="var(--svg-muted)">※下部に補修用仕切弁を併設</text>
+
+  <!-- Bottom Longitudinal Pipe Profile & Placement Rules -->
+  <rect x="20" y="264" width="600" height="142" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="284" font-size="11.5" font-weight="700" fill="var(--svg-ink)">管路縦断配置と維持管理の鉄則（配置不備＝操作不能・水撃・固着の防止）</text>
+
+  <!-- Pipe Profile -->
+  <path d="M 42 355 L 130 355 L 220 315 L 330 365 L 440 340 L 580 340" fill="none" stroke="var(--svg-ink)" stroke-width="3.5" />
+
+  <!-- Isolation at Junction -->
+  <rect x="116" y="345" width="14" height="20" rx="2" fill="var(--svg-blue)" />
+  <text x="123" y="338" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">交差点・分岐</text>
+  <text x="123" y="382" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">遮断弁</text>
+
+  <!-- Air Valve at Crest -->
+  <rect x="212" y="295" width="16" height="16" rx="2" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="220" y="338" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">凸部：空気弁</text>
+
+  <!-- Drain Valve at Low Point -->
+  <rect x="322" y="369" width="16" height="14" rx="2" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.5" />
+  <text x="330" y="352" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">凹部：排水弁</text>
+
+  <!-- PRV at Block Boundary -->
+  <polygon points="418,332 430,340 418,348" fill="var(--svg-amber)" />
+  <polygon points="442,332 430,340 442,348" fill="var(--svg-amber)" />
+  <text x="430" y="324" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">境界：減圧弁</text>
+
+  <!-- Maintenance Box -->
+  <rect x="468" y="298" width="140" height="96" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="538" y="316" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">維持管理上の留意点</text>
+  <text x="476" y="335" font-size="9.5" fill="var(--svg-ink)">・定期開閉点検で固着防止</text>
+  <text x="476" y="352" font-size="9.5" fill="var(--svg-ink)">・急開閉禁止（水撃防止）</text>
+  <text x="476" y="369" font-size="9.5" fill="var(--svg-ink)">・弁室排水・酸欠安全対策</text>
+  <text x="476" y="386" font-size="9.5" fill="var(--svg-ink)">・開閉方向・開度の台帳管理</text>
+</svg>

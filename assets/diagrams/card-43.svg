@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="送配水ポンプのQ-H曲線とインバータ回転数制御および水撃・騒音振動対策図">
+  <defs>
+    <marker id="arr-c43" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c43-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">送配水ポンプのQ-H特性・インバータ制御と水撃・防振対策</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">台数×回転数制御（P ∝ N³）で省エネを実現し、NPSH確保・水撃抑制・騒音振動対策を網羅</text>
+
+  <!-- Left Panel: Q-H & Pipe Resistance Curve -->
+  <rect x="20" y="58" width="325" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="32" y="78" font-size="12" font-weight="700" fill="var(--svg-blue)">① Q-H特性とインバータ回転数制御</text>
+
+  <!-- Axes -->
+  <line x1="66" y1="226" x2="324" y2="226" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="66" y1="92" x2="66" y2="226" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <text x="60" y="102" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">全</text>
+  <text x="60" y="116" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">揚</text>
+  <text x="60" y="130" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">程</text>
+  <text x="60" y="144" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">H</text>
+  <text x="320" y="240" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">吐出し量 Q →</text>
+
+  <!-- Pipe Resistance Curve: H = Ha + K Q^2 -->
+  <path d="M 66 202 Q 190 198 308 118" fill="none" stroke="var(--svg-amber)" stroke-width="2" stroke-dasharray="5 3" />
+  <text x="266" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">管路抵抗曲線</text>
+
+  <!-- Rated Pump Curve N1=100% -->
+  <path d="M 66 106 Q 190 112 296 176" fill="none" stroke="var(--svg-blue)" stroke-width="2.4" />
+  <text x="136" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">定格回転数 N₁(100%)</text>
+
+  <!-- Reduced Speed Curve N2=80% -->
+  <path d="M 66 144 Q 160 150 248 206" fill="none" stroke="var(--svg-teal)" stroke-width="2.4" />
+  <text x="116" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">変速 N₂(80%)</text>
+
+  <!-- Operating Points A and B -->
+  <circle cx="242" cy="148" r="4.5" fill="var(--svg-blue)" />
+  <text x="254" y="152" font-size="9.5" font-weight="700" fill="var(--svg-blue)">点A</text>
+
+  <circle cx="176" cy="176" r="4.5" fill="var(--svg-teal)" />
+  <text x="188" y="185" font-size="9.5" font-weight="700" fill="var(--svg-teal)">点B</text>
+
+  <!-- Valve throttling loss vertical line at Q2 -->
+  <line x1="176" y1="126" x2="176" y2="172" stroke="var(--svg-red)" stroke-width="1.8" stroke-dasharray="3 2" marker-end="url(#arr-c43-r)" />
+  <text x="176" y="121" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">弁絞り損失ΔH</text>
+
+  <!-- Similarity Law Box -->
+  <rect x="34" y="246" width="298" height="40" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="183" y="262" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-teal)">相似則：Q ∝ N ／ H ∝ N² ／ 軸動力 P ∝ N³</text>
+  <text x="183" y="278" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">例：回転数80% → 軸動力 0.8³＝51.2%（大幅省エネ）</text>
+
+  <!-- Right Panel: 3 Reliability & Environment Measures -->
+  <rect x="355" y="58" width="265" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="367" y="78" font-size="12" font-weight="700" fill="var(--svg-teal)">② 信頼性・水撃・騒音振動対策</text>
+
+  <rect x="367" y="88" width="241" height="58" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="377" y="105" font-size="10.5" font-weight="700" fill="var(--svg-blue)">キャビテーション防止</text>
+  <text x="377" y="122" font-size="9.5" fill="var(--svg-ink)">NPSHa ＞ NPSHr を十分確保</text>
+  <text x="377" y="138" font-size="9.5" fill="var(--svg-ink)">吸込水位・配管流速適正化で壊食防止</text>
+
+  <rect x="367" y="154" width="241" height="62" rx="5" fill="var(--svg-red-soft)" />
+  <text x="377" y="171" font-size="10.5" font-weight="700" fill="var(--svg-red)">水撃（ウォータハンマ）対策</text>
+  <text x="377" y="188" font-size="9.5" fill="var(--svg-ink)">停電・急停止時の負圧・異常昇圧を</text>
+  <text x="377" y="204" font-size="9.5" fill="var(--svg-ink)">フライホイール・緩閉逆止弁・空気弁で抑制</text>
+
+  <rect x="367" y="224" width="241" height="62" rx="5" fill="var(--svg-amber-soft)" />
+  <text x="377" y="241" font-size="10.5" font-weight="700" fill="var(--svg-amber)">騒音振動・インバータ障害対策</text>
+  <text x="377" y="258" font-size="9.5" fill="var(--svg-ink)">防振架台・フレキシブル継手・建屋遮音</text>
+  <text x="377" y="274" font-size="9.5" fill="var(--svg-ink)">高調波フィルタ＋盤内換気冷却を設置</text>
+
+  <!-- Bottom Bar -->
+  <rect x="20" y="308" width="600" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="328" font-size="12" font-weight="700" fill="var(--svg-ink)">計画・運転最適化の要点（論文Ⅱ-1チェックポイント）</text>
+
+  <rect x="34" y="338" width="184" height="58" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="126" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">形式選定・台数分割</text>
+  <text x="126" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">比速度Nsに応じ渦巻/斜流を選定</text>
+  <text x="126" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大小組合せ・台数制御で高効率維持</text>
+
+  <rect x="228" y="338" width="184" height="58" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="320" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">直結配水系での圧力管理</text>
+  <text x="320" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">下水と異なり清水ゆえ閉塞は少ない</text>
+  <text x="320" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">が水撃圧は管路破損・濁水に直結</text>
+
+  <rect x="422" y="338" width="184" height="58" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="514" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">高調波・発熱リスク対応</text>
+  <text x="514" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">インバータ化時の高調波障害には</text>
+  <text x="514" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">交流リアクトル・フィルタ等で対処</text>
+</svg>

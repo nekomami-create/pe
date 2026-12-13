@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道事業ガイドラインJWWA Q 100と経営比較分析表によるPDCA評価図">
+  <defs>
+    <marker id="arr-c77" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c77-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">水道事業ガイドライン（JWWA Q 100）と業務指標（PI）評価</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">JWWA Q 100:2016（3目標・119項目＋背景9項目）と総務省「経営比較分析表」をAM・経営戦略のPDCAへ連動</text>
+
+  <!-- Left Framework: JWWA Q 100:2016 -->
+  <rect x="20" y="56" width="414" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="32" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">JWWA Q 100:2016（3つの目標・119業務指標[PI]）</text>
+
+  <!-- 3 Goals -->
+  <rect x="30" y="84" width="126" height="122" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="93" y="102" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-teal)">① 安全で良質な水</text>
+  <text x="38" y="121" font-size="9.5" fill="var(--svg-ink)">・水質基準適合率</text>
+  <text x="38" y="137" font-size="9.5" fill="var(--svg-ink)">・残留塩素管理</text>
+  <text x="38" y="153" font-size="9.5" fill="var(--svg-ink)">・鉛製給水管率</text>
+  <text x="38" y="169" font-size="9.5" fill="var(--svg-ink)">・クリプト対策率</text>
+  <text x="38" y="185" font-size="9.5" fill="var(--svg-ink)">・水安全計画策定</text>
+
+  <rect x="164" y="84" width="126" height="122" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="227" y="102" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-blue)">② 安定した水の供給</text>
+  <text x="172" y="121" font-size="9.5" fill="var(--svg-ink)">・基幹管路耐震適合率</text>
+  <text x="172" y="137" font-size="9.5" fill="var(--svg-ink)">・配水池貯留時間</text>
+  <text x="172" y="153" font-size="9.5" fill="var(--svg-ink)">・有収率／漏水率</text>
+  <text x="172" y="169" font-size="9.5" fill="var(--svg-ink)">・施設利用率／負荷率</text>
+  <text x="172" y="185" font-size="9.5" fill="var(--svg-ink)">・事故・断水時間</text>
+
+  <rect x="298" y="84" width="126" height="122" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="361" y="102" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-amber)">③ 健全な事業経営</text>
+  <text x="306" y="121" font-size="9.5" fill="var(--svg-ink)">・料金回収率</text>
+  <text x="306" y="137" font-size="9.5" fill="var(--svg-ink)">・供給単価／給水原価</text>
+  <text x="306" y="153" font-size="9.5" fill="var(--svg-ink)">・経年化管路率・更新率</text>
+  <text x="306" y="169" font-size="9.5" fill="var(--svg-ink)">・企業債残高比率</text>
+  <text x="306" y="185" font-size="9.5" fill="var(--svg-ink)">・職員技術資格保有</text>
+
+  <!-- Foundation Bar: 9 Background Info -->
+  <rect x="30" y="213" width="394" height="35" rx="5" fill="var(--svg-bg)" stroke="var(--svg-line)" />
+  <text x="227" y="229" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">主要背景情報（9項目）：給水人口・管路延長・水源種別・地形等</text>
+  <text x="227" y="243" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">※ 事業規模・立地条件の前提を踏まえてPIを公平比較するための基礎データ</text>
+
+  <!-- Right Panel: MIC Comparative Analysis Table -->
+  <rect x="444" y="56" width="176" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <rect x="454" y="64" width="156" height="24" rx="5" fill="var(--svg-teal)" />
+  <text x="532" y="80" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">総務省「経営比較分析表」</text>
+  <text x="454" y="106" font-size="9.8" font-weight="700" fill="var(--svg-teal)">類似団体・経年比較軸</text>
+  <text x="454" y="124" font-size="9.5" fill="var(--svg-ink)">・経常収支比率</text>
+  <text x="454" y="140" font-size="9.5" fill="var(--svg-ink)">・料金回収率（経費回収）</text>
+  <text x="454" y="156" font-size="9.5" fill="var(--svg-ink)">・施設利用率／有収率</text>
+  <text x="454" y="172" font-size="9.5" fill="var(--svg-ink)">・管路経年化率・更新率</text>
+  <rect x="454" y="186" width="156" height="62" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="462" y="203" font-size="9.5" font-weight="700" fill="var(--svg-teal)">下水道との共通性</text>
+  <text x="462" y="218" font-size="9.5" fill="var(--svg-ink)">経年化率・施設利用率・</text>
+  <text x="462" y="232" font-size="9.5" fill="var(--svg-ink)">経費回収率は上下水道で</text>
+  <text x="462" y="245" font-size="9.5" fill="var(--svg-ink)">共通の評価枠組みを形成</text>
+
+  <!-- Bottom Section: PDCA Cycle & Balance Risk -->
+  <rect x="20" y="270" width="600" height="136" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="290" font-size="11.5" font-weight="700" fill="var(--svg-ink)">PI算出に留めない「アセットマネジメント（AM）・経営戦略」へのPDCA連動</text>
+
+  <!-- PDCA Flow Boxes -->
+  <rect x="34" y="302" width="126" height="46" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" />
+  <text x="97" y="321" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">P：PI算出・比較</text>
+  <text x="97" y="338" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">類似団体比で弱点特定</text>
+
+  <line x1="160" y1="325" x2="178" y2="325" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c77)" />
+
+  <rect x="182" y="302" width="128" height="46" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" />
+  <text x="246" y="321" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">D：AM・経営戦略KPI</text>
+  <text x="246" y="338" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">更新投資・耐震目標設定</text>
+
+  <line x1="310" y1="325" x2="328" y2="325" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c77-t)" />
+
+  <rect x="332" y="302" width="128" height="46" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" />
+  <text x="396" y="321" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">C：進捗評価・住民公表</text>
+  <text x="396" y="338" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">見える化と料金改定説明</text>
+
+  <line x1="460" y1="325" x2="478" y2="325" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c77)" />
+
+  <rect x="482" y="302" width="124" height="46" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" />
+  <text x="544" y="321" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">A：計画見直し</text>
+  <text x="544" y="338" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">事業再構築・広域化判断</text>
+
+  <!-- Caution Banner -->
+  <rect x="34" y="358" width="572" height="38" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1" />
+  <text x="44" y="375" font-size="9.8" font-weight="700" fill="var(--svg-red)">留意点（単一指標偏重の回避）：短期的な経費削減指標のみを偏重すると更新先送り・将来リスク増大を招く</text>
+  <text x="44" y="390" font-size="9.5" fill="var(--svg-ink)">→ 安全性（水質・残塩）・持続性（更新率・耐震化率）・健全性（料金回収率）の3目標バランス評価が必須</text>
+</svg>

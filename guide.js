@@ -6,6 +6,9 @@
   const outlines = window.PE_WATER_OUTLINES && typeof window.PE_WATER_OUTLINES === "object"
     ? window.PE_WATER_OUTLINES
     : {};
+  const diagrams = window.PE_WATER_DIAGRAMS && typeof window.PE_WATER_DIAGRAMS === "object"
+    ? window.PE_WATER_DIAGRAMS
+    : {};
 
   const PAPER_ORDER = ["必須Ⅰ", "Ⅱ-1", "Ⅱ-2", "Ⅲ"];
   const PAPER_LABELS = {
@@ -29,7 +32,13 @@
     categoryFilter: document.getElementById("guideCategoryFilter"),
     searchInput: document.getElementById("guideSearchInput"),
     resultCount: document.getElementById("guideResultCount"),
-    outlineList: document.getElementById("guideOutlineList")
+    outlineList: document.getElementById("guideOutlineList"),
+    diagramModal: document.getElementById("guideDiagramModal"),
+    diagramModalType: document.getElementById("guideDiagramModalType"),
+    diagramModalTitle: document.getElementById("guideDiagramModalTitle"),
+    diagramModalCloseBtn: document.getElementById("guideDiagramModalCloseBtn"),
+    diagramModalCanvas: document.getElementById("guideDiagramModalCanvas"),
+    diagramModalCaption: document.getElementById("guideDiagramModalCaption")
   };
 
   function applyTheme(t) {
@@ -146,13 +155,28 @@
     titleWrap.appendChild(metaRow);
     titleWrap.appendChild(h3);
 
+    const actionGroup = document.createElement("div");
+    actionGroup.className = "guide-item-actions";
+
+    const diag = diagrams[String(card.id)];
+    if (diag) {
+      const diagBtn = document.createElement("button");
+      diagBtn.type = "button";
+      diagBtn.className = "btn btn-outline btn-sm";
+      diagBtn.textContent = "📐 図解";
+      diagBtn.title = diag.title;
+      diagBtn.addEventListener("click", () => openGuideDiagramModal(card.id));
+      actionGroup.appendChild(diagBtn);
+    }
+
     const cardLink = document.createElement("a");
     cardLink.href = `index.html?card=${card.id}`;
     cardLink.className = "btn btn-outline btn-sm";
     cardLink.textContent = "🗂 単語カードで復習";
+    actionGroup.appendChild(cardLink);
 
     head.appendChild(titleWrap);
-    head.appendChild(cardLink);
+    head.appendChild(actionGroup);
     article.appendChild(head);
 
     if (!entry) {
@@ -271,6 +295,32 @@
   el.searchInput.addEventListener("input", (e) => {
     state.search = e.target.value;
     render();
+  });
+
+  function openGuideDiagramModal(cardId) {
+    const diag = diagrams[String(cardId)];
+    if (!diag) return;
+    el.diagramModalType.textContent = diag.type;
+    el.diagramModalTitle.textContent = `No.${cardId} ${diag.title}`;
+    el.diagramModalCanvas.innerHTML = diag.svg;
+    el.diagramModalCaption.textContent = diag.caption;
+    el.diagramModal.hidden = false;
+  }
+
+  function closeGuideDiagramModal() {
+    el.diagramModal.hidden = true;
+  }
+
+  el.diagramModalCloseBtn.addEventListener("click", closeGuideDiagramModal);
+  el.diagramModal.addEventListener("click", (e) => {
+    if (e.target === el.diagramModal) closeGuideDiagramModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!el.diagramModal.hidden && e.key === "Escape") {
+      e.preventDefault();
+      closeGuideDiagramModal();
+    }
   });
 
   initFiltersFromUrl();

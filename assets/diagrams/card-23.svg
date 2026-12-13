@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="配水ブロック化と配水区域の再編、最小夜間流量監視の図解">
+  <defs>
+    <marker id="arr-c23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c23-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">配水ブロック化と配水区域の再編（水圧・漏水監視・融通）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">地形・水圧・需要に基づき小ブロックへ分割し、均等水圧・最小夜間流量監視・断水局所化を両立</text>
+
+  <!-- Left Panel: Network Topology -->
+  <rect x="20" y="56" width="372" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">管網再編トポロジー（ブロック分割・境界制御）</text>
+
+  <!-- Reservoir -->
+  <rect x="30" y="96" width="56" height="44" rx="4" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.6" />
+  <text x="58" y="116" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">配水池</text>
+  <text x="58" y="131" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">基幹管</text>
+
+  <!-- Trunk line + Flow meter -->
+  <line x1="86" y1="118" x2="146" y2="118" stroke="var(--svg-ink)" stroke-width="3" />
+  <circle cx="112" cy="118" r="10" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="112" y="121" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">FM</text>
+  <text x="112" y="101" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">流量計</text>
+
+  <!-- Branch to Block A (High) -->
+  <path d="M 146 118 L 166 94 L 222 94" fill="none" stroke="var(--svg-ink)" stroke-width="2.4" />
+  <rect x="190" y="80" width="90" height="50" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="235" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">ブロックA（高区）</text>
+  <rect x="204" y="103" width="62" height="20" rx="2" fill="none" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <text x="235" y="117" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">ループ管網</text>
+
+  <!-- Branch to Block B (Mid) with PRV -->
+  <path d="M 146 118 L 146 164 L 190 164" fill="none" stroke="var(--svg-ink)" stroke-width="2.4" />
+  <polygon points="154,157 166,164 154,171" fill="var(--svg-amber)" />
+  <polygon points="178,157 166,164 178,171" fill="var(--svg-amber)" />
+  <text x="166" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">減圧弁</text>
+
+  <rect x="190" y="138" width="110" height="54" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="245" y="154" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">ブロックB（中区）</text>
+  <rect x="204" y="161" width="80" height="22" rx="2" fill="none" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <text x="244" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">遠隔弁・圧力計</text>
+
+  <!-- Branch to Block C (Low) -->
+  <path d="M 146 164 L 146 218 L 190 218" fill="none" stroke="var(--svg-ink)" stroke-width="2.4" />
+  <polygon points="154,211 166,218 154,225" fill="var(--svg-amber)" />
+  <polygon points="178,211 166,218 178,225" fill="var(--svg-amber)" />
+  <text x="166" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">二段減圧</text>
+
+  <rect x="190" y="198" width="110" height="48" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="245" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">ブロックC（低区）</text>
+  <text x="245" y="232" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">過大水圧・漏水抑制</text>
+
+  <!-- Boundary Valve & Dead-end warning on right side of topology -->
+  <line x1="280" y1="105" x2="332" y2="105" stroke="var(--svg-red)" stroke-width="2" />
+  <rect x="318" y="96" width="14" height="18" rx="2" fill="var(--svg-red)" />
+  <text x="325" y="109" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">閉</text>
+  <text x="342" y="94" font-size="9.5" font-weight="700" fill="var(--svg-red)">境界仕切弁</text>
+  <text x="340" y="122" font-size="9.5" fill="var(--svg-red)">行止まり管</text>
+  <text x="340" y="136" font-size="9.5" fill="var(--svg-muted)">→排水弁設置</text>
+
+  <!-- Interconnection Pipe (B <-> C) -->
+  <line x1="300" y1="168" x2="332" y2="168" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 2" />
+  <line x1="332" y1="168" x2="332" y2="222" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 2" />
+  <line x1="300" y1="222" x2="332" y2="222" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 2" />
+  <circle cx="332" cy="195" r="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="332" y="198" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">弁</text>
+  <text x="343" y="189" font-size="9.5" font-weight="700" fill="var(--svg-teal)">連絡管</text>
+  <text x="343" y="204" font-size="9.5" fill="var(--svg-muted)">災害時融通</text>
+
+  <!-- Right Panel: MNF Curve -->
+  <rect x="402" y="56" width="218" height="202" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="414" y="75" font-size="11.5" font-weight="700" fill="var(--svg-teal)">最小夜間流量（MNF）監視</text>
+
+  <!-- Graph Axes -->
+  <line x1="428" y1="90" x2="428" y2="215" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="428" y1="215" x2="606" y2="215" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <text x="424" y="98" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">Q</text>
+  <text x="444" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">0h</text>
+  <text x="495" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">6h</text>
+  <text x="545" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">12h</text>
+  <text x="595" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">24h</text>
+
+  <!-- Normal Demand Curve -->
+  <path d="M 430 198 Q 450 202 470 185 Q 492 120 512 135 Q 535 155 560 128 Q 585 135 604 192" fill="none" stroke="var(--svg-blue)" stroke-width="2" />
+  <!-- Leak Elevated Curve -->
+  <path d="M 430 176 Q 450 180 470 165 Q 492 104 512 119 Q 535 139 560 112 Q 585 119 604 170" fill="none" stroke="var(--svg-red)" stroke-width="2" stroke-dasharray="4 3" />
+
+  <!-- MNF Highlight -->
+  <line x1="428" y1="199" x2="480" y2="199" stroke="var(--svg-teal)" stroke-width="1.2" stroke-dasharray="3 2" />
+  <line x1="454" y1="178" x2="454" y2="199" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c23-r)" />
+  <rect x="464" y="164" width="138" height="22" rx="4" fill="var(--svg-red-soft)" />
+  <text x="533" y="179" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">2〜4時増分＝漏水兆候</text>
+  <text x="515" y="246" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">※ブロック毎の常時流量監視で早期発見</text>
+
+  <!-- Bottom 3 Cards -->
+  <rect x="20" y="270" width="194" height="136" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="117" y="290" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 水圧・水量適正化</text>
+  <text x="30" y="310" font-size="10" fill="var(--svg-ink)">・高低差に応じ減圧／増圧分割</text>
+  <text x="30" y="328" font-size="10" fill="var(--svg-ink)">・0.15〜0.74MPaの均等水圧化</text>
+  <text x="30" y="346" font-size="10" fill="var(--svg-ink)">・過剰水圧低減で漏水量削減</text>
+  <text x="30" y="364" font-size="10" fill="var(--svg-ink)">・ポンプ動力費・CO2の抑制</text>
+  <text x="30" y="388" font-size="9.5" fill="var(--svg-muted)">→ 配水管理と有収率向上の基盤</text>
+
+  <rect x="223" y="270" width="194" height="136" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="320" y="290" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-amber)">② 行止まり管・水質課題</text>
+  <text x="233" y="310" font-size="10" fill="var(--svg-red)">・境界弁閉止で行止まり末端化</text>
+  <text x="233" y="328" font-size="10" fill="var(--svg-ink)">・滞留増→残塩消失・赤水発生</text>
+  <text x="233" y="346" font-size="10" fill="var(--svg-ink)">・片側給水で消火栓容量低下</text>
+  <text x="233" y="364" font-size="10" fill="var(--svg-teal)">対策：排水設備・自動洗管・</text>
+  <text x="233" y="382" font-size="10" fill="var(--svg-teal)">　　　ブロック内ループ化</text>
+
+  <rect x="426" y="270" width="194" height="136" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="523" y="290" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">③ 危機管理・強靱性</text>
+  <text x="436" y="310" font-size="10" fill="var(--svg-ink)">・漏水・地震時の断水範囲局所化</text>
+  <text x="436" y="328" font-size="10" fill="var(--svg-ink)">・遠隔監視制御弁で迅速遮断</text>
+  <text x="436" y="346" font-size="10" fill="var(--svg-ink)">・連絡管で健全ブロックから融通</text>
+  <text x="436" y="364" font-size="10" fill="var(--svg-ink)">・重要施設（病院等）の優先給水</text>
+  <text x="436" y="388" font-size="9.5" fill="var(--svg-muted)">→ 管網解析で最適弁位置を検証</text>
+</svg>

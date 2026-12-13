@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="かび臭原因物質（2-MIB・ジェオスミン）の貯水池発生機構と浄水・水源対策">
+  <defs>
+    <marker id="arr-c04" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c04-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">かび臭（2-MIB・ジェオスミン）の貯水池対策と浄水プロセス選定</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">水質基準：それぞれ 10 ng/L以下｜溶解性物質のため通常の凝集沈殿・砂ろ過では除去不可</text>
+
+  <!-- Left Panel: Dam / Reservoir Cross-Section -->
+  <rect x="20" y="58" width="290" height="248" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="32" y="79" font-size="11.5" font-weight="700" fill="var(--svg-teal)">① 水源対策（ダム・貯水池の成層破壊）</text>
+
+  <!-- Reservoir Basin -->
+  <path d="M 34 102 L 246 102 L 246 220 L 66 220 L 34 102 Z" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <!-- Dam Wall -->
+  <polygon points="246,94 274,94 282,220 246,220" fill="var(--svg-line)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <text x="262" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">ダム</text>
+
+  <!-- Thermocline -->
+  <line x1="48" y1="150" x2="246" y2="150" stroke="var(--svg-amber)" stroke-width="1.6" stroke-dasharray="5 3" />
+  <text x="115" y="145" font-size="9.5" font-weight="700" fill="var(--svg-amber)">夏季：水温躍層（成層化）</text>
+
+  <!-- Algae layer at surface -->
+  <rect x="44" y="104" width="198" height="20" fill="var(--svg-green-soft)" opacity="0.85" />
+  <text x="142" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">表層：藍藻類・放線菌増殖（2-MIB等産生）</text>
+
+  <!-- Aeration & Circulation -->
+  <rect x="132" y="166" width="12" height="44" fill="var(--svg-teal)" />
+  <path d="M 138 164 C 138 134, 108 130, 102 152" fill="none" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c04)" />
+  <path d="M 138 164 C 138 134, 168 130, 174 152" fill="none" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c04)" />
+  <text x="138" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">曝気循環設備（間欠揚水筒等）</text>
+
+  <!-- Selective intake -->
+  <line x1="226" y1="186" x2="296" y2="186" stroke="var(--svg-blue)" stroke-width="3" marker-end="url(#arr-c04-b)" />
+  <text x="234" y="179" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-blue)">選択取水</text>
+
+  <text x="32" y="256" font-size="10" fill="var(--svg-ink)">・成層破壊により藍藻類を表層から光制限</text>
+  <text x="32" y="273" font-size="10" fill="var(--svg-ink)">・藻類発生層を避けた選択取水を実施</text>
+  <text x="32" y="290" font-size="10" fill="var(--svg-muted)">・流域の栄養塩（N・P）流入抑制も連携</text>
+
+  <!-- Right Panel: Treatment Comparison -->
+  <rect x="320" y="58" width="300" height="248" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="332" y="79" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 発生パターン別の浄水処理選定</text>
+
+  <!-- Box A: Sudden / Seasonal -->
+  <rect x="332" y="92" width="276" height="96" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <rect x="342" y="100" width="110" height="20" rx="4" fill="var(--svg-amber)" />
+  <text x="397" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">季節的・突発的発生</text>
+  <text x="462" y="114" font-size="11" font-weight="700" fill="var(--svg-ink)">粉末活性炭（粉末炭）</text>
+  <text x="342" y="136" font-size="9.5" fill="var(--svg-ink)">▶ 着水井へ早期注入（接触時間20〜30分以上）</text>
+  <text x="342" y="153" font-size="9.5" fill="var(--svg-ink)">▶ 設備投資小・濃度急変に柔軟追随</text>
+  <text x="342" y="170" font-size="9.5" fill="var(--svg-red)">注意：高濃度持続時はコスト増／ろ過漏出リスク</text>
+
+  <!-- Box B: Chronic / High concentration -->
+  <rect x="332" y="198" width="276" height="98" rx="7" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <rect x="342" y="206" width="110" height="20" rx="4" fill="var(--svg-teal)" />
+  <text x="397" y="220" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">恒常的・高濃度発生</text>
+  <text x="462" y="220" font-size="11" font-weight="700" fill="var(--svg-ink)">オゾン ＋ BAC（GAC）</text>
+  <text x="342" y="242" font-size="9.5" fill="var(--svg-ink)">▶ オゾン酸化分解 ＋ 生物活性炭で生物分解・吸着</text>
+  <text x="342" y="259" font-size="9.5" fill="var(--svg-ink)">▶ 安定的に10 ng/L以下へ低減・再生周期長い</text>
+  <text x="342" y="276" font-size="9.5" fill="var(--svg-red)">注意：臭化物イオン存在下での臭素酸生成抑制</text>
+
+  <!-- Bottom Risk & Operation Strip -->
+  <rect x="20" y="316" width="600" height="90" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="337" font-size="11.5" font-weight="700" fill="var(--svg-ink)">運転管理・リスク対応のポイント（論文記述の要点）</text>
+
+  <rect x="34" y="347" width="184" height="50" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="126" y="364" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">① 発生予測と先行監視</text>
+  <text x="42" y="381" font-size="9.5" fill="var(--svg-ink)">水源の藻類数・水温・臭気を</text>
+  <text x="42" y="394" font-size="9.5" fill="var(--svg-ink)">連続監視し早期に薬注開始</text>
+
+  <rect x="228" y="347" width="184" height="50" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="320" y="364" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">② 注入不足・漏出防止</text>
+  <text x="236" y="381" font-size="9.5" fill="var(--svg-ink)">塩素は粉末炭吸着を阻害する</text>
+  <text x="236" y="394" font-size="9.5" fill="var(--svg-ink)">ため中間塩素化し凝集を強化</text>
+
+  <rect x="422" y="347" width="184" height="50" rx="6" fill="var(--svg-green-soft)" />
+  <text x="514" y="364" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">③ 2物質の特性差把握</text>
+  <text x="430" y="381" font-size="9.5" fill="var(--svg-ink)">2-MIBはジェオスミンより</text>
+  <text x="430" y="394" font-size="9.5" fill="var(--svg-ink)">難吸着性のため多め注入が必要</text>
+</svg>

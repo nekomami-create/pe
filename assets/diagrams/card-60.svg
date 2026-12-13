@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道事業におけるSDGs達成と環境負荷低減のトレードオフ解消マップ">
+  <defs>
+    <marker id="arr-c60" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c60-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">水道事業のSDGs達成と環境負荷低減（トレードオフ解消戦略）</text>
+  <text x="20" y="44" font-size="11" fill="var(--svg-muted)">「安全給水・強靱化（目標6・9）」と「脱炭素（目標7・13）」「資源循環（目標12）」を統合</text>
+
+  <!-- Left Top: Goal 6 & 9 -->
+  <rect x="20" y="56" width="218" height="130" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="30" y="64" width="136" height="20" rx="4" fill="var(--svg-blue)" />
+  <text x="98" y="78" text-anchor="middle" font-size="10.2" font-weight="700" fill="#ffffff">目標6・9：安全水・強靱化</text>
+  <text x="32" y="102" font-size="10" font-weight="700" fill="var(--svg-ink)">・安全な水の供給（水質確保）</text>
+  <text x="32" y="119" font-size="9.5" fill="var(--svg-ink)">　PFOS/PFOA・原虫・残留塩素管理</text>
+  <text x="32" y="138" font-size="10" font-weight="700" fill="var(--svg-ink)">・強靱なインフラ構築</text>
+  <text x="32" y="155" font-size="9.5" fill="var(--svg-ink)">　管路・浄水場耐震化＋計画的更新</text>
+  <text x="32" y="173" font-size="9.5" fill="var(--svg-teal)">・漏水防止（水資源保全・無効水減）</text>
+
+  <!-- Center Trade-off Conflict Box -->
+  <rect x="250" y="60" width="140" height="122" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" stroke-dasharray="5 3" />
+  <text x="320" y="81" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">ジレンマ・負荷増</text>
+  <text x="320" y="101" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水質高度化・耐震化</text>
+  <text x="320" y="118" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">を進めるほど…</text>
+  <text x="320" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">▲ 電力・資材消費増</text>
+  <text x="320" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">▲ 薬品・発生土増</text>
+  <text x="320" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">最終処分場も逼迫</text>
+
+  <line x1="238" y1="121" x2="248" y2="121" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c60)" />
+  <line x1="390" y1="121" x2="400" y2="121" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c60)" />
+
+  <!-- Right Top: Goal 7 & 13 -->
+  <rect x="402" y="56" width="218" height="130" rx="8" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <rect x="412" y="64" width="150" height="20" rx="4" fill="var(--svg-green)" />
+  <text x="487" y="78" text-anchor="middle" font-size="10.2" font-weight="700" fill="#ffffff">目標7・13：脱炭素・再エネ</text>
+  <text x="414" y="102" font-size="10" font-weight="700" fill="var(--svg-ink)">・高度処理増を相殺する省エネ</text>
+  <text x="414" y="119" font-size="9.5" fill="var(--svg-ink)">　高効率ポンプ・VFD・自然流下再編</text>
+  <text x="414" y="138" font-size="10" font-weight="700" fill="var(--svg-ink)">・創エネ・再エネ電力調達</text>
+  <text x="414" y="155" font-size="9.5" fill="var(--svg-ink)">　小水力発電＋施設上部太陽光</text>
+  <text x="414" y="173" font-size="9.5" fill="var(--svg-teal)">・LCC最適化とGHG排出削減</text>
+
+  <!-- Downward Arrows to Goal 12 -->
+  <line x1="320" y1="182" x2="320" y2="198" stroke="var(--svg-green)" stroke-width="2" marker-end="url(#arr-c60-g)" />
+
+  <!-- Bottom Band: Goal 12 Circular Economy & Sludge Recycling -->
+  <rect x="20" y="200" width="600" height="206" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <rect x="32" y="209" width="214" height="21" rx="4" fill="var(--svg-amber)" />
+  <text x="139" y="224" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">目標12：つくる責任 つかう責任（資源循環）</text>
+  <text x="256" y="224" font-size="10.5" font-weight="700" fill="var(--svg-amber)">最適薬注と浄水発生土の100%有効利用へ</text>
+
+  <!-- Process Flow inside Goal 12 -->
+  <rect x="32" y="238" width="178" height="104" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="121" y="257" text-anchor="middle" font-size="10.3" font-weight="700" fill="var(--svg-teal)">① 凝集剤注入の最適化</text>
+  <text x="42" y="277" font-size="9.5" fill="var(--svg-ink)">高濁度時等の過剰注入防止</text>
+  <text x="42" y="294" font-size="9.5" fill="var(--svg-ink)">ポリ塩化アルミニウム（PAC）</text>
+  <text x="42" y="311" font-size="9.5" fill="var(--svg-ink)">等を適正率制御し薬品使用量</text>
+  <text x="42" y="328" font-size="9.5" fill="var(--svg-teal)">と発生汚泥量を根本削減</text>
+
+  <line x1="210" y1="290" x2="226" y2="290" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c60)" />
+
+  <rect x="230" y="238" width="188" height="104" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="324" y="257" text-anchor="middle" font-size="10.3" font-weight="700" fill="var(--svg-amber)">② 浄水発生土の資源化</text>
+  <text x="240" y="277" font-size="9.5" fill="var(--svg-ink)">脱水汚泥（浄水ケーキ）を</text>
+  <text x="240" y="294" font-size="9.5" fill="var(--svg-ink)">埋立処分せず高付加価値化：</text>
+  <text x="240" y="311" font-size="9.5" font-weight="700" fill="var(--svg-green)">・園芸用土・グラウンド用土</text>
+  <text x="240" y="328" font-size="9.5" font-weight="700" fill="var(--svg-blue)">・建設資材・セメント原料化</text>
+
+  <line x1="418" y1="290" x2="434" y2="290" stroke="var(--svg-green)" stroke-width="2" marker-end="url(#arr-c60-g)" />
+
+  <rect x="438" y="238" width="170" height="104" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="523" y="257" text-anchor="middle" font-size="10.3" font-weight="700" fill="var(--svg-red)">③ 再生利用のリスク管理</text>
+  <text x="448" y="277" font-size="9.5" fill="var(--svg-ink)">・再生資材中の</text>
+  <text x="448" y="294" font-size="9.5" font-weight="700" fill="var(--svg-red)">　アルミニウム溶出試験</text>
+  <text x="448" y="311" font-size="9.5" fill="var(--svg-ink)">・重金属・pHの品質検査</text>
+  <text x="448" y="328" font-size="9.5" fill="var(--svg-teal)">・受入先多様化で滞留防止</text>
+
+  <!-- Bottom Summary Strip -->
+  <rect x="32" y="350" width="576" height="46" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="44" y="369" font-size="10" font-weight="700" fill="var(--svg-blue)">論文での統合視点（必須Ⅰ・Ⅲ）：</text>
+  <text x="44" y="387" font-size="9.6" fill="var(--svg-ink)">安全性・耐震性の向上（目標6・9）による負荷増を、脱炭素（目標7・13）と発生土資源化（目標12）の同時実装で吸収する。</text>
+</svg>

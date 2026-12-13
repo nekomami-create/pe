@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="管路診断のマクロからミクロへの絞り込みと劣化度×重要度マトリクス図">
+  <defs>
+    <marker id="arr-c36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c36-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">管路診断（マクロ → ミクロ）と劣化度 × 重要度による計画更新</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">法定耐用年数の一律更新を排し、段階的診断で健全度を評価して限られた財源で優先耐震化</text>
+
+  <!-- Left Panel: Funnel Flowchart -->
+  <rect x="20" y="58" width="362" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="78" font-size="12" font-weight="700" fill="var(--svg-blue)">① 段階的管路診断（絞り込みファネル）</text>
+
+  <!-- Step 1: Macro -->
+  <polygon points="32,88 370,88 348,148 54,148" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="201" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">マクロ診断（全路線・机上スクリーニング）</text>
+  <text x="201" y="124" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">GIS台帳（布設年・管種・継手）・土壌比抵抗・漏水事故履歴</text>
+  <text x="201" y="140" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">交通荷重・電食（迷走電流）地域を含め要調査路線を抽出</text>
+
+  <line x1="201" y1="148" x2="201" y2="164" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c36)" />
+
+  <!-- Step 2: Micro -->
+  <polygon points="58,166 344,166 324,226 78,226" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="201" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">ミクロ診断（抽出路線・現地詳細調査）</text>
+  <text x="201" y="202" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">抜管サンプリング（残存肉厚・ピット深さ）・超音波探傷</text>
+  <text x="201" y="218" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">音聴・相関式漏水調査で実劣化度を定量判定</text>
+
+  <line x1="201" y1="226" x2="201" y2="242" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c36-t)" />
+
+  <!-- Step 3: Renewal -->
+  <rect x="82" y="244" width="238" height="40" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.5" />
+  <text x="201" y="262" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">耐震管（GX形等）への計画更新</text>
+  <text x="201" y="278" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">他工事連携 ＋ 更新実績の台帳還流</text>
+
+  <!-- Right Panel: Matrix -->
+  <rect x="392" y="58" width="228" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="404" y="78" font-size="12" font-weight="700" fill="var(--svg-amber)">② 劣化度 × 重要度マトリクス</text>
+
+  <!-- Matrix Grid -->
+  <!-- Y axis label -->
+  <text x="415" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">重</text>
+  <text x="415" y="164" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">要</text>
+  <text x="415" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">度</text>
+  <text x="415" y="198" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">↑</text>
+
+  <!-- Top-Left: High Importance, Low Degradation -->
+  <rect x="434" y="96" width="88" height="68" fill="var(--svg-amber-soft)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="478" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">計画的耐震化</text>
+  <text x="478" y="136" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">病院・基幹管</text>
+  <text x="478" y="152" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">優先順位：中〜高</text>
+
+  <!-- Top-Right: High Importance, High Degradation -->
+  <rect x="522" y="96" width="88" height="68" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.8" />
+  <text x="566" y="118" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">★ 最優先更新</text>
+  <text x="566" y="135" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">重要管×老朽</text>
+  <text x="566" y="152" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">直ちに耐震管へ</text>
+
+  <!-- Bottom-Left: Low Importance, Low Degradation -->
+  <rect x="434" y="164" width="88" height="68" fill="var(--svg-green-soft)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="478" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">延命・経過観察</text>
+  <text x="478" y="204" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">健全管路</text>
+  <text x="478" y="220" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">定期監視継続</text>
+
+  <!-- Bottom-Right: Low Importance, High Degradation -->
+  <rect x="522" y="164" width="88" height="68" fill="var(--svg-amber-soft)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="566" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">計画更新・監視</text>
+  <text x="566" y="204" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">漏水頻発管</text>
+  <text x="566" y="220" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">他工事と同期</text>
+
+  <text x="522" y="249" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">劣化度（低 → 高）</text>
+  <rect x="404" y="259" width="204" height="27" rx="4" fill="var(--svg-blue-soft)" />
+  <text x="506" y="276" text-anchor="middle" font-size="9.5" fill="var(--svg-blue)">診断誤差補完：夜間最小流量監視</text>
+
+  <!-- Bottom Panel: 3 Checkpoints -->
+  <rect x="20" y="308" width="600" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="328" font-size="12" font-weight="700" fill="var(--svg-ink)">論文Ⅱ-2で記述すべき実務ポイント</text>
+
+  <rect x="34" y="338" width="184" height="58" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="126" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">土壌腐食性・電食評価</text>
+  <text x="126" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">同一布設年でも低比抵抗土壌や</text>
+  <text x="126" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">電鉄近傍では外面腐食が急進</text>
+
+  <rect x="228" y="338" width="184" height="58" rx="6" fill="var(--svg-red-soft)" />
+  <text x="320" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">下水道調査との違い</text>
+  <text x="320" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">水道は正圧・不断水要求のため</text>
+  <text x="320" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">TVカメラでなく非破壊・抜管主軸</text>
+
+  <rect x="422" y="338" width="184" height="58" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="514" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">他工事連携・台帳更新</text>
+  <text x="514" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">道路・下水・ガス工事と調整施工</text>
+  <text x="514" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">修繕実績を逐次GIS台帳へ反映</text>
+</svg>

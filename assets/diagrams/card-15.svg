@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="砂単層ろ過と多層ろ過池の粒度・比重構成および深層ろ過の比較図">
+  <defs>
+    <marker id="arr-c15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c15-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">多層ろ過池の機構（砂単層との比較・比重差による深層ろ過）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">低比重・大粒径のアンスラサイトを上層に配し、表面閉塞を防いでろ過継続時間とろ過速度を高める</text>
+
+  <!-- Left Panel: Single Sand Layer -->
+  <rect x="20" y="56" width="295" height="236" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="34" y="76" font-size="11.5" font-weight="700" fill="var(--svg-red)">① 砂単層ろ過（表面閉塞しやすい）</text>
+
+  <!-- Tank -->
+  <rect x="38" y="92" width="120" height="122" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="38" y1="100" x2="158" y2="100" stroke="var(--svg-blue)" stroke-width="1.4" stroke-dasharray="4 3" />
+  <!-- Sand layer -->
+  <rect x="38" y="114" width="120" height="84" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <!-- Clogging crust at top -->
+  <rect x="38" y="114" width="120" height="14" fill="var(--svg-red)" opacity="0.65" />
+  <text x="98" y="124" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">表層に濁質集中</text>
+  <!-- Small circles at top, larger at bottom -->
+  <circle cx="54" cy="142" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="76" cy="142" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="98" cy="142" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="120" cy="142" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="142" cy="142" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="56" cy="182" r="5" fill="var(--svg-amber)" />
+  <circle cx="84" cy="182" r="5" fill="var(--svg-amber)" />
+  <circle cx="112" cy="182" r="5" fill="var(--svg-amber)" />
+  <circle cx="140" cy="182" r="5" fill="var(--svg-amber)" />
+  <text x="98" y="164" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">砂（上：細 / 下：粗）</text>
+  <rect x="38" y="198" width="120" height="16" fill="var(--svg-line)" />
+  <text x="98" y="210" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">支持砂利・集水</text>
+
+  <!-- Head loss mini graph (rapid rise) -->
+  <rect x="170" y="92" width="132" height="122" rx="6" fill="var(--svg-red-soft)" />
+  <text x="236" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">損失水頭の推移</text>
+  <line x1="186" y1="192" x2="290" y2="192" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <line x1="186" y1="120" x2="186" y2="192" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <path d="M 186 188 Q 214 176 232 126" fill="none" stroke="var(--svg-red)" stroke-width="2.4" />
+  <text x="240" y="140" font-size="9.5" font-weight="700" fill="var(--svg-red)">急上昇</text>
+  <text x="238" y="206" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">時間（短い）</text>
+
+  <text x="34" y="236" font-size="10" font-weight="700" fill="var(--svg-red)">● 逆洗分級で「上細・下粗」配列になる</text>
+  <text x="34" y="254" font-size="9.5" fill="var(--svg-ink)">・表層数cmのみに濁質が集中し早期閉塞</text>
+  <text x="34" y="270" font-size="9.5" fill="var(--svg-ink)">・下層が未活用 → 高濁度・藻類時に逆洗頻発</text>
+
+  <!-- Right Panel: Multi-media Filter -->
+  <rect x="325" y="56" width="295" height="236" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="339" y="76" font-size="11.5" font-weight="700" fill="var(--svg-teal)">② 二層・多層ろ過（理想的深層ろ過）</text>
+
+  <!-- Tank -->
+  <rect x="339" y="92" width="132" height="122" fill="var(--svg-teal-soft)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="339" y1="100" x2="471" y2="100" stroke="var(--svg-teal)" stroke-width="1.4" stroke-dasharray="4 3" />
+
+  <!-- Anthracite upper layer -->
+  <rect x="339" y="110" width="132" height="46" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1" />
+  <circle cx="355" cy="121" r="4.2" fill="var(--svg-blue)" opacity="0.65" />
+  <circle cx="379" cy="121" r="4.2" fill="var(--svg-blue)" opacity="0.65" />
+  <circle cx="405" cy="121" r="4.2" fill="var(--svg-blue)" opacity="0.65" />
+  <circle cx="431" cy="121" r="4.2" fill="var(--svg-blue)" opacity="0.65" />
+  <circle cx="455" cy="121" r="4.2" fill="var(--svg-blue)" opacity="0.65" />
+  <text x="405" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">アンスラサイト(1.4-1.6)</text>
+  <text x="405" y="151" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大粒径 0.8〜1.4mm</text>
+
+  <!-- Sand lower layer -->
+  <rect x="339" y="156" width="132" height="44" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <circle cx="355" cy="166" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="380" cy="166" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="405" cy="166" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="430" cy="166" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="455" cy="166" r="2.2" fill="var(--svg-amber)" />
+  <text x="405" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">ろ過砂（比重 2.65）</text>
+  <text x="405" y="196" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">小粒径 0.45〜0.7mm</text>
+
+  <rect x="339" y="200" width="132" height="14" fill="var(--svg-line)" />
+  <text x="405" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">砂利（多層はガーネット可）</text>
+
+  <!-- Head loss mini graph (gentle rise) -->
+  <rect x="479" y="92" width="128" height="122" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="543" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">損失水頭の推移</text>
+  <line x1="493" y1="192" x2="595" y2="192" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <line x1="493" y1="120" x2="493" y2="192" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <path d="M 493 188 Q 546 172 590 128" fill="none" stroke="var(--svg-teal)" stroke-width="2.4" />
+  <text x="544" y="148" font-size="9.5" font-weight="700" fill="var(--svg-teal)">緩やか上昇</text>
+  <text x="544" y="206" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">継続時間 2〜3倍</text>
+
+  <text x="339" y="236" font-size="10" font-weight="700" fill="var(--svg-teal)">● 比重差により「上粗・下細」配列を実現</text>
+  <text x="339" y="254" font-size="9.5" fill="var(--svg-ink)">・上層で粗大フロック、下層で微細濁質を捕捉</text>
+  <text x="339" y="270" font-size="9.5" fill="var(--svg-ink)">・高ろ過速度（180〜240m/日も可）・洗浄水減</text>
+
+  <!-- Bottom Maintenance Points -->
+  <rect x="20" y="302" width="600" height="106" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="322" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 多層ろ過池特有の維持管理上の留意点（逆洗・成層維持・流出防止）</text>
+
+  <rect x="34" y="332" width="182" height="64" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="125" y="349" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">逆洗膨張率と成層復元</text>
+  <text x="42" y="366" font-size="9.5" fill="var(--svg-ink)">・比重差で上層/下層に自動分離</text>
+  <text x="42" y="382" font-size="9.5" fill="var(--svg-red)">・膨張過大でアンスラサイト流出</text>
+
+  <rect x="229" y="332" width="182" height="64" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="320" y="349" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">界面スラッジ・空気併用</text>
+  <text x="237" y="366" font-size="9.5" fill="var(--svg-ink)">・砂との境界面に泥塊残留しやすい</text>
+  <text x="237" y="382" font-size="9.5" fill="var(--svg-ink)">・空洗＋水逆洗・表洗で界面剥離</text>
+
+  <rect x="424" y="332" width="182" height="64" rx="6" fill="var(--svg-green-soft)" />
+  <text x="515" y="349" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">ろ材点検・補填管理</text>
+  <text x="432" y="366" font-size="9.5" fill="var(--svg-ink)">・水温に応じ逆洗流速を季節調整</text>
+  <text x="432" y="382" font-size="9.5" fill="var(--svg-ink)">・定期的な層厚・粒度分布測定</text>
+</svg>

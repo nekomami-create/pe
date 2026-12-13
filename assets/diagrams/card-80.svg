@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="分流式と合流式下水道の断面比較および流域治水・耐水化対策">
+  <defs>
+    <marker id="arr-c80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c80-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-amber)" />
+    </marker>
+    <marker id="arr-c80-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c80-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">分流式・合流式の排除構造と流域治水・耐水化（CSO対策）</text>
+  <text x="20" y="45" font-size="10.5" fill="var(--svg-muted)">内水氾濫の抑制と、合流式越流（CSO）による下流・水道原水の濁度/細菌急増リスク低減を両立</text>
+
+  <!-- Left Panel: Separate Sewer System -->
+  <rect x="20" y="56" width="292" height="176" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="20" y="56" width="292" height="24" rx="8" fill="var(--svg-teal)" />
+  <rect x="20" y="68" width="292" height="12" fill="var(--svg-teal)" />
+  <text x="166" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">① 分流式（汚水と雨水を別管で排除）</text>
+
+  <!-- Ground & Buildings -->
+  <line x1="28" y1="108" x2="304" y2="108" stroke="var(--svg-muted)" stroke-width="1.5" />
+  <rect x="34" y="88" width="38" height="20" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="53" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">宅地汚水</text>
+  <rect x="86" y="92" width="54" height="16" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="113" y="103" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">道路雨水</text>
+
+  <!-- Separate Pipes -->
+  <path d="M 113 108 L 113 130 L 228 130" fill="none" stroke="var(--svg-blue)" stroke-width="5" />
+  <line x1="126" y1="130" x2="220" y2="130" stroke="var(--svg-card)" stroke-width="1.5" stroke-dasharray="4 4" />
+  <text x="172" y="122" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">雨水管</text>
+
+  <path d="M 53 108 L 53 162 L 228 162" fill="none" stroke="var(--svg-amber)" stroke-width="4" />
+  <text x="148" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">汚水管（雨水混入なし）</text>
+
+  <!-- Destinations -->
+  <rect x="230" y="114" width="74" height="30" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="267" y="133" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">河川放流</text>
+  <rect x="230" y="150" width="74" height="30" rx="5" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="267" y="169" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">処理場へ</text>
+
+  <!-- Summary note -->
+  <rect x="30" y="186" width="272" height="39" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="38" y="202" font-size="9.8" font-weight="700" fill="var(--svg-teal)">◎ 雨天時でも未処理汚水の放流なし（水質保全優位）</text>
+  <text x="38" y="218" font-size="9.5" fill="var(--svg-ink)">△ 管渠2系統で布設費大・不明水/誤接合対策が必要</text>
+
+  <!-- Right Panel: Combined Sewer System + CSO -->
+  <rect x="328" y="56" width="292" height="176" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <rect x="328" y="56" width="292" height="24" rx="8" fill="var(--svg-red)" />
+  <rect x="328" y="68" width="292" height="12" fill="var(--svg-red)" />
+  <text x="474" y="73" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">② 合流式（同一管排除・豪雨時CSO発生）</text>
+
+  <line x1="336" y1="108" x2="612" y2="108" stroke="var(--svg-muted)" stroke-width="1.5" />
+  <rect x="342" y="88" width="66" height="20" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="375" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">汚水＋雨水</text>
+
+  <!-- Combined Pipe to Storm Overflow Chamber -->
+  <path d="M 375 108 L 375 144 L 444 144" fill="none" stroke="var(--svg-ink)" stroke-width="6" />
+  <text x="410" y="135" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">合流管</text>
+
+  <!-- Overflow Weir Box -->
+  <rect x="444" y="114" width="62" height="58" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="475" y1="138" x2="475" y2="172" stroke="var(--svg-ink)" stroke-width="3" />
+  <text x="475" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">雨水吐堰</text>
+
+  <!-- CSO Overflow Path (Red) -->
+  <line x1="475" y1="132" x2="526" y2="132" stroke="var(--svg-red)" stroke-width="2.2" stroke-dasharray="4 2" marker-end="url(#arr-c80-r)" />
+  <rect x="530" y="110" width="82" height="38" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="571" y="126" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-red)">CSO越流</text>
+  <text x="571" y="142" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">河川へ放流</text>
+
+  <!-- Interceptor to Treatment Plant -->
+  <line x1="506" y1="164" x2="528" y2="164" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c80-t)" />
+  <rect x="530" y="152" width="82" height="26" rx="5" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="571" y="169" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">遮集→処理場</text>
+
+  <!-- CSO Impact on Water Supply -->
+  <rect x="338" y="186" width="272" height="38" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1" />
+  <text x="346" y="201" font-size="9.8" font-weight="700" fill="var(--svg-red)">⚠ CSO＝下流の水道原水「濁度・細菌負荷」急増要因</text>
+  <text x="346" y="217" font-size="9.5" fill="var(--svg-ink)">改善策：雨水滞水池・遮集能力増強・夾雑物スクリーン</text>
+
+  <!-- Bottom Half: Basin-wide Flood Control & Resilience -->
+  <rect x="20" y="242" width="600" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <text x="32" y="263" font-size="12" font-weight="700" fill="var(--svg-blue)">流域治水連携・施設耐水化による浸水対策（ハード＋ソフト一体）</text>
+
+  <!-- 3 Connected Pillars -->
+  <rect x="32" y="274" width="176" height="84" rx="7" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.3" />
+  <text x="120" y="293" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">① 流域の流出抑制</text>
+  <text x="42" y="311" font-size="9.8" fill="var(--svg-ink)">・透水性舗装・浸透ます</text>
+  <text x="42" y="328" font-size="9.8" fill="var(--svg-ink)">・校庭/公園の雨水貯留</text>
+  <text x="42" y="345" font-size="9.5" fill="var(--svg-muted)">→ ピーク流出量を平準化</text>
+
+  <line x1="208" y1="316" x2="226" y2="316" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c80)" />
+
+  <rect x="230" y="274" width="184" height="84" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="322" y="293" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">② 貯留・排水＆施設耐水化</text>
+  <text x="240" y="311" font-size="9.8" fill="var(--svg-ink)">・雨水幹線・地下貯留管・調整池</text>
+  <text x="240" y="328" font-size="9.8" font-weight="700" fill="var(--svg-blue)">・ポンプ場/処理場：嵩上げ・防水扉</text>
+  <text x="240" y="345" font-size="9.5" fill="var(--svg-muted)">→ 浸水時の運転停止を防止</text>
+
+  <line x1="414" y1="316" x2="432" y2="316" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c80)" />
+
+  <rect x="436" y="274" width="172" height="84" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="522" y="293" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">③ ソフト連携・BCP</text>
+  <text x="446" y="311" font-size="9.8" fill="var(--svg-ink)">・水位センサー・AI降雨予測</text>
+  <text x="446" y="328" font-size="9.8" fill="var(--svg-ink)">・河川・水道と警報リアルタイム共有</text>
+  <text x="446" y="345" font-size="9.5" fill="var(--svg-muted)">→ 取水停止判断・早期避難</text>
+
+  <!-- Bottom Risk Strip -->
+  <rect x="32" y="366" width="576" height="30" rx="5" fill="var(--svg-red-soft)" />
+  <text x="42" y="385" font-size="10" fill="var(--svg-ink)"><tspan font-weight="700" fill="var(--svg-red)">リスク対策：</tspan>整備途上の超過降雨には内水ハザードマップ公表・避難誘導で備え、貯留槽は堆積汚泥・悪臭を定期清掃</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="突発的水質汚染事故・浄水処理対応困難物質に対する監視と取水停止・浄水対応フロー">
+  <defs>
+    <marker id="arr-c09" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c09-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c09-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">浄水処理対応困難物質・突発的水質汚染事故の防衛フロー</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">農薬・油類・シアン等の突発流出に対し「早期検知」「取水遮断・貯留」「流域連携」で健康被害を阻止</text>
+
+  <!-- River / Upstream Incident Box -->
+  <rect x="20" y="60" width="144" height="104" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <rect x="28" y="68" width="128" height="22" rx="4" fill="var(--svg-red)" />
+  <text x="92" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">上流での汚染事故</text>
+  <text x="28" y="106" font-size="9.5" fill="var(--svg-ink)">・農薬・油類・化学物質</text>
+  <text x="28" y="123" font-size="9.5" fill="var(--svg-ink)">・工場排水・道路事故</text>
+  <text x="28" y="140" font-size="9.5" font-weight="700" fill="var(--svg-red)">▶ 到達時間を評価</text>
+  <text x="28" y="156" font-size="9.5" fill="var(--svg-muted)">（流下速度・距離から算出）</text>
+
+  <line x1="164" y1="112" x2="188" y2="112" stroke="var(--svg-red)" stroke-width="2" marker-end="url(#arr-c09-r)" />
+
+  <!-- Real-time Monitoring Station -->
+  <rect x="192" y="60" width="212" height="196" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="200" y="68" width="196" height="22" rx="4" fill="var(--svg-teal)" />
+  <text x="298" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">① 取水口・上流の連続監視</text>
+
+  <rect x="202" y="98" width="192" height="68" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="212" y="115" font-size="10.5" font-weight="700" fill="var(--svg-teal)">魚類バイオアッセイ（生物監視）</text>
+  <text x="212" y="132" font-size="9.5" fill="var(--svg-ink)">・コイ・メダカ等の遊泳行動異常を</text>
+  <text x="212" y="148" font-size="9.5" fill="var(--svg-ink)">　連続監視し未知物質の急性毒性を検知</text>
+  <text x="212" y="162" font-size="9.5" fill="var(--svg-muted)">（機器分析で特定できない物質に有効）</text>
+
+  <rect x="202" y="174" width="192" height="72" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="212" y="191" font-size="10.5" font-weight="700" fill="var(--svg-blue)">連続自動水質計器群</text>
+  <text x="212" y="208" font-size="9.5" fill="var(--svg-ink)">・油膜計（油類・オイルフェンス配備）</text>
+  <text x="212" y="224" font-size="9.5" fill="var(--svg-ink)">・pH計・導電率計・UV計・シアン計</text>
+  <text x="212" y="240" font-size="9.5" fill="var(--svg-ink)">・GC/MS等の精密機器分析（物質同定）</text>
+
+  <!-- Decision & Actions (Right Column) -->
+  <line x1="404" y1="112" x2="428" y2="112" stroke="var(--svg-red)" stroke-width="2" marker-end="url(#arr-c09-r)" />
+  <line x1="404" y1="186" x2="428" y2="186" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c09)" />
+
+  <rect x="432" y="60" width="188" height="196" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <rect x="440" y="68" width="172" height="22" rx="4" fill="var(--svg-amber)" />
+  <text x="526" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">② 緊急措置・浄水対応</text>
+
+  <rect x="442" y="98" width="168" height="44" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="526" y="115" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">取水ゲート閉鎖・取水停止</text>
+  <text x="450" y="133" font-size="9.5" fill="var(--svg-ink)">汚染塊の浄水場流入を遮断</text>
+
+  <rect x="442" y="149" width="168" height="46" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="526" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">原水調整池・配水池活用</text>
+  <text x="450" y="184" font-size="9.5" fill="var(--svg-ink)">貯留水で時間稼ぎ＋給水継続</text>
+
+  <rect x="442" y="202" width="168" height="44" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="526" y="219" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">粉末活性炭（粉末炭）注入</text>
+  <text x="450" y="237" font-size="9.5" fill="var(--svg-ink)">農薬・微量有機物を緊急吸着</text>
+
+  <!-- Left Lower Box: Target Selection -->
+  <rect x="20" y="176" width="144" height="80" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="30" y="196" font-size="10" font-weight="700" fill="var(--svg-ink)">対象物質の事前選定</text>
+  <text x="30" y="214" font-size="9.5" fill="var(--svg-ink)">・過去の流域事故履歴</text>
+  <text x="30" y="230" font-size="9.5" fill="var(--svg-ink)">・上流工場・農薬使用状況</text>
+  <text x="30" y="246" font-size="9.5" fill="var(--svg-muted)">・対応困難度で優先順位化</text>
+
+  <line x1="164" y1="216" x2="188" y2="216" stroke="var(--svg-teal)" stroke-width="1.6" marker-end="url(#arr-c09-t)" />
+
+  <!-- Bottom 3 Operational Pillars -->
+  <rect x="20" y="270" width="600" height="136" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="292" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 流域情報連携と実効性確保（情報伝達遅れ・誤検知への対応）</text>
+
+  <rect x="34" y="304" width="184" height="88" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="126" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">流域連絡会・通報体制</text>
+  <text x="42" y="340" font-size="9.5" fill="var(--svg-ink)">・河川管理者・警察・消防・</text>
+  <text x="42" y="356" font-size="9.5" fill="var(--svg-ink)">　上下水道間でホットライン構築</text>
+  <text x="42" y="372" font-size="9.5" fill="var(--svg-ink)">・緊急通報基準の事前明確化</text>
+
+  <rect x="228" y="304" width="184" height="88" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="320" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">誤検知・判断遅れ防止</text>
+  <text x="236" y="340" font-size="9.5" fill="var(--svg-ink)">・バイオアッセイ警報時の</text>
+  <text x="236" y="356" font-size="9.5" fill="var(--svg-ink)">　目視・水質採水による切分け</text>
+  <text x="236" y="372" font-size="9.5" fill="var(--svg-ink)">・取水停止の権限と手順明文化</text>
+
+  <rect x="422" y="304" width="184" height="88" rx="6" fill="var(--svg-green-soft)" />
+  <text x="514" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">定期訓練とBCP連携</text>
+  <text x="430" y="340" font-size="9.5" fill="var(--svg-ink)">・オイルフェンス展張・粉末炭</text>
+  <text x="430" y="356" font-size="9.5" fill="var(--svg-ink)">　緊急注入の実地訓練</text>
+  <text x="430" y="372" font-size="9.5" fill="var(--svg-ink)">・配水池切替・広域融通の手順化</text>
+</svg>

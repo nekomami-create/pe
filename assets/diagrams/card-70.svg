@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水道施設設計指針2024改訂のパラダイムシフトと4本柱の図解">
+  <defs>
+    <marker id="arr-c70" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">『水道施設設計指針2024』改訂の要点と4本柱</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">2012年版以来12年ぶりの全面改訂：人口減少・激甚災害・脱炭素・DXに適合する設計体系へ転換</text>
+
+  <!-- Paradigm Shift Header -->
+  <rect x="20" y="56" width="236" height="66" rx="8" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.3" />
+  <text x="138" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-muted)">旧：2012年版（拡張・仕様充足型）</text>
+  <text x="138" y="95" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">・需要増加・同規模更新を前提</text>
+  <text x="138" y="112" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">・個別施設ごとの標準仕様適合</text>
+
+  <!-- Arrow -->
+  <line x1="262" y1="89" x2="346" y2="89" stroke="var(--svg-teal)" stroke-width="3" marker-end="url(#arr-c70)" />
+  <rect x="272" y="64" width="64" height="19" rx="4" fill="var(--svg-teal)" />
+  <text x="304" y="77" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">12年ぶり</text>
+  <text x="304" y="109" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">設計思想転換</text>
+
+  <rect x="352" y="56" width="268" height="66" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.8" />
+  <text x="486" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">新：2024年版（持続可能・再構築型）</text>
+  <text x="486" y="95" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">・需要減を見据えたLCC・再構築重視</text>
+  <text x="486" y="112" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">・複合災害・脱炭素・DXを標準実装</text>
+
+  <!-- 4 Pillars Section Title -->
+  <text x="20" y="143" font-size="12" font-weight="700" fill="var(--svg-ink)">設計指針2024を支える「今後の施設設計の4本柱」</text>
+
+  <!-- Pillar 1 -->
+  <rect x="20" y="152" width="142" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="20" y="152" width="142" height="28" rx="7" fill="var(--svg-blue)" />
+  <text x="91" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">① 需要減の再構築</text>
+  <text x="30" y="198" font-size="9.8" font-weight="700" fill="var(--svg-blue)">統廃合と適正規模化</text>
+  <text x="30" y="216" font-size="9.5" fill="var(--svg-ink)">・ダウンサイジング</text>
+  <text x="30" y="233" font-size="9.5" fill="var(--svg-ink)">・集約と分散の</text>
+  <text x="30" y="248" font-size="9.5" fill="var(--svg-ink)">　ベストミックス</text>
+  <text x="30" y="266" font-size="9.5" fill="var(--svg-ink)">・LCC最小化評価</text>
+  <text x="30" y="284" font-size="9.5" fill="var(--svg-ink)">・滞留水質悪化防止</text>
+  <text x="30" y="302" font-size="9.5" fill="var(--svg-muted)">（施設・管網の一体再編）</text>
+
+  <!-- Pillar 2 -->
+  <rect x="172" y="152" width="142" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <rect x="172" y="152" width="142" height="28" rx="7" fill="var(--svg-red)" />
+  <text x="243" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">② 複合災害・サイバー</text>
+  <text x="182" y="198" font-size="9.8" font-weight="700" fill="var(--svg-red)">強靱化（能登教訓）</text>
+  <text x="182" y="216" font-size="9.5" fill="var(--svg-ink)">・地震＋激甚風水害</text>
+  <text x="182" y="233" font-size="9.5" fill="var(--svg-ink)">・火山噴火・渇水対応</text>
+  <text x="182" y="250" font-size="9.5" fill="var(--svg-ink)">・基幹管路の耐震化</text>
+  <text x="182" y="267" font-size="9.5" fill="var(--svg-ink)">・浸水対策(上階電気室)</text>
+  <text x="182" y="284" font-size="9.5" fill="var(--svg-red)">・サイバー攻撃防御</text>
+  <text x="182" y="302" font-size="9.5" fill="var(--svg-muted)">（冗長性＋早期復旧）</text>
+
+  <!-- Pillar 3 -->
+  <rect x="324" y="152" width="142" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <rect x="324" y="152" width="142" height="28" rx="7" fill="var(--svg-green)" />
+  <text x="395" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">③ 脱炭素・省エネ</text>
+  <text x="334" y="198" font-size="9.8" font-weight="700" fill="var(--svg-green)">カーボンニュートラル</text>
+  <text x="334" y="216" font-size="9.5" fill="var(--svg-ink)">・高効率ポンプ・INV</text>
+  <text x="334" y="233" font-size="9.5" fill="var(--svg-ink)">・自然流下・配水池活用</text>
+  <text x="334" y="250" font-size="9.5" fill="var(--svg-ink)">・小水力・太陽光発電</text>
+  <text x="334" y="267" font-size="9.5" fill="var(--svg-ink)">　(接水部は水道法材質)</text>
+  <text x="334" y="284" font-size="9.5" fill="var(--svg-ink)">・薬品・汚泥発生抑制</text>
+  <text x="334" y="302" font-size="9.5" fill="var(--svg-muted)">（2050年脱炭素貢献）</text>
+
+  <!-- Pillar 4 -->
+  <rect x="476" y="152" width="144" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <rect x="476" y="152" width="144" height="28" rx="7" fill="var(--svg-amber)" />
+  <text x="548" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">④ DX・広域連携</text>
+  <text x="486" y="198" font-size="9.8" font-weight="700" fill="var(--svg-amber)">省人化・技術継承</text>
+  <text x="486" y="216" font-size="9.5" fill="var(--svg-ink)">・スマートメーター導入</text>
+  <text x="486" y="233" font-size="9.5" fill="var(--svg-ink)">・遠隔監視制御・AI予測</text>
+  <text x="486" y="250" font-size="9.5" fill="var(--svg-ink)">・管路電子台帳(GIS)</text>
+  <text x="486" y="267" font-size="9.5" fill="var(--svg-ink)">・連絡管融通・広域統合</text>
+  <text x="486" y="284" font-size="9.5" fill="var(--svg-ink)">・標準仕様化でコスト減</text>
+  <text x="486" y="302" font-size="9.5" fill="var(--svg-muted)">（人口減下の体制維持）</text>
+
+  <!-- Bottom Essay Strategy Box -->
+  <rect x="20" y="328" width="600" height="78" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="34" y="348" font-size="11.5" font-weight="700" fill="var(--svg-blue)">必須Ⅰ・選択Ⅲ 論文での活用ポイント（令和7・8年度試験の共通基盤）</text>
+  <text x="34" y="368" font-size="10" fill="var(--svg-ink)">・更新期と需要減の同時進行に対し、「同規模更新の限界」を課題化し、4本柱を解決策の骨格に据える。</text>
+  <text x="34" y="386" font-size="10" fill="var(--svg-ink)">・リスク対策：DX導入に伴うサイバー脅威と、縮小設計後の異常気象・需要変動への備えを併記する。</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="浄水生物処理（生物接触ろ過と生物活性炭）の酸化機構・前塩素不可・後段ろ過捕捉の図解">
+  <defs>
+    <marker id="arr-c21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c21-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+    <marker id="arr-c21-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">浄水生物処理（生物接触ろ過・BAC）の機構と運転管理</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">微生物酸化でNH₄-N・Mn・異臭味を除去し、前塩素削減（THM低減）と省薬品化を実現</text>
+
+  <!-- Top Left: Biofilm Oxidation Mechanism -->
+  <rect x="20" y="56" width="292" height="190" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <text x="34" y="75" font-size="11.5" font-weight="700" fill="var(--svg-green)">① 生物膜による好気性酸化・分解機構</text>
+
+  <!-- Carrier + Biofilm cross-section -->
+  <rect x="34" y="88" width="90" height="114" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <text x="79" y="106" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">担体（ハニカム</text>
+  <text x="79" y="120" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">・活性炭等）</text>
+  <!-- Biofilm layer -->
+  <path d="M 124 94 Q 134 114 126 134 Q 136 154 125 174 Q 134 190 124 200" fill="none" stroke="var(--svg-green)" stroke-width="6" />
+  <text x="148" y="148" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)" transform="rotate(-90 148 148)">生物膜</text>
+
+  <!-- Substrates oxidized -->
+  <rect x="164" y="88" width="136" height="34" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="232" y="103" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-teal)">NH₄-N → NO₂⁻ → NO₃⁻</text>
+  <text x="232" y="117" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">硝化菌による無害化</text>
+
+  <rect x="164" y="128" width="136" height="34" rx="5" fill="var(--svg-amber-soft)" />
+  <text x="232" y="143" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-amber)">Fe²⁺・Mn²⁺ → 酸化捕捉</text>
+  <text x="232" y="157" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">接触酸化＋塩素消費減</text>
+
+  <rect x="164" y="168" width="136" height="34" rx="5" fill="var(--svg-green-soft)" />
+  <text x="232" y="183" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-green)">2-MIB・AOC → CO₂+H₂O</text>
+  <text x="232" y="197" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">かび臭・微生物栄養源除去</text>
+
+  <!-- Aeration note -->
+  <text x="166" y="220" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">● 曝気（DO供給）で好気維持 ＋ 逆洗で過剰生物膜を剥離</text>
+  <text x="166" y="236" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">効果：前塩素削減 → THM・塩素要求量・凝集阻害を低減</text>
+
+  <!-- Top Right: BCF vs BAC Comparison & Flow Position -->
+  <rect x="324" y="56" width="296" height="190" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="338" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 生物接触ろ過（BCF）と BAC の比較・配置</text>
+
+  <rect x="338" y="86" width="130" height="72" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="403" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">生物接触ろ過（BCF）</text>
+  <text x="346" y="120" font-size="9.5" fill="var(--svg-ink)">・配置：着水井直後（前処理）</text>
+  <text x="346" y="135" font-size="9.5" fill="var(--svg-ink)">・担体：ハニカム・粒状材</text>
+  <text x="346" y="150" font-size="9.5" fill="var(--svg-ink)">・高濃度NH₄-N・Mn除去</text>
+
+  <rect x="476" y="86" width="130" height="72" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="541" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">生物活性炭（BAC）</text>
+  <text x="484" y="120" font-size="9.5" fill="var(--svg-ink)">・配置：沈殿・オゾン後段</text>
+  <text x="484" y="135" font-size="9.5" fill="var(--svg-ink)">・担体：粒状活性炭</text>
+  <text x="484" y="150" font-size="9.5" fill="var(--svg-ink)">・吸着＋低分子有機物分解</text>
+
+  <!-- Critical Rule Box: No Pre-chlorination -->
+  <rect x="338" y="166" width="268" height="68" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="472" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">厳守ルール：前塩素との併用不可</text>
+  <text x="472" y="203" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">塩素殺菌により生物膜が死滅し処理機能が喪失</text>
+  <text x="472" y="220" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">→ 塩素注入は必ず生物処理の後段（中間/後塩素）へ</text>
+
+  <!-- Bottom Panel: Process Flow & Risk Mitigation -->
+  <rect x="20" y="258" width="600" height="148" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="278" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 安全な浄水フロー配置と運転リスク（水温低下・剥離・微小生物漏出）への対策</text>
+
+  <!-- Mini flow -->
+  <rect x="34" y="288" width="76" height="30" rx="4" fill="var(--svg-blue-soft)" />
+  <text x="72" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">原水(無塩素)</text>
+  <line x1="110" y1="303" x2="128" y2="303" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arr-c21-g)" />
+
+  <rect x="132" y="288" width="94" height="30" rx="4" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="179" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">生物処理(BCF/BAC)</text>
+  <line x1="226" y1="303" x2="244" y2="303" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c21-t)" />
+
+  <rect x="248" y="288" width="90" height="30" rx="4" fill="var(--svg-teal-soft)" />
+  <text x="293" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">中間塩素不活化</text>
+  <line x1="338" y1="303" x2="356" y2="303" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c21)" />
+
+  <rect x="360" y="288" width="128" height="30" rx="4" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="424" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">後段ろ過で完全捕捉</text>
+  <line x1="488" y1="303" x2="506" y2="303" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c21)" />
+
+  <rect x="510" y="288" width="96" height="30" rx="4" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="1.1" />
+  <text x="558" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">後塩素・給水</text>
+
+  <!-- 3 Risk Mitigation Cards -->
+  <rect x="34" y="328" width="182" height="66" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="125" y="345" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">低水温・高負荷対策</text>
+  <text x="42" y="362" font-size="9.5" fill="var(--svg-ink)">・冬期の硝化速度低下に注意</text>
+  <text x="42" y="378" font-size="9.5" fill="var(--svg-ink)">・粉末活性炭やオゾンで補完</text>
+
+  <rect x="229" y="328" width="182" height="66" rx="6" fill="var(--svg-red-soft)" />
+  <text x="320" y="345" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">微小生物・剥離対策</text>
+  <text x="237" y="362" font-size="9.5" fill="var(--svg-ink)">・ユスリカ・線虫等の繁殖抑制</text>
+  <text x="237" y="378" font-size="9.5" fill="var(--svg-ink)">・必ず後段ろ過＋塩素で捕捉</text>
+
+  <rect x="424" y="328" width="182" height="66" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="515" y="345" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">立ち上げ・毒性監視</text>
+  <text x="432" y="362" font-size="9.5" fill="var(--svg-ink)">・順養期（数週間）の運転管理</text>
+  <text x="432" y="378" font-size="9.5" fill="var(--svg-ink)">・毒物・油流入時はバイパス遮断</text>
+</svg>

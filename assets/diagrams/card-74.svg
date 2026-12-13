@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="令和6年4月行政移管後の上下水道政策のあり方と上下水道一体推進の図解">
+  <defs>
+    <marker id="arr-c74" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">上下水道政策の基本的なあり方と行政移管後の一体推進</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">令和6年4月の行政移管を契機に、上下水道・工業用水道の縦割りを排し一体最適配置へ</text>
+
+  <!-- Top Section: R6.4 Administrative Unification -->
+  <rect x="20" y="56" width="232" height="106" rx="8" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.3" />
+  <text x="136" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">移管前（〜令和6年3月）</text>
+  <rect x="32" y="84" width="208" height="28" rx="4" fill="var(--svg-amber-soft)" />
+  <text x="136" y="102" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">厚生労働省：水道整備・管理／水質基準</text>
+  <rect x="32" y="118" width="208" height="28" rx="4" fill="var(--svg-blue-soft)" />
+  <text x="136" y="136" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">国土交通省：下水道　／　経産省：工水</text>
+
+  <!-- Arrow -->
+  <line x1="258" y1="109" x2="314" y2="109" stroke="var(--svg-teal)" stroke-width="3" marker-end="url(#arr-c74)" />
+  <text x="286" y="92" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">R6.4</text>
+  <text x="286" y="130" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">移管</text>
+
+  <rect x="320" y="56" width="300" height="106" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.6" />
+  <text x="470" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">移管後（令和6年4月〜：一元化体制）</text>
+  <rect x="332" y="84" width="276" height="34" rx="5" fill="var(--svg-blue)" />
+  <text x="470" y="99" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">国土交通省（上下水道審議官グループ）</text>
+  <text x="470" y="113" text-anchor="middle" font-size="9.5" fill="#ffffff">水道＋下水道の整備・管理・災害・DXを一元所管</text>
+  <rect x="332" y="124" width="276" height="28" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" />
+  <text x="470" y="142" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-green)">環境省：水道水質基準（52項目）・衛生分野を所管</text>
+
+  <!-- Middle Section: Three Core Policy Directions -->
+  <text x="20" y="182" font-size="12" font-weight="700" fill="var(--svg-ink)">「上下水道政策の基本的なあり方検討会」が示す3つの柱</text>
+
+  <rect x="20" y="192" width="192" height="122" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <rect x="20" y="192" width="192" height="26" rx="7" fill="var(--svg-blue)" />
+  <text x="116" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">① 広域圏域の形成</text>
+  <text x="30" y="236" font-size="9.8" font-weight="700" fill="var(--svg-blue)">市町村単独の限界突破</text>
+  <text x="30" y="254" font-size="9.5" fill="var(--svg-ink)">・都道府県単位等の広域圏域</text>
+  <text x="30" y="271" font-size="9.5" fill="var(--svg-ink)">・水道＋下水道の一体最適</text>
+  <text x="30" y="288" font-size="9.5" fill="var(--svg-ink)">・浄水場/処理場の統廃合</text>
+  <text x="30" y="305" font-size="9.5" fill="var(--svg-ink)">・管路・災害拠点の一体耐震</text>
+
+  <rect x="224" y="192" width="192" height="122" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <rect x="224" y="192" width="192" height="26" rx="7" fill="var(--svg-amber)" />
+  <text x="320" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">② 適正な資産管理・料金</text>
+  <text x="234" y="236" font-size="9.8" font-weight="700" fill="var(--svg-amber)">次世代への負担先送り回避</text>
+  <text x="234" y="254" font-size="9.5" fill="var(--svg-ink)">・AMによる長期更新見通し</text>
+  <text x="234" y="271" font-size="9.5" fill="var(--svg-ink)">・経営戦略の精緻化</text>
+  <text x="234" y="288" font-size="9.5" fill="var(--svg-ink)">・丁寧な説明と適正料金改定</text>
+  <text x="234" y="305" font-size="9.5" fill="var(--svg-ink)">・経費回収率の改善</text>
+
+  <rect x="428" y="192" width="192" height="122" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <rect x="428" y="192" width="192" height="26" rx="7" fill="var(--svg-teal)" />
+  <text x="524" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">③ 官民共創の加速</text>
+  <text x="438" y="236" font-size="9.8" font-weight="700" fill="var(--svg-teal)">民間活力と上下水一体委託</text>
+  <text x="438" y="254" font-size="9.5" fill="var(--svg-ink)">・水の官民連携（Lv.3.5等）</text>
+  <text x="438" y="271" font-size="9.5" fill="var(--svg-ink)">・上下水道一体のバンドリング</text>
+  <text x="438" y="288" font-size="9.5" fill="var(--svg-ink)">・維持更新一体でVFM向上</text>
+  <text x="438" y="305" font-size="9.5" fill="var(--svg-ink)">・自治体職員の監視OJT維持</text>
+
+  <!-- Bottom Integration & Support Box -->
+  <rect x="20" y="326" width="600" height="80" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="34" y="346" font-size="11.5" font-weight="700" fill="var(--svg-blue)">国費支援の活用と「上下水道一体推進」における水道特有の留意点</text>
+  <text x="34" y="365" font-size="10" fill="var(--svg-ink)">・支援制度：「上下水道一体効率化・基盤強化推進事業」等を活用し、組織統合・施設統廃合・耐震化を後押し</text>
+  <text x="34" y="384" font-size="10" fill="var(--svg-red)">・水道特有の留意点：一体推進の中でも「飲用安全（水質基準52項目・残塩維持）」と「独立採算の原則」は厳守</text>
+</svg>

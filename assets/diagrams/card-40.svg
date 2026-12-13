@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="浄水場維持管理におけるリスクアセスメントマトリクスと対策優先順位ピラミッド">
+  <defs>
+    <marker id="arr-c40" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">浄水場の安全対策：リスクアセスメントと低減措置の優先順位</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">薬品・酸欠・電気・回転機の危険源を特定し、「本質安全→工学的→管理的→保護具」の順で対策</text>
+
+  <!-- Left Panel: Risk Matrix -->
+  <rect x="20" y="58" width="270" height="242" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="78" font-size="12" font-weight="700" fill="var(--svg-red)">① リスク見積り（重篤度 × 可能性）</text>
+
+  <!-- Matrix Axis Labels -->
+  <text x="42" y="130" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">重</text>
+  <text x="42" y="146" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">篤</text>
+  <text x="42" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">度</text>
+
+  <text x="72" y="116" text-anchor="end" font-size="9.5" fill="var(--svg-red)">大</text>
+  <text x="72" y="152" text-anchor="end" font-size="9.5" fill="var(--svg-amber)">中</text>
+  <text x="72" y="188" text-anchor="end" font-size="9.5" fill="var(--svg-green)">小</text>
+
+  <!-- 3x3 Grid -->
+  <!-- Row 1 (Severe) -->
+  <rect x="78" y="94" width="64" height="36" fill="var(--svg-amber-soft)" stroke="var(--svg-line)" />
+  <text x="110" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">中</text>
+  <rect x="142" y="94" width="64" height="36" fill="var(--svg-red-soft)" stroke="var(--svg-line)" />
+  <text x="174" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">高（即措置）</text>
+  <rect x="206" y="94" width="64" height="36" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="238" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">最高（停止）</text>
+
+  <!-- Row 2 (Moderate) -->
+  <rect x="78" y="130" width="64" height="36" fill="var(--svg-green-soft)" stroke="var(--svg-line)" />
+  <text x="110" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">低</text>
+  <rect x="142" y="130" width="64" height="36" fill="var(--svg-amber-soft)" stroke="var(--svg-line)" />
+  <text x="174" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">中（計画）</text>
+  <rect x="206" y="130" width="64" height="36" fill="var(--svg-red-soft)" stroke="var(--svg-line)" />
+  <text x="238" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">高（即措置）</text>
+
+  <!-- Row 3 (Low) -->
+  <rect x="78" y="166" width="64" height="36" fill="var(--svg-green-soft)" stroke="var(--svg-line)" />
+  <text x="110" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">低（許容）</text>
+  <rect x="142" y="166" width="64" height="36" fill="var(--svg-green-soft)" stroke="var(--svg-line)" />
+  <text x="174" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">低</text>
+  <rect x="206" y="166" width="64" height="36" fill="var(--svg-amber-soft)" stroke="var(--svg-line)" />
+  <text x="238" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">中（計画）</text>
+
+  <text x="110" y="216" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">可能性：低</text>
+  <text x="174" y="216" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">中</text>
+  <text x="238" y="216" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">高</text>
+
+  <!-- Identified Hazards -->
+  <rect x="32" y="228" width="246" height="62" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="42" y="246" font-size="10" font-weight="700" fill="var(--svg-blue)">浄水場の4大危険源</text>
+  <text x="42" y="263" font-size="9.5" fill="var(--svg-ink)">・薬品設備（混触・塩素ガス・薬傷）</text>
+  <text x="42" y="279" font-size="9.5" fill="var(--svg-ink)">・槽内/管廊（酸欠）・特高電気・回転機</text>
+
+  <!-- Right Panel: Priority Pyramid -->
+  <rect x="300" y="58" width="320" height="242" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="312" y="78" font-size="12" font-weight="700" fill="var(--svg-teal)">② リスク低減措置の優先順位ピラミッド</text>
+
+  <!-- Tier 1: Inherently Safe -->
+  <polygon points="404,90 516,90 538,136 382,136" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.6" />
+  <text x="460" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">① 本質安全設計（最優先）</text>
+  <text x="460" y="126" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">危険除去・異径継手・色分け</text>
+
+  <!-- Tier 2: Engineering -->
+  <polygon points="380,140 540,140 562,186 358,186" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <text x="460" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">② 工学的対策</text>
+  <text x="460" y="176" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">検知警報・局所排気・安全柵・インターロック</text>
+
+  <!-- Tier 3: Administrative -->
+  <polygon points="356,190 564,190 586,236 334,236" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <text x="460" y="209" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">③ 管理的対策</text>
+  <text x="460" y="226" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">LOTO・酸素濃度測定(18%以上)・KY活動</text>
+
+  <!-- Tier 4: PPE -->
+  <polygon points="332,240 588,240 608,286 312,286" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="460" y="259" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">④ 個人用保護具（PPE・最後段）</text>
+  <text x="460" y="276" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">防毒・送気マスク・絶縁手袋・墜落制止器具</text>
+
+  <!-- Bottom Alert Banners -->
+  <rect x="20" y="312" width="295" height="94" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="34" y="333" font-size="11.5" font-weight="700" fill="var(--svg-red)">⚠ 塩素ガス発生防止（浄水場特有の危険）</text>
+  <text x="34" y="352" font-size="9.8" fill="var(--svg-ink)">・次亜塩素酸ナトリウムと酸性薬品（硫酸や</text>
+  <text x="34" y="368" font-size="9.8" fill="var(--svg-ink)">　ポリ塩化アルミニウム（PAC）等）の混触厳禁</text>
+  <text x="34" y="385" font-size="9.8" fill="var(--svg-red)">・受入時の異径継手・配管色分け＋立会確認を徹底</text>
+
+  <rect x="325" y="312" width="295" height="94" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="339" y="333" font-size="11.5" font-weight="700" fill="var(--svg-blue)">非定常作業・外部委託との連携管理</text>
+  <text x="339" y="352" font-size="9.8" fill="var(--svg-ink)">・薬品受入・槽内清掃・点検切替時の手順逸脱防止</text>
+  <text x="339" y="368" font-size="9.8" fill="var(--svg-ink)">・LOTO（電源施錠・札表示）と作業許可書を徹底</text>
+  <text x="339" y="385" font-size="9.8" fill="var(--svg-ink)">・発注者と受託者の連絡体制・合同安全教育実施</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="粉末活性炭・粒状GAC・生物活性炭BACの比較とPFAS破過管理図">
+  <defs>
+    <marker id="arr-c16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c16-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">活性炭処理の3方式比較（粉末炭・粒状GAC・生物活性炭BAC）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">かび臭・THM前駆物質・PFOS/PFOA（合算50ng/L以下）に対し、発生頻度と除去機構で選定</text>
+
+  <!-- Column 1: Powdered Activated Carbon -->
+  <rect x="20" y="56" width="192" height="222" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="116" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-amber)">① 粉末活性炭（粉末炭）</text>
+
+  <!-- Flow diagram inside -->
+  <rect x="32" y="86" width="52" height="32" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="58" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">着水井</text>
+  <line x1="84" y1="102" x2="98" y2="102" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arr-c16)" />
+  <rect x="100" y="86" width="54" height="32" rx="4" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="127" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">混和池</text>
+  <line x1="154" y1="102" x2="168" y2="102" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arr-c16)" />
+  <rect x="170" y="86" width="32" height="32" rx="4" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.1" />
+  <text x="186" y="106" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">沈殿</text>
+
+  <text x="58" y="133" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">↑粉末炭先注</text>
+  <text x="148" y="133" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">↑凝集剤後注</text>
+
+  <rect x="30" y="144" width="172" height="44" rx="5" fill="var(--svg-red-soft)" />
+  <text x="116" y="161" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">ポリ塩化アルミニウム（PAC）</text>
+  <text x="116" y="177" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">と同時注入不可（細孔閉塞）</text>
+
+  <text x="30" y="206" font-size="9.5" fill="var(--svg-ink)">● 適用：季節・突発のかび臭</text>
+  <text x="30" y="222" font-size="9.5" fill="var(--svg-ink)">● 初期投資小・即応性が高い</text>
+  <text x="30" y="238" font-size="9.5" fill="var(--svg-ink)">● 回収不可（使い捨て・汚泥増）</text>
+  <text x="30" y="254" font-size="9.5" fill="var(--svg-ink)">● 接触時間20〜30分確保</text>
+  <text x="30" y="270" font-size="9.5" fill="var(--svg-muted)">※膜ろ過前処理にも有効</text>
+
+  <!-- Column 2: Granular Activated Carbon (GAC) -->
+  <rect x="224" y="56" width="192" height="222" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="320" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 粒状活性炭（GAC）</text>
+
+  <!-- Breakthrough Curve Graph -->
+  <line x1="256" y1="88" x2="256" y2="174" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <line x1="256" y1="174" x2="402" y2="174" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <text x="252" y="96" text-anchor="end" font-size="9.5" fill="var(--svg-ink)">C/C₀</text>
+  <text x="398" y="187" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">通水量（BV）</text>
+  <!-- Threshold line -->
+  <line x1="256" y1="146" x2="402" y2="146" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="4 2" />
+  <text x="398" y="142" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-red)">基準50ng/L</text>
+  <!-- PFOA curve (earlier breakthrough) -->
+  <path d="M 256 172 L 296 171 Q 318 168 332 100 L 398 96" fill="none" stroke="var(--svg-red)" stroke-width="2.2" />
+  <text x="306" y="114" font-size="9.5" font-weight="700" fill="var(--svg-red)">PFOA(先)</text>
+  <!-- PFOS curve (later breakthrough) -->
+  <path d="M 256 172 L 336 171 Q 358 168 372 104 L 398 98" fill="none" stroke="var(--svg-blue)" stroke-width="2.2" />
+  <text x="374" y="128" font-size="9.5" font-weight="700" fill="var(--svg-blue)">PFOS</text>
+
+  <text x="234" y="206" font-size="9.5" fill="var(--svg-ink)">● 適用：常時・PFAS・農薬対策</text>
+  <text x="234" y="222" font-size="9.5" font-weight="700" fill="var(--svg-red)">● PFOAがPFOSより先に破過</text>
+  <text x="234" y="238" font-size="9.5" fill="var(--svg-ink)">● PFOA指標で交換・再生管理</text>
+  <text x="234" y="254" font-size="9.5" fill="var(--svg-ink)">● 空塔接触時間(EBCT)確保</text>
+  <text x="234" y="270" font-size="9.5" fill="var(--svg-muted)">● 多段直列運転で吸着効率向上</text>
+
+  <!-- Column 3: Biological Activated Carbon (BAC) -->
+  <rect x="428" y="56" width="192" height="222" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="524" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">③ 生物活性炭（BAC）</text>
+
+  <!-- Ozone -> BAC flow -->
+  <rect x="440" y="88" width="66" height="36" rx="4" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="473" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">前段オゾン</text>
+  <text x="473" y="118" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">低分子化</text>
+  <line x1="506" y1="106" x2="522" y2="106" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c16-t)" />
+  <rect x="524" y="88" width="84" height="36" rx="4" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="566" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">BAC吸着池</text>
+  <text x="566" y="118" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">生物分解再生</text>
+
+  <!-- Biofilm particle schematic -->
+  <circle cx="472" cy="156" r="16" fill="var(--svg-ink)" opacity="0.2" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <circle cx="472" cy="156" r="20" fill="none" stroke="var(--svg-green)" stroke-width="2.2" stroke-dasharray="4 2" />
+  <text x="548" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">吸着＋生物膜分解</text>
+  <text x="548" y="166" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">炭の再生寿命が大幅延長</text>
+
+  <text x="438" y="206" font-size="9.5" fill="var(--svg-ink)">● 適用：高度浄水（常時有機物）</text>
+  <text x="438" y="222" font-size="9.5" fill="var(--svg-ink)">● NH4-N・臭気・同化有機炭素除去</text>
+  <text x="438" y="238" font-size="9.5" fill="var(--svg-red)">● 前塩素不可・冬期活性低下</text>
+  <text x="438" y="254" font-size="9.5" font-weight="700" fill="var(--svg-red)">● 微小生物・炭粉の漏出防止：</text>
+  <text x="438" y="270" font-size="9.5" fill="var(--svg-ink)">　後段ろ過・中間塩素で捕捉</text>
+
+  <!-- Bottom PFAS & Selection Box -->
+  <rect x="20" y="288" width="600" height="120" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="308" font-size="11.5" font-weight="700" fill="var(--svg-ink)">PFOS・PFOA（令和8年4月水質基準化）を踏まえた活性炭実務の要点</text>
+
+  <rect x="34" y="318" width="280" height="78" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="44" y="335" font-size="10" font-weight="700" fill="var(--svg-blue)">① 水質基準と監視（52項目）</text>
+  <text x="44" y="352" font-size="9.5" fill="var(--svg-ink)">・PFOS＋PFOA合算 50 ng/L（0.00005mg/L）以下</text>
+  <text x="44" y="368" font-size="9.5" fill="var(--svg-ink)">・原則 3か月に1回以上 の定期検査</text>
+  <text x="44" y="384" font-size="9.5" fill="var(--svg-ink)">・使用済GACの適正な熱再生・焼却処分</text>
+
+  <rect x="326" y="318" width="280" height="78" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="336" y="335" font-size="10" font-weight="700" fill="var(--svg-teal)">② 方式選定の使い分け基準</text>
+  <text x="336" y="352" font-size="9.5" fill="var(--svg-ink)">・短期・低頻度臭気 → 粉末活性炭（経済的）</text>
+  <text x="336" y="368" font-size="9.5" fill="var(--svg-ink)">・PFAS等の確実吸着 → GAC（PFOA破過管理）</text>
+  <text x="336" y="384" font-size="9.5" fill="var(--svg-ink)">・高度浄水・省維持費 → オゾン＋BAC</text>
+</svg>

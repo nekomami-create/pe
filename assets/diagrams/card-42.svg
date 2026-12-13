@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="圧力管路の破裂と道路陥没メカニズムおよび緊急復旧フロー図">
+  <defs>
+    <marker id="arr-c42" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c42-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">管路事故（破裂・漏水・道路陥没）の予防と緊急復旧</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">正圧管路は噴出による周辺地盤洗掘・道路陥没が急速進行。制水弁の迅速遮断と段階通水が鍵</text>
+
+  <!-- Left Panel: Burst & Road Collapse Mechanism -->
+  <rect x="20" y="58" width="305" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="32" y="78" font-size="12" font-weight="700" fill="var(--svg-red)">① 圧力管破裂 → 地盤洗掘・道路陥没機構</text>
+
+  <!-- Road pavement with dip/crack -->
+  <path d="M 36 112 L 130 112 L 154 128 L 194 128 L 218 112 L 310 112 L 310 124 L 222 124 L 196 140 L 152 140 L 126 124 L 36 124 Z" fill="var(--svg-line)" stroke="var(--svg-ink)" stroke-width="1.2" />
+  <text x="174" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">④ 舗装支持力喪失 → 道路陥没・浸水</text>
+
+  <!-- Soil background -->
+  <rect x="36" y="126" width="274" height="122" fill="var(--svg-amber-soft)" opacity="0.55" />
+
+  <!-- Underground cavity -->
+  <ellipse cx="174" cy="176" rx="64" ry="34" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.6" stroke-dasharray="5 3" />
+  <text x="174" y="168" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">③ 周辺土砂の洗掘</text>
+  <text x="174" y="183" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">地下空洞が急速拡大</text>
+
+  <!-- Pressurized Pipe -->
+  <rect x="36" y="226" width="274" height="22" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.6" />
+  <rect x="164" y="223" width="20" height="8" fill="var(--svg-red)" />
+
+  <!-- Jet arrows -->
+  <line x1="174" y1="226" x2="174" y2="196" stroke="var(--svg-red)" stroke-width="2.2" marker-end="url(#arr-c42-r)" />
+  <line x1="168" y1="226" x2="138" y2="202" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c42-r)" />
+  <line x1="180" y1="226" x2="210" y2="202" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c42-r)" />
+
+  <text x="174" y="241" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">① 外面腐食・電食・水撃 → ② 正圧水が高圧噴出</text>
+
+  <rect x="34" y="256" width="277" height="30" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="172" y="274" text-anchor="middle" font-size="9.5" fill="var(--svg-blue)">下水道（自然流下）に比べ、水道は正圧で洗掘が急速</text>
+
+  <!-- Right Panel: Emergency Response Flow -->
+  <rect x="335" y="58" width="285" height="238" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="347" y="78" font-size="12" font-weight="700" fill="var(--svg-teal)">② 発災時の緊急復旧・段階通水フロー</text>
+
+  <rect x="349" y="88" width="257" height="38" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="477" y="105" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">1. 現場急行・二次災害防止</text>
+  <text x="477" y="120" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">交通規制・立入制限・他埋設物/感電確認</text>
+
+  <line x1="477" y1="126" x2="477" y2="138" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c42)" />
+
+  <rect x="349" y="140" width="257" height="38" rx="5" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="477" y="157" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">2. 制水弁閉鎖・断水範囲局限化</text>
+  <text x="477" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">配水ブロック単位で遮断＋応急給水手配</text>
+
+  <line x1="477" y1="178" x2="477" y2="190" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c42)" />
+
+  <rect x="349" y="192" width="257" height="38" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="477" y="209" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">3. 補修・管替（不断水/緊急資機材）</text>
+  <text x="477" y="224" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">損傷管撤去・耐震管置換・地盤復旧</text>
+
+  <line x1="477" y1="230" x2="477" y2="242" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c42)" />
+
+  <rect x="349" y="244" width="257" height="42" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="477" y="261" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">4. 段階開閉・排気・洗管（濁水回避）</text>
+  <text x="477" y="277" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">急開禁止（水撃・連鎖破損防止）→洗管後通水</text>
+
+  <!-- Bottom Panel: 4 Preventive Measures -->
+  <rect x="20" y="308" width="600" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="328" font-size="12" font-weight="700" fill="var(--svg-ink)">事故を未然に防ぐ「予防保全」の4本柱</text>
+
+  <rect x="34" y="338" width="136" height="58" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="102" y="356" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">① 健全度優先更新</text>
+  <text x="102" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">腐食土壌・老朽管を</text>
+  <text x="102" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">耐震管へ計画的更新</text>
+
+  <rect x="178" y="338" width="136" height="58" rx="6" fill="var(--svg-teal-soft)" />
+  <text x="246" y="356" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">② ブロック・弁点検</text>
+  <text x="246" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">制水弁の開閉点検と</text>
+  <text x="246" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">GIS位置把握で即遮断</text>
+
+  <rect x="322" y="338" width="136" height="58" rx="6" fill="var(--svg-amber-soft)" />
+  <text x="390" y="356" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">③ 水圧・水撃管理</text>
+  <text x="390" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">減圧弁・保護用空気弁</text>
+  <text x="390" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">による過大水圧抑制</text>
+
+  <rect x="466" y="338" width="140" height="58" rx="6" fill="var(--svg-red-soft)" />
+  <text x="536" y="356" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">④ 漏水・空洞探査</text>
+  <text x="536" y="373" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">夜間最小流量・路面下</text>
+  <text x="536" y="388" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">レーダ等で予兆検知</text>
+</svg>

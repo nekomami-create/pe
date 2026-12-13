@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="凝集処理の電気的中和・架橋原理と急速・緩速攪拌、原水水質変動対応の図解">
+  <defs>
+    <marker id="arr-c11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c11-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">凝集処理の原理（電気的中和・架橋）と原水水質変動対応</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">負帯電コロイドのゼータ電位を低下させ、急速・緩速攪拌で沈降性フロックへ成長させる</text>
+
+  <!-- Step 1: Colloid & Charge Neutralization -->
+  <rect x="20" y="56" width="194" height="176" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="117" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 電気的中和と架橋</text>
+
+  <!-- Negatively charged colloids repelling -->
+  <circle cx="52" cy="106" r="12" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="52" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">－</text>
+  <circle cx="90" cy="106" r="12" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="90" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">－</text>
+  <text x="71" y="129" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">反発（ζ電位大）</text>
+
+  <!-- Al3+ addition -->
+  <line x1="108" y1="106" x2="132" y2="106" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c11)" />
+  <text x="120" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">Al³⁺</text>
+
+  <!-- Neutralized & bridged microfloc -->
+  <circle cx="152" cy="102" r="9" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <circle cx="170" cy="112" r="9" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <circle cx="188" cy="101" r="9" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <path d="M 152 102 L 170 112 L 188 101" fill="none" stroke="var(--svg-teal)" stroke-width="2" />
+  <text x="170" y="131" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">架橋・マイクロフロック</text>
+
+  <!-- Zeta potential bar -->
+  <rect x="32" y="142" width="170" height="78" rx="6" fill="var(--svg-blue-soft)" />
+  <text x="117" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">ζ電位 ≒ 0 mV に中和</text>
+  <text x="40" y="177" font-size="9.5" fill="var(--svg-ink)">・ファンデルワールス力で凝集</text>
+  <text x="40" y="194" font-size="9.5" fill="var(--svg-ink)">・水酸化Al沈殿による掃き込み</text>
+  <text x="40" y="211" font-size="9.5" font-weight="700" fill="var(--svg-blue)">・最適pH：6.5〜7.5付近</text>
+
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="215" y1="144" x2="229" y2="144" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c11)" />
+
+  <!-- Step 2: Rapid Mixing -->
+  <rect x="232" y="56" width="174" height="176" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="319" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">② 急速攪拌（混和池）</text>
+
+  <!-- Mixing tank schematic -->
+  <rect x="256" y="88" width="126" height="68" rx="4" fill="var(--svg-teal-soft)" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="256" y1="96" x2="382" y2="96" stroke="var(--svg-teal)" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="319" y1="84" x2="319" y2="136" stroke="var(--svg-ink)" stroke-width="2" />
+  <path d="M 297 132 L 341 140 M 297 140 L 341 132" stroke="var(--svg-teal)" stroke-width="2.5" />
+  <!-- Swirl arcs -->
+  <path d="M 278 126 Q 272 114 284 108" fill="none" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <path d="M 360 126 Q 366 114 354 108" fill="none" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="319" y="109" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">滞留 1〜5分（強攪拌）</text>
+
+  <text x="242" y="176" font-size="10" font-weight="700" fill="var(--svg-teal)">● 目的：瞬時均一拡散</text>
+  <text x="242" y="193" font-size="9.5" fill="var(--svg-ink)">・荷電中和は数秒で完了</text>
+  <text x="242" y="209" font-size="9.5" fill="var(--svg-ink)">・フラッシュミキサ等で</text>
+  <text x="242" y="224" font-size="9.5" fill="var(--svg-ink)">　高G値を与えて接触促進</text>
+
+  <!-- Arrow Step 2 -> Step 3 -->
+  <line x1="407" y1="144" x2="421" y2="144" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c11-t)" />
+
+  <!-- Step 3: Flocculation (Slow Mixing) -->
+  <rect x="424" y="56" width="196" height="176" rx="8" fill="var(--svg-card)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <text x="522" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-green)">③ 緩速攪拌（フロック形成池）</text>
+
+  <!-- 3-stage flocculator schematic -->
+  <rect x="438" y="88" width="168" height="68" rx="4" fill="var(--svg-green-soft)" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="494" y1="98" x2="494" y2="156" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="3 2" />
+  <line x1="550" y1="98" x2="550" y2="156" stroke="var(--svg-muted)" stroke-width="1" stroke-dasharray="3 2" />
+  <!-- Paddles -->
+  <circle cx="466" cy="126" r="14" fill="none" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="452" y1="126" x2="480" y2="126" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <circle cx="522" cy="126" r="14" fill="none" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="522" y1="112" x2="522" y2="140" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <circle cx="578" cy="126" r="14" fill="none" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <line x1="568" y1="116" x2="588" y2="136" stroke="var(--svg-ink)" stroke-width="1.3" />
+  <!-- Growing flocs -->
+  <circle cx="466" cy="146" r="2.2" fill="var(--svg-amber)" />
+  <circle cx="522" cy="146" r="4" fill="var(--svg-amber)" />
+  <circle cx="578" cy="145" r="6" fill="var(--svg-amber)" />
+  <text x="522" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">3段漸減攪拌（20〜40分）</text>
+
+  <text x="434" y="176" font-size="10" font-weight="700" fill="var(--svg-green)">● G値・GT値の最適管理</text>
+  <text x="434" y="193" font-size="9.5" fill="var(--svg-ink)">・G値：20〜70 s⁻¹（段階低減）</text>
+  <text x="434" y="209" font-size="9.5" fill="var(--svg-ink)">・GT値：10⁴〜10⁵（衝突機会確保）</text>
+  <text x="434" y="224" font-size="9.5" fill="var(--svg-red)">※過大G値でフロックせん断破壊</text>
+
+  <!-- Bottom Panel: Raw Water Fluctuation Measures -->
+  <rect x="20" y="244" width="600" height="162" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="264" font-size="12" font-weight="700" fill="var(--svg-ink)">原水水質変動時の凝集不良対策と残留アルミニウム抑制</text>
+
+  <rect x="34" y="274" width="182" height="86" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="125" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">豪雨・高濁度時</text>
+  <text x="44" y="310" font-size="9.5" fill="var(--svg-ink)">・荷電中和不足による濁質漏出</text>
+  <text x="44" y="326" font-size="9.5" fill="var(--svg-ink)">・対策：ジャーテスト即応増注</text>
+  <text x="44" y="342" font-size="9.5" fill="var(--svg-ink)">・PSI併用／前塩素・排泥強化</text>
+
+  <rect x="229" y="274" width="182" height="86" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
+  <text x="320" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">冬季・低水温・低濁度</text>
+  <text x="239" y="310" font-size="9.5" fill="var(--svg-ink)">・粘性増・衝突減・微細フロック</text>
+  <text x="239" y="326" font-size="9.5" fill="var(--svg-ink)">・対策：高塩基度PAC切替</text>
+  <text x="239" y="342" font-size="9.5" fill="var(--svg-ink)">・攪拌強度(G値)とpH調整</text>
+
+  <rect x="424" y="274" width="182" height="86" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.1" />
+  <text x="515" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">藻類増殖・pH上昇時</text>
+  <text x="434" y="310" font-size="9.5" fill="var(--svg-ink)">・高pHでAl再溶解・凝集阻害</text>
+  <text x="434" y="326" font-size="9.5" fill="var(--svg-ink)">・対策：酸(硫酸等)でpH補正</text>
+  <text x="434" y="342" font-size="9.5" fill="var(--svg-ink)">・高塩基度PACやろ過強化</text>
+
+  <rect x="34" y="368" width="572" height="28" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="320" y="386" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">制御指針：流動電流計＋ジャーテストで適正注入率を維持し、残留アルミニウム ≦ 0.2 mg/L（目標 ≦ 0.1 mg/L）を遵守</text>
+</svg>

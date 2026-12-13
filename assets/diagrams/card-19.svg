@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="前塩素・中間塩素・後塩素の注入点配置と次亜塩素酸ナトリウム貯蔵・ガスロック対策の図解">
+  <defs>
+    <marker id="arr-c19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c19-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c19-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">塩素処理プロセス（注入点の役割分担と次亜塩素酸Na管理）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">THM抑制のため中間塩素へ移行しつつ、次亜液の劣化・塩素酸蓄積・ガスロックを防ぐ</text>
+
+  <!-- Top Panel: Process Flow & 3 Injection Points -->
+  <rect x="20" y="56" width="600" height="156" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 塩素注入点（前・中間・後塩素）の配置と役割分担</text>
+
+  <!-- Process Boxes -->
+  <rect x="34" y="138" width="84" height="34" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="76" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">着水井</text>
+  <line x1="118" y1="155" x2="146" y2="155" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c19)" />
+
+  <rect x="150" y="138" width="110" height="34" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="205" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">凝集・沈殿池</text>
+  <line x1="260" y1="155" x2="294" y2="155" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c19)" />
+
+  <rect x="298" y="138" width="94" height="34" rx="5" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="345" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">急速ろ過池</text>
+  <line x1="392" y1="155" x2="426" y2="155" stroke="var(--svg-blue)" stroke-width="1.8" marker-end="url(#arr-c19)" />
+
+  <rect x="430" y="138" width="84" height="34" rx="5" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="472" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">浄水池</text>
+  <line x1="514" y1="155" x2="540" y2="155" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c19-t)" />
+
+  <rect x="544" y="138" width="64" height="34" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.2" />
+  <text x="576" y="153" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">配水末端</text>
+  <text x="576" y="166" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">≧0.1mg/L</text>
+
+  <!-- Pre-chlorination -->
+  <rect x="28" y="84" width="160" height="40" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="108" y="100" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">前塩素（着水井）</text>
+  <text x="108" y="116" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">NH₄/Mn酸化・藻類抑制</text>
+  <line x1="76" y1="124" x2="76" y2="136" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c19-r)" />
+  <text x="108" y="192" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">※THM増大リスク → 削減傾向</text>
+
+  <!-- Intermediate chlorination -->
+  <rect x="210" y="84" width="176" height="40" rx="5" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="298" y="100" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">中間塩素（沈殿後）</text>
+  <text x="298" y="116" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">有機物除去後でTHM大幅抑制</text>
+  <line x1="277" y1="124" x2="277" y2="152" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c19-t)" />
+  <text x="315" y="192" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">ろ過池の藻類・Mn酸化に有効</text>
+
+  <!-- Post chlorination -->
+  <rect x="404" y="84" width="194" height="40" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.3" />
+  <text x="501" y="100" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">後塩素（ろ過後・浄水池）</text>
+  <text x="501" y="116" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">確実な最終消毒＋残塩付与</text>
+  <line x1="409" y1="124" x2="409" y2="152" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c19-t)" />
+  <text x="505" y="192" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">給水栓遊離残塩 ≧ 0.1 mg/L</text>
+
+  <!-- Bottom Left: NaClO Tank & Gas Lock Schematic -->
+  <rect x="20" y="224" width="366" height="182" rx="8" fill="var(--svg-card)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="34" y="244" font-size="11.5" font-weight="700" fill="var(--svg-amber)">② 次亜塩素酸ナトリウム貯蔵・注入の劣化・ガス対策</text>
+
+  <!-- Shaded cool housing -->
+  <rect x="34" y="258" width="142" height="104" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="105" y="274" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">遮光・低温室（≦15〜20℃）</text>
+  <!-- Tank inside -->
+  <rect x="52" y="284" width="106" height="66" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-ink)" stroke-width="1.4" />
+  <line x1="52" y1="298" x2="158" y2="298" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="105" y="317" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">次亜貯槽</text>
+  <text x="105" y="332" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">低塩素酸規格品</text>
+  <text x="105" y="345" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">短期更新(1〜2週)</text>
+
+  <!-- Dosing pipe & degassing valve -->
+  <line x1="158" y1="336" x2="210" y2="336" stroke="var(--svg-ink)" stroke-width="2" />
+  <!-- Pump circle -->
+  <circle cx="222" cy="336" r="12" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.6" />
+  <text x="222" y="340" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">P</text>
+  <!-- Degassing valve on top of pump/pipe -->
+  <line x1="222" y1="324" x2="222" y2="296" stroke="var(--svg-red)" stroke-width="1.6" />
+  <polygon points="214,296 230,296 222,282" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="222" y="274" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">自動脱気弁</text>
+  <line x1="234" y1="336" x2="274" y2="336" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c19)" />
+  <text x="278" y="340" font-size="9.5" font-weight="700" fill="var(--svg-blue)">注入点へ</text>
+
+  <!-- Annotations right of pump -->
+  <text x="252" y="294" font-size="9.5" font-weight="700" fill="var(--svg-ink)">● ガスロック防止</text>
+  <text x="252" y="309" font-size="9.5" fill="var(--svg-ink)">O₂気泡を脱気弁</text>
+  <text x="252" y="323" font-size="9.5" fill="var(--svg-ink)">・押込配管で排出</text>
+
+  <text x="34" y="382" font-size="9.5" fill="var(--svg-red)" font-weight="700">※ 高温・光・金属で自己分解 → 有効塩素低下＋塩素酸(≦0.6mg/L)増</text>
+  <text x="34" y="397" font-size="9.5" fill="var(--svg-ink)">・貯槽容量適正化（長期保管回避）・注入配管の直線最短化</text>
+
+  <!-- Bottom Right: Operational Safeguards -->
+  <rect x="396" y="224" width="224" height="182" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="410" y="244" font-size="11.5" font-weight="700" fill="var(--svg-teal)">③ 消毒確実性と副生成物管理</text>
+
+  <rect x="408" y="256" width="200" height="44" rx="5" fill="var(--svg-teal-soft)" />
+  <text x="416" y="273" font-size="9.8" font-weight="700" fill="var(--svg-teal)">● 注入設備の冗長化</text>
+  <text x="416" y="290" font-size="9.5" fill="var(--svg-ink)">予備ポンプ・二重化・非常用電源</text>
+
+  <rect x="408" y="306" width="200" height="44" rx="5" fill="var(--svg-blue-soft)" />
+  <text x="416" y="323" font-size="9.8" font-weight="700" fill="var(--svg-blue)">● 配水池・管末の追加塩素</text>
+  <text x="416" y="340" font-size="9.5" fill="var(--svg-ink)">水需要減・滞留増での残塩消失防止</text>
+
+  <rect x="408" y="356" width="200" height="40" rx="5" fill="var(--svg-amber-soft)" />
+  <text x="416" y="372" font-size="9.8" font-weight="700" fill="var(--svg-amber)">● 不連続点塩素処理</text>
+  <text x="416" y="388" font-size="9.5" fill="var(--svg-ink)">NH₄-Nを酸化分解し遊離残塩確保</text>
+</svg>

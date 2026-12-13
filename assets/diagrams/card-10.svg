@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水循環基本法に基づく健全な水循環の構築と流域一体の上下水道連携ループ">
+  <defs>
+    <marker id="arr-c10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c10-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c10-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">水循環基本法に基づく「健全な水循環」と上下水道の流域連携</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">取水から排水・再生利用まで流域全体で「水量」「水質」「生態系」のバランスを維持・回復する</text>
+
+  <!-- Center Core Hub -->
+  <rect x="226" y="156" width="188" height="72" rx="12" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="2" />
+  <text x="320" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-blue)">健全な水循環の維持・回復</text>
+  <text x="320" y="199" text-anchor="middle" font-size="10" fill="var(--svg-ink)">流域水収支バランス解析</text>
+  <text x="320" y="216" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">流域関係者・上下水道の連携</text>
+
+  <!-- Top Node: Forests & Farmland (Recharge) -->
+  <rect x="190" y="58" width="260" height="72" rx="8" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.5" />
+  <rect x="200" y="65" width="120" height="20" rx="4" fill="var(--svg-green)" />
+  <text x="260" y="79" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">① 森林・農地（涵養）</text>
+  <text x="330" y="79" font-size="9.5" font-weight="700" fill="var(--svg-green)">緑のダム・浸透機能</text>
+  <text x="202" y="102" font-size="9.5" fill="var(--svg-ink)">・水源涵養林の保全・浸透域確保</text>
+  <text x="202" y="119" font-size="9.5" fill="var(--svg-ink)">・農薬・肥料等（非特定汚染源）の負荷抑制</text>
+
+  <!-- Right Node: Rivers, Dams, Groundwater -->
+  <rect x="434" y="148" width="186" height="88" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
+  <rect x="444" y="156" width="166" height="20" rx="4" fill="var(--svg-blue)" />
+  <text x="527" y="170" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">② 河川・ダム・地下水</text>
+  <text x="444" y="193" font-size="9.5" fill="var(--svg-ink)">・河川維持流量・基底流量確保</text>
+  <text x="444" y="210" font-size="9.5" fill="var(--svg-ink)">・地下水涵養量・水質保全</text>
+  <text x="444" y="227" font-size="9.5" fill="var(--svg-muted)">・流域水管理計画による調整</text>
+
+  <!-- Bottom Node: Water Supply / Industrial Water -->
+  <rect x="190" y="254" width="260" height="76" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <rect x="200" y="262" width="136" height="20" rx="4" fill="var(--svg-teal)" />
+  <text x="268" y="276" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">③ 上水道・工業用水道</text>
+  <text x="344" y="276" font-size="9.5" font-weight="700" fill="var(--svg-teal)">利用系・省エネ</text>
+  <text x="202" y="299" font-size="9.5" fill="var(--svg-ink)">・適正取水・漏水防止（有収率向上）</text>
+  <text x="202" y="316" font-size="9.5" fill="var(--svg-ink)">・排水処理水の有効利用・省エネ運用</text>
+
+  <!-- Left Node: Sewerage & Reclaimed Water -->
+  <rect x="20" y="148" width="186" height="88" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <rect x="30" y="156" width="166" height="20" rx="4" fill="var(--svg-amber)" />
+  <text x="113" y="170" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">④ 下水道（高度処理・再生）</text>
+  <text x="30" y="193" font-size="9.5" fill="var(--svg-ink)">・高度処理（N・P除去）で負荷低減</text>
+  <text x="30" y="210" font-size="9.5" fill="var(--svg-ink)">・合流式下水道の越流水改善</text>
+  <text x="30" y="227" font-size="9.5" fill="var(--svg-ink)">・再生水利用・河川維持流量還元</text>
+
+  <!-- Cycle Arrows connecting the 4 Nodes -->
+  <!-- Top -> Right -->
+  <path d="M 450 96 L 527 96 L 527 144" fill="none" stroke="var(--svg-green)" stroke-width="2" marker-end="url(#arr-c10-g)" />
+  <text x="532" y="122" font-size="9.5" font-weight="700" fill="var(--svg-green)">涵養・流出</text>
+
+  <!-- Right -> Bottom -->
+  <path d="M 527 236 L 527 292 L 454 292" fill="none" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c10)" />
+  <text x="532" y="268" font-size="9.5" font-weight="700" fill="var(--svg-blue)">取水</text>
+
+  <!-- Bottom -> Left -->
+  <path d="M 190 292 L 113 292 L 113 240" fill="none" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c10-t)" />
+  <text x="108" y="268" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-teal)">排水・回収</text>
+
+  <!-- Left -> Right (Reclaimed water back to river/nature) & Top -->
+  <path d="M 113 148 L 113 96 L 186 96" fill="none" stroke="var(--svg-blue)" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-c10)" />
+  <text x="108" y="122" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-blue)">蒸発・還元</text>
+
+  <!-- Reclaimed water direct link Left <-> Bottom -->
+  <line x1="206" y1="208" x2="224" y2="208" stroke="var(--svg-amber)" stroke-width="1.5" />
+  <line x1="414" y1="208" x2="432" y2="208" stroke="var(--svg-blue)" stroke-width="1.5" />
+
+  <!-- Bottom Issues & Risk Management Strip -->
+  <rect x="20" y="340" width="295" height="68" rx="7" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
+  <text x="32" y="359" font-size="10.5" font-weight="700" fill="var(--svg-red)">流域の課題（人為・自然の圧迫要因）</text>
+  <text x="32" y="376" font-size="9.5" fill="var(--svg-ink)">・都市化（不浸透面増）と気候変動による基底流量減</text>
+  <text x="32" y="393" font-size="9.5" fill="var(--svg-ink)">・非特定汚染源による原水悪化・上下水道連携不足</text>
+
+  <rect x="325" y="340" width="295" height="68" rx="7" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="337" y="359" font-size="10.5" font-weight="700" fill="var(--svg-teal)">副次的リスクと合意形成</text>
+  <text x="337" y="376" font-size="9.5" fill="var(--svg-ink)">・節水・再生水利用増に伴う管内滞留時間増（残塩低下）</text>
+  <text x="337" y="393" font-size="9.5" fill="var(--svg-ink)">・再生水と河川維持流量の配分変化→水収支解析と合意形成</text>
+</svg>

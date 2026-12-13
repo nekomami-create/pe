@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="オゾン処理とBAC連携フロー、排オゾン分解および臭素酸抑制対策の図解">
+  <defs>
+    <marker id="arr-c17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c17-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c17-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">オゾン処理プロセス（BAC連携・排オゾン処理・臭素酸抑制）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">難分解性物質を酸化・低分子化してBAC負荷を下げつつ、臭素酸（0.01mg/L以下）と排オゾンを厳格管理</text>
+
+  <!-- Top Flow Panel -->
+  <rect x="20" y="56" width="600" height="164" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① オゾン処理〜BAC〜排オゾン分解のシステム構成</text>
+
+  <!-- Exhaust Ozone Decomposer (Top right above contact basin) -->
+  <rect x="330" y="66" width="150" height="44" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.4" />
+  <text x="405" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">排オゾン分解塔</text>
+  <text x="405" y="100" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">触媒/活性炭分解 → O₂放出</text>
+  <line x1="480" y1="88" x2="526" y2="88" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arr-c17-t)" />
+  <text x="532" y="92" font-size="9.5" font-weight="700" fill="var(--svg-teal)">無害化排気</text>
+
+  <!-- Water Flow: Settled Water -> Contact Basin -> BAC -->
+  <rect x="32" y="138" width="74" height="58" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <text x="69" y="164" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">沈殿水</text>
+  <text x="69" y="180" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">（中間塩素前）</text>
+
+  <line x1="106" y1="167" x2="178" y2="167" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c17)" />
+
+  <!-- Ozone Contact Basin (multi-chamber) -->
+  <rect x="182" y="128" width="234" height="78" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
+  <line x1="260" y1="128" x2="260" y2="190" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <line x1="338" y1="142" x2="338" y2="206" stroke="var(--svg-teal)" stroke-width="1.2" />
+  <text x="299" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">オゾン接触池（多室向流式）</text>
+  <text x="221" y="165" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">第1室</text>
+  <text x="299" y="165" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">第2室</text>
+  <text x="377" y="165" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">滞留室</text>
+  <!-- Diffuser bubbles -->
+  <line x1="196" y1="198" x2="246" y2="198" stroke="var(--svg-blue)" stroke-width="2.5" />
+  <circle cx="208" cy="186" r="2.2" fill="var(--svg-blue)" />
+  <circle cx="221" cy="180" r="2.2" fill="var(--svg-blue)" />
+  <circle cx="234" cy="186" r="2.2" fill="var(--svg-blue)" />
+  <line x1="274" y1="198" x2="324" y2="198" stroke="var(--svg-blue)" stroke-width="2.5" />
+  <circle cx="288" cy="186" r="2.2" fill="var(--svg-blue)" />
+  <circle cx="308" cy="180" r="2.2" fill="var(--svg-blue)" />
+
+  <!-- Off-gas arrow up to Decomposer -->
+  <line x1="377" y1="128" x2="377" y2="112" stroke="var(--svg-amber)" stroke-width="2" marker-end="url(#arr-c17-r)" />
+  <text x="320" y="120" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--svg-amber)">排O₃ガス</text>
+
+  <!-- O3 Generator box (below-left / feeding diffuser) -->
+  <rect x="32" y="84" width="128" height="44" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="96" y="102" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">オゾン発生器</text>
+  <text x="96" y="118" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">PSA酸素 / 乾燥空気</text>
+  <path d="M 160 106 L 172 106 L 172 198 L 194 198" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" stroke-dasharray="4 2" marker-end="url(#arr-c17)" />
+
+  <!-- Arrow Contact Basin -> BAC -->
+  <line x1="416" y1="167" x2="452" y2="167" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c17-t)" />
+
+  <!-- BAC & Subsequent Treatment -->
+  <rect x="456" y="128" width="148" height="78" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.4" />
+  <text x="530" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">後段 BAC（生物活性炭）</text>
+  <text x="530" y="166" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">オゾン生成の低分子有機物</text>
+  <text x="530" y="182" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">(AOC)を生物分解で除去</text>
+  <text x="530" y="198" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">→ 後段ろ過・塩素消毒へ</text>
+
+  <!-- Bottom Left Panel: Oxidation & Synergy -->
+  <rect x="20" y="232" width="292" height="174" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="34" y="253" font-size="11.5" font-weight="700" fill="var(--svg-teal)">② 酸化分解とBACの相乗効果</text>
+  <text x="34" y="274" font-size="10" font-weight="700" fill="var(--svg-ink)">● 対象となる難分解性物質</text>
+  <text x="42" y="291" font-size="9.5" fill="var(--svg-ink)">・かび臭物質（2-MIB・ジェオスミン）</text>
+  <text x="42" y="307" font-size="9.5" fill="var(--svg-ink)">・トリハロメタン（THM）前駆物質・色度</text>
+  <text x="42" y="323" font-size="9.5" fill="var(--svg-ink)">・陰イオン界面活性剤・農薬類</text>
+
+  <text x="34" y="346" font-size="10" font-weight="700" fill="var(--svg-teal)">● 低分子化による効率向上</text>
+  <text x="42" y="363" font-size="9.5" fill="var(--svg-ink)">・難分解性有機物を易分解性（AOC）へ転換</text>
+  <text x="42" y="379" font-size="9.5" fill="var(--svg-ink)">・BAC負荷低減＋生物再生で炭寿命が大幅延長</text>
+  <text x="42" y="395" font-size="9.5" fill="var(--svg-muted)">※電力費・保守費増と残留効果なしに留意</text>
+
+  <!-- Bottom Right Panel: Bromate Suppression -->
+  <rect x="326" y="232" width="294" height="174" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
+  <text x="340" y="253" font-size="11.5" font-weight="700" fill="var(--svg-red)">③ 必須対策：臭素酸（BrO₃⁻）生成の抑制</text>
+
+  <!-- Reaction Box -->
+  <rect x="340" y="264" width="266" height="40" rx="5" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.1" />
+  <text x="473" y="280" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">原水中 Br⁻（臭化物イオン）＋ 過剰 O₃ → 臭素酸</text>
+  <text x="473" y="296" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">水質基準：0.01 mg/L 以下（発がん性・BACでも除去難）</text>
+
+  <text x="340" y="324" font-size="10" font-weight="700" fill="var(--svg-ink)">● 発生抑制の4大対策</text>
+  <text x="346" y="341" font-size="9.5" fill="var(--svg-ink)">1) 原水 Br⁻ 濃度監視と過剰オゾン注入の回避</text>
+  <text x="346" y="357" font-size="9.5" fill="var(--svg-ink)">2) 多段（二段）オゾン注入で局所濃度を抑制</text>
+  <text x="346" y="373" font-size="9.5" fill="var(--svg-ink)">3) pH調整（酸添加による低pH化で反応抑制）</text>
+  <text x="346" y="389" font-size="9.5" fill="var(--svg-ink)">4) H₂O₂併用（促進酸化AOPで溶存O₃を速やか消費）</text>
+</svg>

@@ -1154,6 +1154,13 @@ kbd {
   flex-wrap: wrap;
 }
 
+.guide-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
 .guide-item-meta {
   display: flex;
   flex-wrap: wrap;

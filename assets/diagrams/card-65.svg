@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="導水施設（自然流下・圧送式）と着水井の設計・維持管理図">
+  <defs>
+    <marker id="arr-c65" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c65-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+    <marker id="arr-c65-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">導水施設（自然流下・圧送式）と着水井の設計・維持管理</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">取水点〜浄水場の原水輸送は「水理安定」「原水付着物（土砂・貝類）対策」「単線全停回避」が要点</text>
+
+  <!-- Left Panel: Gravity Conveyance -->
+  <rect x="20" y="56" width="292" height="190" rx="8" fill="var(--svg-card)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="32" y="75" font-size="11.5" font-weight="700" fill="var(--svg-teal)">① 自然流下式（導水渠・トンネル・開渠）</text>
+
+  <!-- Tunnel cross section -->
+  <rect x="34" y="84" width="124" height="86" rx="5" fill="var(--svg-amber-soft)" />
+  <path d="M 60 158 L 60 120 A 36 30 0 0 1 132 120 L 132 158 Z" fill="var(--svg-card)" stroke="var(--svg-ink)" stroke-width="2" />
+  <rect x="61" y="130" width="70" height="27" fill="var(--svg-blue-soft)" />
+  <line x1="61" y1="130" x2="131" y2="130" stroke="var(--svg-blue)" stroke-width="1.8" />
+  <text x="96" y="147" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">自由水面あり</text>
+  <!-- External water intrusion arrows -->
+  <line x1="40" y1="112" x2="58" y2="122" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c65-r)" />
+  <line x1="150" y1="112" x2="134" y2="122" stroke="var(--svg-red)" stroke-width="1.8" marker-end="url(#arr-c65-r)" />
+  <text x="96" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">クラックから外水侵入</text>
+
+  <!-- Specs right of tunnel -->
+  <text x="166" y="102" font-size="9.8" font-weight="700" fill="var(--svg-teal)">特徴・設計要件</text>
+  <text x="166" y="119" font-size="9.5" fill="var(--svg-ink)">・無動力で省エネ</text>
+  <text x="166" y="135" font-size="9.5" fill="var(--svg-ink)">・余裕高確保し開水路流</text>
+  <text x="166" y="151" font-size="9.5" fill="var(--svg-red)">・外水・汚濁侵入に注意</text>
+  <text x="166" y="167" font-size="9.5" fill="var(--svg-ink)">・点検口と内面ライニング</text>
+
+  <!-- Common Raw Water Warning -->
+  <rect x="32" y="178" width="268" height="58" rx="5" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1" />
+  <text x="40" y="195" font-size="10" font-weight="700" fill="var(--svg-amber)">原水輸送の共通課題（土砂・貝類・単線リスク）</text>
+  <text x="40" y="212" font-size="9.5" fill="var(--svg-ink)">・カワヒバリガイ等の貝類付着／土砂堆積で通水阻害</text>
+  <text x="40" y="228" font-size="9.5" fill="var(--svg-red)">・単線破損＝浄水場全停 → 複線化・バイパス管必須</text>
+
+  <!-- Right Panel: Pressurized Conveyance -->
+  <rect x="324" y="56" width="296" height="190" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="336" y="75" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 圧送式（導水ポンプ＋導水管）</text>
+
+  <!-- Pressure Pipeline Profile -->
+  <rect x="336" y="84" width="272" height="88" rx="5" fill="var(--svg-blue-soft)" />
+  <rect x="344" y="140" width="28" height="22" rx="3" fill="var(--svg-blue)" />
+  <text x="358" y="155" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">P</text>
+  <!-- Pipe path with high point & low point -->
+  <path d="M 372 151 L 418 151 L 474 114 L 538 148 L 598 124" fill="none" stroke="var(--svg-ink)" stroke-width="4" />
+  <!-- Air valve at summit -->
+  <rect x="468" y="99" width="12" height="12" fill="var(--svg-amber)" stroke="var(--svg-ink)" />
+  <text x="474" y="95" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">保護用空気弁</text>
+  <!-- Surge tank near pump -->
+  <rect x="394" y="102" width="10" height="48" fill="var(--svg-card)" stroke="var(--svg-red)" stroke-width="1.4" />
+  <text x="408" y="114" font-size="9.5" font-weight="700" fill="var(--svg-red)">水撃対策</text>
+  <text x="408" y="126" font-size="9.5" fill="var(--svg-ink)">(サージタンク等)</text>
+  <!-- Drain valve at low point -->
+  <circle cx="538" cy="156" r="5" fill="var(--svg-teal)" />
+  <text x="538" y="168" text-anchor="middle" font-size="9.5" fill="var(--svg-teal)">排泥弁</text>
+
+  <text x="336" y="191" font-size="9.8" font-weight="700" fill="var(--svg-blue)">● 管内流速：0.6〜2.0 m/s（土砂堆積と摩耗・水撃の均衡）</text>
+  <text x="336" y="209" font-size="9.5" fill="var(--svg-ink)">● 頂部：管路保護用空気弁（空気溜り排除・負圧吸気）</text>
+  <text x="336" y="227" font-size="9.5" fill="var(--svg-ink)">● 水撃対策：緩閉止弁・フライホイール＋内面防食・交互運転</text>
+
+  <!-- Bottom Panel: Receiving Well -->
+  <rect x="20" y="256" width="600" height="150" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="34" y="276" font-size="12" font-weight="700" fill="var(--svg-ink)">③ 着水井（Receiving Well）の構造と4つの基本機能</text>
+
+  <!-- Receiving Well Cross Section -->
+  <rect x="34" y="288" width="286" height="106" rx="4" fill="var(--svg-blue-soft)" stroke="var(--svg-ink)" stroke-width="1.5" />
+  <!-- Inlet pipe -->
+  <line x1="22" y1="364" x2="64" y2="364" stroke="var(--svg-ink)" stroke-width="5" />
+  <line x1="26" y1="364" x2="58" y2="364" stroke="var(--svg-blue)" stroke-width="2" marker-end="url(#arr-c65)" />
+  <text x="48" y="352" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">導水管</text>
+
+  <!-- Water level -->
+  <line x1="66" y1="312" x2="320" y2="312" stroke="var(--svg-blue)" stroke-width="1.8" stroke-dasharray="5 3" />
+  <!-- Baffle / overflow weir -->
+  <rect x="128" y="314" width="8" height="80" fill="var(--svg-ink)" />
+  <text x="132" y="305" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">整流壁</text>
+  <!-- Overflow pipe -->
+  <path d="M 102 310 L 102 384 L 116 384" fill="none" stroke="var(--svg-red)" stroke-width="2.2" />
+  <text x="98" y="302" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">溢流管</text>
+
+  <!-- Distribution weir -->
+  <rect x="228" y="324" width="8" height="70" fill="var(--svg-ink)" />
+  <text x="232" y="305" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">越流堰(均等配分)</text>
+
+  <!-- Outlet to flocculation -->
+  <line x1="252" y1="340" x2="314" y2="340" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arr-c65-t)" />
+  <text x="280" y="358" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">混和池へ</text>
+
+  <!-- Retention badge -->
+  <rect x="148" y="346" width="70" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-blue)" />
+  <text x="183" y="364" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">滞留≧1.5分</text>
+
+  <!-- 4 Functions List on Right -->
+  <rect x="334" y="288" width="272" height="106" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.1" />
+  <text x="344" y="306" font-size="10.5" font-weight="700" fill="var(--svg-teal)">着水井の4大機能・監視ポイント</text>
+  <text x="344" y="324" font-size="9.8" fill="var(--svg-ink)">① 動揺・水位変動の吸収（滞留時間 ≧ 1.5分）</text>
+  <text x="344" y="341" font-size="9.8" fill="var(--svg-ink)">② 原水量の正確な計量（薬品注入率の基準）</text>
+  <text x="344" y="358" font-size="9.8" fill="var(--svg-ink)">③ 浄水各系列への均等配分＋溢流による溢水防止</text>
+  <text x="344" y="375" font-size="9.8" fill="var(--svg-ink)">④ 原水水質計器（濁度・pH・水温）の設置点</text>
+  <text x="344" y="390" font-size="9.5" fill="var(--svg-muted)">※ 遠方監視＋沈砂・気泡分離の役割も担う</text>
+</svg>

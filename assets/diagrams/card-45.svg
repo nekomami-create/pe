@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="重要給水施設管路の耐震化計画 点ではなく線の連続性と制水弁系統分離">
+  <defs>
+    <marker id="arr-c45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+    </marker>
+    <marker id="arr-c45-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-red)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Header -->
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">重要給水施設管路の耐震化計画（「点ではなく線」の連続性）</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">浄水場から医療機関・避難所まで全経路を一貫耐震化し、未耐震支管の破損失圧を遮断する</text>
+
+  <!-- Main Schematic Area -->
+  <rect x="20" y="56" width="600" height="236" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
+  <text x="32" y="75" font-size="11" font-weight="700" fill="var(--svg-teal)">システム連結性（全経路一貫耐震）</text>
+
+  <!-- Continuous Seismic Trunk Line Highlight -->
+  <rect x="116" y="120" width="346" height="24" rx="12" fill="var(--svg-teal-soft)" />
+
+  <!-- Purification Plant -->
+  <rect x="34" y="102" width="84" height="60" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.6" />
+  <text x="76" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">浄水場</text>
+  <text x="76" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">（耐震・耐水）</text>
+
+  <!-- Transmission Pipe -->
+  <line x1="118" y1="132" x2="174" y2="132" stroke="var(--svg-teal)" stroke-width="4" marker-end="url(#arr-c45)" />
+  <text x="148" y="114" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">送水管</text>
+
+  <!-- Distribution Reservoir -->
+  <rect x="180" y="102" width="84" height="60" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.6" />
+  <text x="222" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">配水池</text>
+  <text x="222" y="145" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">緊急遮断弁付</text>
+
+  <!-- Backup interconnection -->
+  <path d="M 222 102 L 222 86 L 350 86 L 350 126" fill="none" stroke="var(--svg-blue)" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-c45)" />
+  <text x="286" y="81" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">連絡管（他系統融通）</text>
+
+  <!-- Distribution Main (Seismic NS-type) -->
+  <line x1="264" y1="132" x2="420" y2="132" stroke="var(--svg-teal)" stroke-width="4.5" />
+  <text x="342" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">配水本管（NS形等耐震管）</text>
+
+  <!-- Branch to Hospital -->
+  <path d="M 420 132 L 444 102 L 478 102" fill="none" stroke="var(--svg-teal)" stroke-width="3.2" marker-end="url(#arr-c45)" />
+  <rect x="484" y="76" width="124" height="52" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.6" />
+  <text x="546" y="95" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">災害拠点病院</text>
+  <text x="546" y="111" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">支管・給水管まで耐震化</text>
+  <text x="546" y="124" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">＋ 応急給水栓直結</text>
+
+  <!-- Branch to Evacuation Shelter -->
+  <path d="M 420 132 L 444 166 L 478 166" fill="none" stroke="var(--svg-teal)" stroke-width="3.2" marker-end="url(#arr-c45)" />
+  <rect x="484" y="140" width="124" height="52" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.6" />
+  <text x="546" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">指定避難所等</text>
+  <text x="546" y="175" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">拠点給水・トイレ用水</text>
+  <text x="546" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">＋ 応急給水栓直結</text>
+
+  <!-- Unreinforced Branch & Isolation Valve -->
+  <line x1="306" y1="132" x2="306" y2="236" stroke="var(--svg-red)" stroke-width="2.5" stroke-dasharray="5 3" />
+  <line x1="306" y1="236" x2="386" y2="236" stroke="var(--svg-red)" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arr-c45-r)" />
+
+  <!-- Isolation Gate Valve symbol -->
+  <polygon points="294,178 318,178 306,192" fill="var(--svg-amber)" stroke="var(--svg-ink)" stroke-width="1" />
+  <polygon points="294,206 318,206 306,192" fill="var(--svg-amber)" stroke="var(--svg-ink)" stroke-width="1" />
+  <rect x="174" y="180" width="114" height="24" rx="4" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <text x="231" y="196" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">制水弁で系統分離</text>
+
+  <!-- Breakage Callout -->
+  <rect x="394" y="212" width="214" height="66" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.3" />
+  <text x="404" y="230" font-size="10.5" font-weight="700" fill="var(--svg-red)">未耐震支管の破損・失圧リスク</text>
+  <text x="404" y="247" font-size="9.5" fill="var(--svg-ink)">・支管1か所の破断で本管水圧が低下</text>
+  <text x="404" y="263" font-size="9.5" fill="var(--svg-ink)">→ 発災直後に制水弁閉止で通水確保</text>
+
+  <text x="150" y="240" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">未耐震支管（老朽管）</text>
+  <text x="150" y="256" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">※全管路耐震化には長期を要する</text>
+
+  <!-- Bottom 3 Pillars -->
+  <rect x="20" y="302" width="194" height="106" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
+  <text x="117" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">① 優先路線の選定評価</text>
+  <text x="30" y="342" font-size="10" fill="var(--svg-ink)">・施設重要度（病院・避難所）</text>
+  <text x="30" y="359" font-size="10" fill="var(--svg-ink)">・地質条件（液状化・断層）</text>
+  <text x="30" y="376" font-size="10" fill="var(--svg-ink)">・管路老朽度（漏水履歴）</text>
+  <text x="30" y="394" font-size="9.5" fill="var(--svg-muted)">・道路占用・他工事との工程調整</text>
+
+  <rect x="223" y="302" width="194" height="106" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.3" />
+  <text x="320" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">② 連結性のハード担保</text>
+  <text x="233" y="342" font-size="10" fill="var(--svg-ink)">・送水〜給水まで耐震管で直結</text>
+  <text x="233" y="359" font-size="10" fill="var(--svg-ink)">・NS形・GX形・PE管の採用</text>
+  <text x="233" y="376" font-size="10" fill="var(--svg-ink)">・連絡管による系統の冗長化</text>
+  <text x="233" y="394" font-size="9.5" fill="var(--svg-muted)">・配水池の緊急遮断弁設置</text>
+
+  <rect x="426" y="302" width="194" height="106" rx="8" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
+  <text x="523" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">③ ソフト・応急対策併用</text>
+  <text x="436" y="342" font-size="10" fill="var(--svg-ink)">・制水弁の閉止手順・台帳整備</text>
+  <text x="436" y="359" font-size="10" fill="var(--svg-ink)">・重要施設への応急給水栓直結</text>
+  <text x="436" y="376" font-size="10" fill="var(--svg-ink)">・受水槽容量・仮設配管の準備</text>
+  <text x="436" y="394" font-size="9.5" fill="var(--svg-muted)">・実動訓練による操作時間短縮</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="工業用水道と上水道の法体系・計画・水質・料金制度の比較図">
+  <defs>
+    <marker id="arr-c62" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-blue)" />
+    </marker>
+    <marker id="arr-c62-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-amber)" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
+
+  <!-- Title -->
+  <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">工業用水道 vs 上水道：事業特質・水質・料金制度の比較</text>
+  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">飲用供給の「水道法」と産業基盤の「工業用水道事業法」で計画基準・水質・料金構造が根本的に異なる</text>
+
+  <!-- Column Headers -->
+  <rect x="136" y="56" width="234" height="30" rx="6" fill="var(--svg-blue)" />
+  <text x="253" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">上水道（飲用・生活用水）</text>
+
+  <rect x="382" y="56" width="238" height="30" rx="6" fill="var(--svg-amber)" />
+  <text x="501" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">工業用水道（産業・冷却洗浄）</text>
+
+  <!-- Top Mini Process Schematic Row -->
+  <rect x="20" y="92" width="108" height="48" rx="6" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
+  <text x="74" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">浄水処理</text>
+  <text x="74" y="128" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">プロセス比較</text>
+
+  <!-- Water Supply Process -->
+  <rect x="136" y="92" width="234" height="48" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.2" />
+  <rect x="144" y="102" width="52" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-blue)" />
+  <text x="170" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">凝集沈殿</text>
+  <line x1="196" y1="116" x2="210" y2="116" stroke="var(--svg-blue)" stroke-width="1.5" marker-end="url(#arr-c62)" />
+  <rect x="213" y="102" width="52" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-blue)" />
+  <text x="239" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-blue)">急速ろ過</text>
+  <line x1="265" y1="116" x2="279" y2="116" stroke="var(--svg-blue)" stroke-width="1.5" marker-end="url(#arr-c62)" />
+  <rect x="282" y="102" width="78" height="28" rx="4" fill="var(--svg-blue)" />
+  <text x="321" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">塩素消毒必須</text>
+
+  <!-- Industrial Water Process -->
+  <rect x="382" y="92" width="238" height="48" rx="6" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.2" />
+  <rect x="390" y="102" width="66" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-amber)" />
+  <text x="423" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">沈殿中心</text>
+  <line x1="456" y1="116" x2="470" y2="116" stroke="var(--svg-amber)" stroke-width="1.5" marker-end="url(#arr-c62-a)" />
+  <rect x="473" y="102" width="60" height="28" rx="4" fill="var(--svg-card)" stroke="var(--svg-amber)" />
+  <text x="503" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-amber)">部分処理</text>
+  <line x1="533" y1="116" x2="545" y2="116" stroke="var(--svg-amber)" stroke-width="1.5" marker-end="url(#arr-c62-a)" />
+  <rect x="548" y="102" width="64" height="28" rx="4" fill="var(--svg-teal)" />
+  <text x="580" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">無消毒原則</text>
+
+  <!-- Comparison Rows -->
+  <!-- Row 1: Law & Purpose -->
+  <rect x="20" y="148" width="108" height="40" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="74" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">根拠法・目的</text>
+  <rect x="136" y="148" width="234" height="40" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="146" y="165" font-size="10" font-weight="700" fill="var(--svg-blue)">水道法（所管：国交省・環境省）</text>
+  <text x="146" y="182" font-size="9.5" fill="var(--svg-ink)">公衆衛生の向上・安全な飲用水の供給</text>
+  <rect x="382" y="148" width="238" height="40" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="392" y="165" font-size="10" font-weight="700" fill="var(--svg-amber)">工業用水道事業法（所管：経産省）</text>
+  <text x="392" y="182" font-size="9.5" fill="var(--svg-ink)">工業の健全発展・地盤沈下防止（低廉安定）</text>
+
+  <!-- Row 2: Water Quality -->
+  <rect x="20" y="194" width="108" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="74" y="213" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">水質管理</text>
+  <text x="74" y="229" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">消毒・基準</text>
+  <rect x="136" y="194" width="234" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="146" y="212" font-size="10" font-weight="700" fill="var(--svg-blue)">水質基準 52項目（R8.4〜）＋消毒義務</text>
+  <text x="146" y="230" font-size="9.5" fill="var(--svg-ink)">給水栓で遊離残留塩素 0.1 mg/L以上保持</text>
+  <rect x="382" y="194" width="238" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="392" y="212" font-size="10" font-weight="700" fill="var(--svg-amber)">供給規定水質（濁度・pH等）・無消毒原則</text>
+  <text x="392" y="230" font-size="9.5" fill="var(--svg-ink)">※スライム・貝類抑制で塩素注入する場合あり</text>
+
+  <!-- Row 3: Demand & Load Factor -->
+  <rect x="20" y="244" width="108" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="74" y="263" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">計画水量</text>
+  <text x="74" y="279" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">負荷率特性</text>
+  <rect x="136" y="244" width="234" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="146" y="262" font-size="10" font-weight="700" fill="var(--svg-blue)">計画給水人口 × 原単位</text>
+  <text x="146" y="280" font-size="9.5" fill="var(--svg-ink)">朝夕ピーク・季節変動大（負荷率 70〜85%）</text>
+  <rect x="382" y="244" width="238" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="392" y="262" font-size="10" font-weight="700" fill="var(--svg-amber)">需要家の契約水量合計ベース</text>
+  <text x="392" y="280" font-size="9.5" fill="var(--svg-ink)">24時間連続操業で日変動小（高負荷率）</text>
+
+  <!-- Row 4: Tariff & Issues -->
+  <rect x="20" y="294" width="108" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="74" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">料金制度</text>
+  <text x="74" y="329" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">構造課題</text>
+  <rect x="136" y="294" width="234" height="44" rx="5" fill="var(--svg-card)" stroke="var(--svg-line)" />
+  <text x="146" y="312" font-size="10" font-weight="700" fill="var(--svg-blue)">基本料金＋従量料金（使用量連動）</text>
+  <text x="146" y="330" font-size="9.5" fill="var(--svg-ink)">人口減少・節水による給水収益低下が課題</text>
+  <rect x="382" y="294" width="238" height="44" rx="5" fill="var(--svg-red-soft)" stroke="var(--svg-red)" />
+  <text x="392" y="312" font-size="10" font-weight="700" fill="var(--svg-red)">責任水量制（使用せずとも契約分課金）</text>
+  <text x="392" y="330" font-size="9.5" fill="var(--svg-ink)">実給水率低下による契約乖離・赤水発生</text>
+
+  <!-- Bottom Solution Box -->
+  <rect x="20" y="346" width="600" height="60" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.4" />
+  <text x="34" y="366" font-size="11.5" font-weight="700" fill="var(--svg-teal)">工業用水道特有の課題解決・リスク対策</text>
+  <text x="34" y="384" font-size="10" fill="var(--svg-ink)">・料金改革：責任水量制の硬直性を緩和する「二部料金制（基本＋従量）」導入や段階的契約見直し</text>
+  <text x="34" y="400" font-size="10" fill="var(--svg-ink)">・減量改定リスク：大口需要家の撤退・減量による収入急減に対し、早期協議と上水・工水の施設統合で対応</text>
+</svg>
