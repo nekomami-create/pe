@@ -68,7 +68,7 @@
   <!-- Air Gap (Correct) -->
   <rect x="34" y="352" width="328" height="44" rx="5" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.1" />
   <text x="44" y="370" font-size="9.8" font-weight="700" fill="var(--svg-green)">○ 正しい絶縁：完全分離（物理切離）＋ 吐水口空間</text>
-  <text x="44" y="387" font-size="9.5" fill="var(--svg-ink)">※切替弁接続も違法。逆止弁設置・通水試験必須。</text>
+  <text x="44" y="387" font-size="9.5" fill="var(--svg-ink)">※切替弁・逆止弁があっても直結は全面禁止（逆止弁は水道系統内の逆流防止用）</text>
 
   <!-- Bottom Right: Management & Inspection -->
   <rect x="386" y="252" width="234" height="154" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
