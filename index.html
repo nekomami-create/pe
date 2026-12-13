@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>技術士（上下水道・水道）論文切り口 単語カードクイズ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">PE 10-1 水道</div>
+        <div>
+          <h1>技術士（上下水道・上水道）論文切り口 単語カード</h1>
+          <p class="subtitle">過去問（R08〜H16）＋公式シラバス網羅 キーワード70選 × 約300字 論文構成解説（下水道技術士向け）</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggleBtn" class="btn btn-ghost" type="button" title="ライト/ダーク切替">🌙 テーマ</button>
+        <button id="viewModeBtn" class="btn btn-secondary" type="button">📋 一覧ビュー</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Progress Summary -->
+    <section class="progress-panel card-surface" aria-label="学習進捗">
+      <div class="progress-stats">
+        <div class="stat-item"><span class="dot dot-mastered"></span>書ける（習得）: <strong id="countMastered">0</strong></div>
+        <div class="stat-item"><span class="dot dot-review"></span>あやふや（復習）: <strong id="countReview">0</strong></div>
+        <div class="stat-item"><span class="dot dot-weak"></span>要強化（苦手）: <strong id="countWeak">0</strong></div>
+        <div class="stat-item"><span class="dot dot-unseen"></span>未学習: <strong id="countUnseen">0</strong></div>
+        <div class="stat-total">全体: <strong id="countTotal">70</strong>問（表示中: <strong id="countFiltered">70</strong>問）</div>
+      </div>
+      <div class="progress-bar-track" aria-hidden="true">
+        <div id="barMastered" class="bar-seg bar-mastered"></div>
+        <div id="barReview" class="bar-seg bar-review"></div>
+        <div id="barWeak" class="bar-seg bar-weak"></div>
+      </div>
+    </section>
+
+    <!-- Controls & Filters -->
+    <section class="controls-panel card-surface" aria-label="フィルタと学習設定">
+      <div class="control-row">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="キーワード・論文切り口・年度（例: R08, PFAS, 凝集）で検索..." autocomplete="off">
+        </div>
+        <div class="select-group">
+          <label for="paperFilter">科目区分</label>
+          <select id="paperFilter">
+            <option value="all">すべて</option>
+            <option value="Ⅱ-1">Ⅱ-1（専門知識）</option>
+            <option value="Ⅱ-2">Ⅱ-2（応用能力）</option>
+            <option value="Ⅲ">Ⅲ（課題解決能力）</option>
+            <option value="必須Ⅰ">必須科目Ⅰ</option>
+          </select>
+        </div>
+        <div class="select-group">
+          <label for="masteryFilter">習熟度</label>
+          <select id="masteryFilter">
+            <option value="all">すべて</option>
+            <option value="priority">要対策（未学習・苦手・復習）</option>
+            <option value="weak">要強化（苦手）のみ</option>
+            <option value="review">あやふや（復習）のみ</option>
+            <option value="mastered">書ける（習得）のみ</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="categoryChips" class="category-chips" role="group" aria-label="分野フィルタ"></div>
+
+      <div class="mode-row">
+        <div class="mode-toggles">
+          <button id="directionToggleBtn" class="btn btn-outline" type="button">🔄 出題方向: キーワード → 論文切り口</button>
+          <button id="shuffleBtn" class="btn btn-outline" type="button" title="ショートカット: S">🔀 シャッフル</button>
+          <label class="checkbox-label">
+            <input id="autoAdvanceChk" type="checkbox" checked>
+            <span>評価後に自動で次へ</span>
+          </label>
+        </div>
+        <div class="io-actions">
+          <button id="exportProgressBtn" class="btn btn-ghost btn-sm" type="button">⬇ 記録保存</button>
+          <label class="btn btn-ghost btn-sm file-upload-label">
+            ⬆ 記録読込
+            <input id="importProgressInput" type="file" accept="application/json" hidden>
+          </label>
+          <button id="resetProgressBtn" class="btn btn-ghost btn-sm btn-danger-text" type="button">↺ リセット</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flashcard View -->
+    <section id="studyView" class="study-view">
+      <div id="emptyState" class="empty-state card-surface" hidden>
+        <p>条件に一致するカードがありません。フィルタまたは検索条件を変更してください。</p>
+        <button id="clearFiltersBtn" class="btn btn-primary" type="button">フィルタをリセット</button>
+      </div>
+
+      <div id="cardStage" class="card-stage">
+        <div class="stage-meta">
+          <span id="cardCounter" class="card-counter">1 / 70</span>
+          <span id="cardRegimeBadge" class="badge badge-regime">現行・旧両方</span>
+        </div>
+
+        <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="カードをめくる（Spaceキー）">
+          <div class="flashcard-inner">
+            <!-- Front -->
+            <div class="flashcard-face flashcard-front card-surface">
+              <div class="face-header">
+                <span id="frontCategory" class="badge badge-cat">カテゴリ</span>
+                <div class="face-badges">
+                  <span id="frontPaperTypes" class="badge-group"></span>
+                  <span id="frontMastery" class="badge badge-mastery">未学習</span>
+                </div>
+              </div>
+              <div class="front-body">
+                <div id="frontDirectionLabel" class="direction-label">キーワード（表面）</div>
+                <h2 id="frontPromptText" class="keyword-title">キーワード</h2>
+                <div id="frontExamRefs" class="exam-refs"></div>
+              </div>
+              <div class="face-footer">
+                <span>クリック または <kbd>Space</kbd> で裏返して論文切り口（約300字）を表示</span>
+              </div>
+            </div>
+
+            <!-- Back -->
+            <div class="flashcard-face flashcard-back card-surface">
+              <div class="face-header">
+                <div>
+                  <span id="backCategory" class="badge badge-cat">カテゴリ</span>
+                  <span id="backCharCount" class="badge badge-chars">300字</span>
+                </div>
+                <span id="backMastery" class="badge badge-mastery">未学習</span>
+              </div>
+
+              <div class="back-scroll">
+                <h2 id="backKeyword" class="back-keyword">キーワード</h2>
+                <div id="backExamRefs" class="exam-refs"></div>
+
+                <div class="essay-box">
+                  <div class="essay-box-label">論文回答の切り口（【本質】→【課題・留意点】→【解決策・リスク】）</div>
+                  <div id="backExplanation" class="essay-text"></div>
+                </div>
+
+                <div class="angles-section">
+                  <div class="section-mini-title">多面的観点（Ⅰ・Ⅲでそのまま使える軸）</div>
+                  <div id="backAngles" class="angles-list"></div>
+                </div>
+
+                <div class="bridge-box">
+                  <div class="section-mini-title">💧 下水道技術者向けの着眼点・対比</div>
+                  <p id="backBridge" class="bridge-text"></p>
+                </div>
+
+                <div class="memo-box">
+                  <label for="cardMemoInput" class="section-mini-title">📝 自分用メモ（自動保存）</label>
+                  <textarea id="cardMemoInput" rows="2" placeholder="関連基準・数値・自分の業務経験ネタなどをメモ..."></textarea>
+                </div>
+              </div>
+
+              <div class="face-footer">
+                <span>もう一度クリック または <kbd>Space</kbd> で表面へ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation & Mastery Rating -->
+        <div class="card-actions">
+          <div class="nav-buttons">
+            <button id="prevBtn" class="btn btn-secondary" type="button" title="ショートカット: ←">← 前へ</button>
+            <button id="flipBtn" class="btn btn-primary" type="button" title="ショートカット: Space">🔄 カードを裏返す</button>
+            <button id="nextBtn" class="btn btn-secondary" type="button" title="ショートカット: →">次へ →</button>
+          </div>
+          <div class="rating-buttons" role="group" aria-label="習熟度評価">
+            <button id="rateWeakBtn" class="btn btn-rate btn-rate-weak" type="button" data-rating="weak"><kbd>1</kbd> 要強化（苦手）</button>
+            <button id="rateReviewBtn" class="btn btn-rate btn-rate-review" type="button" data-rating="review"><kbd>2</kbd> あやふや（復習）</button>
+            <button id="rateMasteredBtn" class="btn btn-rate btn-rate-mastered" type="button" data-rating="mastered"><kbd>3</kbd> 書ける（習得）</button>
+          </div>
+        </div>
+
+        <p class="shortcut-hint">
+          ショートカット: <kbd>Space</kbd> 裏返す / <kbd>←</kbd><kbd>→</kbd> 前後移動 / <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 習熟度評価 / <kbd>S</kbd> シャッフル
+        </p>
+      </div>
+    </section>
+
+    <!-- List View -->
+    <section id="listView" class="list-view" hidden>
+      <div id="listGrid" class="list-grid"></div>
+    </section>
+  </main>
+
+  <script src="data/cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

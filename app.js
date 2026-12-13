@@ -1,0 +1,581 @@
+(() => {
+  "use strict";
+
+  const STORAGE_KEY = "pe_water_flashcards_state_v1";
+  const THEME_KEY = "pe_water_flashcards_theme_v1";
+
+  const cards = Array.isArray(window.PE_WATER_CARDS) ? window.PE_WATER_CARDS : [];
+
+  const STATUS_LABELS = {
+    unseen: "未学習",
+    weak: "要強化",
+    review: "復習中",
+    mastered: "書ける"
+  };
+
+  let state = {
+    progress: {},   // { [cardId]: "weak" | "review" | "mastered" }
+    memos: {},      // { [cardId]: string }
+    category: "all",
+    paper: "all",
+    mastery: "all",
+    search: "",
+    reverseMode: false, // false: keyword->essay, true: hint->keyword
+    autoAdvance: true,
+    viewMode: "study",  // "study" | "list"
+    orderIds: cards.map((c) => c.id),
+    currentIndex: 0
+  };
+
+  // DOM Elements
+  const el = {
+    themeToggleBtn: document.getElementById("themeToggleBtn"),
+    viewModeBtn: document.getElementById("viewModeBtn"),
+    countMastered: document.getElementById("countMastered"),
+    countReview: document.getElementById("countReview"),
+    countWeak: document.getElementById("countWeak"),
+    countUnseen: document.getElementById("countUnseen"),
+    countTotal: document.getElementById("countTotal"),
+    countFiltered: document.getElementById("countFiltered"),
+    barMastered: document.getElementById("barMastered"),
+    barReview: document.getElementById("barReview"),
+    barWeak: document.getElementById("barWeak"),
+    searchInput: document.getElementById("searchInput"),
+    paperFilter: document.getElementById("paperFilter"),
+    masteryFilter: document.getElementById("masteryFilter"),
+    categoryChips: document.getElementById("categoryChips"),
+    directionToggleBtn: document.getElementById("directionToggleBtn"),
+    shuffleBtn: document.getElementById("shuffleBtn"),
+    autoAdvanceChk: document.getElementById("autoAdvanceChk"),
+    exportProgressBtn: document.getElementById("exportProgressBtn"),
+    importProgressInput: document.getElementById("importProgressInput"),
+    resetProgressBtn: document.getElementById("resetProgressBtn"),
+    studyView: document.getElementById("studyView"),
+    emptyState: document.getElementById("emptyState"),
+    clearFiltersBtn: document.getElementById("clearFiltersBtn"),
+    cardStage: document.getElementById("cardStage"),
+    cardCounter: document.getElementById("cardCounter"),
+    cardRegimeBadge: document.getElementById("cardRegimeBadge"),
+    flashcard: document.getElementById("flashcard"),
+    frontCategory: document.getElementById("frontCategory"),
+    frontPaperTypes: document.getElementById("frontPaperTypes"),
+    frontMastery: document.getElementById("frontMastery"),
+    frontDirectionLabel: document.getElementById("frontDirectionLabel"),
+    frontPromptText: document.getElementById("frontPromptText"),
+    frontExamRefs: document.getElementById("frontExamRefs"),
+    backCategory: document.getElementById("backCategory"),
+    backCharCount: document.getElementById("backCharCount"),
+    backMastery: document.getElementById("backMastery"),
+    backKeyword: document.getElementById("backKeyword"),
+    backExamRefs: document.getElementById("backExamRefs"),
+    backExplanation: document.getElementById("backExplanation"),
+    backAngles: document.getElementById("backAngles"),
+    backBridge: document.getElementById("backBridge"),
+    cardMemoInput: document.getElementById("cardMemoInput"),
+    prevBtn: document.getElementById("prevBtn"),
+    flipBtn: document.getElementById("flipBtn"),
+    nextBtn: document.getElementById("nextBtn"),
+    rateWeakBtn: document.getElementById("rateWeakBtn"),
+    rateReviewBtn: document.getElementById("rateReviewBtn"),
+    rateMasteredBtn: document.getElementById("rateMasteredBtn"),
+    listView: document.getElementById("listView"),
+    listGrid: document.getElementById("listGrid")
+  };
+
+  function loadPersisted() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (saved && typeof saved === "object") {
+          if (saved.progress && typeof saved.progress === "object") state.progress = saved.progress;
+          if (saved.memos && typeof saved.memos === "object") state.memos = saved.memos;
+          if (typeof saved.autoAdvance === "boolean") state.autoAdvance = saved.autoAdvance;
+        }
+      }
+    } catch (_) {
+      // Ignore storage errors
+    }
+
+    const theme = localStorage.getItem(THEME_KEY) || "light";
+    document.documentElement.setAttribute("data-theme", theme);
+    updateThemeButton(theme);
+    el.autoAdvanceChk.checked = state.autoAdvance;
+  }
+
+  function savePersisted() {
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          progress: state.progress,
+          memos: state.memos,
+          autoAdvance: state.autoAdvance
+        })
+      );
+    } catch (_) {
+      // Ignore storage errors
+    }
+  }
+
+  function updateThemeButton(theme) {
+    el.themeToggleBtn.textContent = theme === "dark" ? "☀️ ライト" : "🌙 ダーク";
+  }
+
+  function getStatus(cardId) {
+    return state.progress[String(cardId)] || "unseen";
+  }
+
+  function getFilteredCards() {
+    const byId = new Map(cards.map((c) => [c.id, c]));
+    const q = state.search.trim().toLowerCase();
+
+    return state.orderIds
+      .map((id) => byId.get(id))
+      .filter((card) => {
+        if (!card) return false;
+        if (state.category !== "all" && card.category !== state.category) return false;
+        if (state.paper !== "all" && !card.paperTypes.includes(state.paper)) return false;
+
+        const st = getStatus(card.id);
+        if (state.mastery === "priority" && st === "mastered") return false;
+        if (state.mastery === "weak" && st !== "weak") return false;
+        if (state.mastery === "review" && st !== "review") return false;
+        if (state.mastery === "mastered" && st !== "mastered") return false;
+
+        if (q) {
+          const hay = [
+            card.keyword,
+            card.category,
+            card.hintPrompt,
+            card.essayExplanation,
+            card.sewerageBridge,
+            ...(card.essayAngles || []),
+            ...(card.examRefs || [])
+          ]
+            .join(" ")
+            .toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+  }
+
+  function renderProgressStats(filteredCount) {
+    let mastered = 0;
+    let review = 0;
+    let weak = 0;
+    let unseen = 0;
+    for (const c of cards) {
+      const st = getStatus(c.id);
+      if (st === "mastered") mastered++;
+      else if (st === "review") review++;
+      else if (st === "weak") weak++;
+      else unseen++;
+    }
+    const total = cards.length || 1;
+    el.countMastered.textContent = mastered;
+    el.countReview.textContent = review;
+    el.countWeak.textContent = weak;
+    el.countUnseen.textContent = unseen;
+    el.countTotal.textContent = cards.length;
+    el.countFiltered.textContent = filteredCount;
+
+    el.barMastered.style.width = `${(mastered / total) * 100}%`;
+    el.barReview.style.width = `${(review / total) * 100}%`;
+    el.barWeak.style.width = `${(weak / total) * 100}%`;
+  }
+
+  function renderCategoryChips() {
+    const counts = new Map();
+    for (const c of cards) {
+      counts.set(c.category, (counts.get(c.category) || 0) + 1);
+    }
+    const categories = ["all", ...counts.keys()];
+    el.categoryChips.innerHTML = "";
+    for (const cat of categories) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn" + (state.category === cat ? " active" : "");
+      btn.textContent = cat === "all" ? `すべて (${cards.length})` : `${cat} (${counts.get(cat)})`;
+      btn.addEventListener("click", () => {
+        state.category = cat;
+        state.currentIndex = 0;
+        setFlipped(false);
+        render();
+      });
+      el.categoryChips.appendChild(btn);
+    }
+  }
+
+  function formatEssayHtml(text) {
+    const escapeHtml = (s) =>
+      s
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    let escaped = escapeHtml(text);
+    escaped = escaped
+      .replace(/【本質】/g, '<span class="essay-tag tag-essence">【本質】</span>')
+      .replace(/【課題・留意点】/g, '<br><span class="essay-tag tag-issue">【課題・留意点】</span>')
+      .replace(/【解決策・リスク】/g, '<br><span class="essay-tag tag-solution">【解決策・リスク】</span>');
+    return escaped.replace(/^<br>/, "");
+  }
+
+  function setFlipped(flipped) {
+    el.flashcard.classList.toggle("is-flipped", flipped);
+  }
+
+  function renderExamRefs(container, refs) {
+    container.innerHTML = "";
+    for (const r of refs || []) {
+      const span = document.createElement("span");
+      span.className = "ref-pill";
+      span.textContent = r;
+      container.appendChild(span);
+    }
+  }
+
+  function renderFrontKeyword(container, keyword) {
+    container.innerHTML = "";
+    const parens = keyword.match(/（[^）]+）/g);
+    const mainText = keyword.replace(/（[^）]+）/g, "").replace(/\s+/g, " ").trim();
+
+    const mainSpan = document.createElement("span");
+    mainSpan.className = "keyword-main";
+    mainSpan.textContent = mainText || keyword;
+    container.appendChild(mainSpan);
+
+    if (parens && parens.length > 0 && mainText) {
+      const subSpan = document.createElement("span");
+      subSpan.className = "keyword-sub";
+      subSpan.textContent = parens.join(" ");
+      container.appendChild(subSpan);
+    }
+  }
+
+  function renderStudyCard(filtered) {
+    if (filtered.length === 0) {
+      el.emptyState.hidden = false;
+      el.cardStage.hidden = true;
+      return;
+    }
+    el.emptyState.hidden = true;
+    el.cardStage.hidden = false;
+
+    if (state.currentIndex >= filtered.length) state.currentIndex = 0;
+    if (state.currentIndex < 0) state.currentIndex = filtered.length - 1;
+
+    const card = filtered[state.currentIndex];
+    const st = getStatus(card.id);
+
+    el.cardCounter.textContent = `${state.currentIndex + 1} / ${filtered.length}（No.${card.id}）`;
+    el.cardRegimeBadge.textContent = card.regime;
+
+    el.frontCategory.textContent = card.category;
+    el.frontPaperTypes.innerHTML = "";
+    for (const pt of card.paperTypes || []) {
+      const span = document.createElement("span");
+      span.className = "badge-paper";
+      span.textContent = pt;
+      el.frontPaperTypes.appendChild(span);
+    }
+
+    el.frontMastery.textContent = STATUS_LABELS[st];
+    el.frontMastery.setAttribute("data-status", st);
+    el.backMastery.textContent = STATUS_LABELS[st];
+    el.backMastery.setAttribute("data-status", st);
+
+    if (state.reverseMode) {
+      el.frontDirectionLabel.textContent = "逆引きヒント（キーワードを想起せよ）";
+      el.frontPromptText.textContent = card.hintPrompt;
+      el.frontPromptText.classList.add("is-hint");
+    } else {
+      el.frontDirectionLabel.textContent = "キーワード（論文切り口を30秒で想起）";
+      renderFrontKeyword(el.frontPromptText, card.keyword);
+      el.frontPromptText.classList.remove("is-hint");
+    }
+    renderExamRefs(el.frontExamRefs, card.examRefs);
+
+    el.backCategory.textContent = card.category;
+    el.backCharCount.textContent = `${card.essayExplanation.length}字`;
+    el.backKeyword.textContent = card.keyword;
+    renderExamRefs(el.backExamRefs, card.examRefs);
+    el.backExplanation.innerHTML = formatEssayHtml(card.essayExplanation);
+
+    el.backAngles.innerHTML = "";
+    for (const angle of card.essayAngles || []) {
+      const chip = document.createElement("span");
+      chip.className = "angle-chip";
+      chip.textContent = angle;
+      el.backAngles.appendChild(chip);
+    }
+
+    el.backBridge.textContent = card.sewerageBridge || "";
+    el.cardMemoInput.value = state.memos[String(card.id)] || "";
+
+    el.rateWeakBtn.classList.toggle("active", st === "weak");
+    el.rateReviewBtn.classList.toggle("active", st === "review");
+    el.rateMasteredBtn.classList.toggle("active", st === "mastered");
+  }
+
+  function renderListView(filtered) {
+    el.listGrid.innerHTML = "";
+    if (filtered.length === 0) {
+      const msg = document.createElement("p");
+      msg.textContent = "条件に一致するカードがありません。";
+      el.listGrid.appendChild(msg);
+      return;
+    }
+
+    filtered.forEach((card, idx) => {
+      const st = getStatus(card.id);
+      const item = document.createElement("article");
+      item.className = "list-card card-surface";
+      item.innerHTML = `
+        <div class="list-card-top">
+          <span class="badge badge-cat">No.${card.id} ${card.category}</span>
+          <span class="badge badge-mastery" data-status="${st}">${STATUS_LABELS[st]}</span>
+        </div>
+        <h3></h3>
+        <div class="exam-refs"></div>
+        <p class="list-card-excerpt"></p>
+      `;
+      item.querySelector("h3").textContent = card.keyword;
+      item.querySelector(".list-card-excerpt").textContent = card.essayExplanation;
+      renderExamRefs(item.querySelector(".exam-refs"), card.examRefs);
+      item.addEventListener("click", () => {
+        state.currentIndex = idx;
+        state.viewMode = "study";
+        setFlipped(false);
+        render();
+      });
+      el.listGrid.appendChild(item);
+    });
+  }
+
+  function render() {
+    const filtered = getFilteredCards();
+    renderProgressStats(filtered.length);
+    renderCategoryChips();
+
+    el.directionToggleBtn.textContent = state.reverseMode
+      ? "🔄 出題方向: ヒント → キーワード当て"
+      : "🔄 出題方向: キーワード → 論文切り口";
+
+    if (state.viewMode === "list") {
+      el.studyView.hidden = true;
+      el.listView.hidden = false;
+      el.viewModeBtn.textContent = "🗂 カード学習に戻る";
+      renderListView(filtered);
+    } else {
+      el.studyView.hidden = false;
+      el.listView.hidden = true;
+      el.viewModeBtn.textContent = "📋 一覧ビュー";
+      renderStudyCard(filtered);
+    }
+  }
+
+  function moveCard(delta) {
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    state.currentIndex = (state.currentIndex + delta + filtered.length) % filtered.length;
+    setFlipped(false);
+    render();
+  }
+
+  function rateCurrent(rating) {
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    const current = filtered[state.currentIndex];
+    state.progress[String(current.id)] = rating;
+    savePersisted();
+
+    if (state.autoAdvance) {
+      const updated = getFilteredCards();
+      if (updated.length > 0) {
+        if (updated.length === filtered.length) {
+          state.currentIndex = (state.currentIndex + 1) % updated.length;
+        } else if (state.currentIndex >= updated.length) {
+          state.currentIndex = 0;
+        }
+        setFlipped(false);
+      }
+    }
+    render();
+  }
+
+  function shuffleCards() {
+    const arr = [...state.orderIds];
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    state.orderIds = arr;
+    state.currentIndex = 0;
+    setFlipped(false);
+    render();
+  }
+
+  function clearFilters() {
+    state.category = "all";
+    state.paper = "all";
+    state.mastery = "all";
+    state.search = "";
+    el.paperFilter.value = "all";
+    el.masteryFilter.value = "all";
+    el.searchInput.value = "";
+    state.currentIndex = 0;
+    setFlipped(false);
+    render();
+  }
+
+  // Event Listeners
+  el.themeToggleBtn.addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", cur);
+    localStorage.setItem(THEME_KEY, cur);
+    updateThemeButton(cur);
+  });
+
+  el.viewModeBtn.addEventListener("click", () => {
+    state.viewMode = state.viewMode === "study" ? "list" : "study";
+    render();
+  });
+
+  el.searchInput.addEventListener("input", (e) => {
+    state.search = e.target.value;
+    state.currentIndex = 0;
+    setFlipped(false);
+    render();
+  });
+
+  el.paperFilter.addEventListener("change", (e) => {
+    state.paper = e.target.value;
+    state.currentIndex = 0;
+    setFlipped(false);
+    render();
+  });
+
+  el.masteryFilter.addEventListener("change", (e) => {
+    state.mastery = e.target.value;
+    state.currentIndex = 0;
+    setFlipped(false);
+    render();
+  });
+
+  el.directionToggleBtn.addEventListener("click", () => {
+    state.reverseMode = !state.reverseMode;
+    setFlipped(false);
+    render();
+  });
+
+  el.shuffleBtn.addEventListener("click", shuffleCards);
+
+  el.autoAdvanceChk.addEventListener("change", (e) => {
+    state.autoAdvance = e.target.checked;
+    savePersisted();
+  });
+
+  el.clearFiltersBtn.addEventListener("click", clearFilters);
+
+  el.flashcard.addEventListener("click", (e) => {
+    if (e.target.closest("textarea, input, button, a, label")) return;
+    el.flashcard.classList.toggle("is-flipped");
+  });
+
+  el.flipBtn.addEventListener("click", () => {
+    el.flashcard.classList.toggle("is-flipped");
+  });
+
+  el.prevBtn.addEventListener("click", () => moveCard(-1));
+  el.nextBtn.addEventListener("click", () => moveCard(1));
+
+  el.rateWeakBtn.addEventListener("click", () => rateCurrent("weak"));
+  el.rateReviewBtn.addEventListener("click", () => rateCurrent("review"));
+  el.rateMasteredBtn.addEventListener("click", () => rateCurrent("mastered"));
+
+  el.cardMemoInput.addEventListener("input", (e) => {
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return;
+    const card = filtered[state.currentIndex];
+    state.memos[String(card.id)] = e.target.value;
+    savePersisted();
+  });
+
+  el.exportProgressBtn.addEventListener("click", () => {
+    const payload = {
+      exportedAt: new Date().toISOString(),
+      progress: state.progress,
+      memos: state.memos
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "pe_water_flashcards_progress.json";
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  el.importProgressInput.addEventListener("change", (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const imported = JSON.parse(String(reader.result));
+        if (imported.progress && typeof imported.progress === "object") {
+          state.progress = imported.progress;
+        }
+        if (imported.memos && typeof imported.memos === "object") {
+          state.memos = imported.memos;
+        }
+        savePersisted();
+        render();
+      } catch (err) {
+        alert("JSONファイルの読み込みに失敗しました: " + err.message);
+      }
+    };
+    reader.readAsText(file, "utf-8");
+    e.target.value = "";
+  });
+
+  el.resetProgressBtn.addEventListener("click", () => {
+    if (!confirm("習得記録とメモをすべてリセットしますか？")) return;
+    state.progress = {};
+    state.memos = {};
+    savePersisted();
+    render();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const active = document.activeElement;
+    if (active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.tagName === "SELECT")) {
+      return;
+    }
+    if (state.viewMode !== "study") return;
+
+    if (e.code === "Space") {
+      e.preventDefault();
+      el.flashcard.classList.toggle("is-flipped");
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      moveCard(-1);
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      moveCard(1);
+    } else if (e.key === "1") {
+      rateCurrent("weak");
+    } else if (e.key === "2") {
+      rateCurrent("review");
+    } else if (e.key === "3") {
+      rateCurrent("mastered");
+    } else if (e.key === "s" || e.key === "S") {
+      shuffleCards();
+    }
+  });
+
+  loadPersisted();
+  render();
+})();
