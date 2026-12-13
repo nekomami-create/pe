@@ -7,27 +7,27 @@
   <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
 
   <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">「水の官民連携（旧ウォーターPPP）」レベル3.5の位置づけと4要件</text>
-  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">令和7年度に呼称整理。コンセッション（Lv.4）の手前として管理・更新一体で導入促進</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">Lv.1〜3は包括的民間委託の段階、Lv.3.5とLv.4が「水の官民連携（旧ウォーターPPP）」</text>
 
   <!-- Step Ladder Bar -->
   <rect x="20" y="60" width="102" height="72" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
-  <text x="71" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.1</text>
-  <text x="71" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">仕様発注</text>
-  <text x="71" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">単年度委託</text>
+  <text x="71" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.1（3〜5年）</text>
+  <text x="71" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">包括的民間委託</text>
+  <text x="71" y="113" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">運転管理・点検</text>
 
   <line x1="122" y1="96" x2="132" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
 
   <rect x="136" y="60" width="102" height="72" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />
-  <text x="187" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.2</text>
-  <text x="187" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">包括的民間委託</text>
-  <text x="187" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">維持管理（複数年）</text>
+  <text x="187" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-muted)">Lv.2（3〜5年）</text>
+  <text x="187" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">包括的民間委託</text>
+  <text x="187" y="113" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">＋薬品等調達管理</text>
 
   <line x1="238" y1="96" x2="248" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
 
   <rect x="252" y="60" width="102" height="72" rx="7" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
-  <text x="303" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">Lv.3</text>
-  <text x="303" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">DBO</text>
-  <text x="303" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">設計・建設＋運営</text>
+  <text x="303" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">Lv.3（3〜5年）</text>
+  <text x="303" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">包括的民間委託</text>
+  <text x="303" y="113" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">＋小規模修繕包含</text>
 
   <line x1="354" y1="96" x2="364" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
 
@@ -35,16 +35,16 @@
   <rect x="368" y="54" width="132" height="84" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="2.2" />
   <rect x="380" y="61" width="108" height="19" rx="4" fill="var(--svg-teal)" />
   <text x="434" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">★ Lv.3.5（重点推進）</text>
-  <text x="434" y="97" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">管理・更新一体</text>
-  <text x="434" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">マネジメント方式</text>
-  <text x="434" y="128" text-anchor="middle" font-size="9.2" fill="var(--svg-muted)">料金改定・所有は官</text>
+  <text x="434" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">管理・更新一体</text>
+  <text x="434" y="111" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">マネジメント方式</text>
+  <text x="434" y="128" text-anchor="middle" font-size="9.2" fill="var(--svg-muted)">更新実施型／支援型</text>
 
   <line x1="500" y1="96" x2="510" y2="96" stroke="var(--svg-muted)" stroke-width="1.5" marker-end="url(#arr-c73)" />
 
   <rect x="514" y="60" width="106" height="72" rx="7" fill="var(--svg-amber-soft)" stroke="var(--svg-amber)" stroke-width="1.3" />
-  <text x="567" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">Lv.4</text>
-  <text x="567" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">コンセッション</text>
-  <text x="567" y="114" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">運営権付与＋利用料金</text>
+  <text x="567" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">Lv.4（15〜20年）</text>
+  <text x="567" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">コンセッション</text>
+  <text x="567" y="113" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">運営権＋料金収受</text>
 
   <!-- Lv 3.5 Four Requirements -->
   <text x="20" y="160" font-size="12.5" font-weight="700" fill="var(--svg-teal)">レベル3.5（管理・更新一体マネジメント方式）の必須4要件</text>
