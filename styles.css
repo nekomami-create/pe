@@ -1896,3 +1896,12 @@ kbd {
     min-height: 700px;
   }
 }
+
+.modal-close-btn {
+  min-width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
