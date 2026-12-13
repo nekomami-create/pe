@@ -3,6 +3,7 @@
 
   const STORAGE_KEY = "pe_water_flashcards_state_v1";
   const THEME_KEY = "pe_water_flashcards_theme_v1";
+  const PROFILE_KEY = "pe_water_flashcards_profile_v1";
 
   const cards = Array.isArray(window.PE_WATER_CARDS) ? window.PE_WATER_CARDS : [];
 
@@ -23,12 +24,15 @@
     reverseMode: false, // false: keyword->essay, true: hint->keyword
     autoAdvance: true,
     viewMode: "study",  // "study" | "list"
+    profile: "general", // "general" | "sewerage"
     orderIds: cards.map((c) => c.id),
     currentIndex: 0
   };
 
   // DOM Elements
   const el = {
+    profileGeneralBtn: document.getElementById("profileGeneralBtn"),
+    profileSewerageBtn: document.getElementById("profileSewerageBtn"),
     themeToggleBtn: document.getElementById("themeToggleBtn"),
     viewModeBtn: document.getElementById("viewModeBtn"),
     countMastered: document.getElementById("countMastered"),
@@ -70,6 +74,8 @@
     backExamRefs: document.getElementById("backExamRefs"),
     backExplanation: document.getElementById("backExplanation"),
     backAngles: document.getElementById("backAngles"),
+    backCalloutBox: document.getElementById("backCalloutBox"),
+    backCalloutTitle: document.getElementById("backCalloutTitle"),
     backBridge: document.getElementById("backBridge"),
     cardMemoInput: document.getElementById("cardMemoInput"),
     prevBtn: document.getElementById("prevBtn"),
@@ -101,6 +107,32 @@
     document.documentElement.setAttribute("data-theme", theme);
     updateThemeButton(theme);
     el.autoAdvanceChk.checked = state.autoAdvance;
+
+    const urlProfile = new URLSearchParams(window.location.search).get("profile");
+    const savedProfile = localStorage.getItem(PROFILE_KEY);
+    if (urlProfile === "general" || urlProfile === "sewerage") {
+      state.profile = urlProfile;
+    } else if (savedProfile === "general" || savedProfile === "sewerage") {
+      state.profile = savedProfile;
+    }
+    updateProfileButtons();
+  }
+
+  function updateProfileButtons() {
+    el.profileGeneralBtn.classList.toggle("active", state.profile === "general");
+    el.profileSewerageBtn.classList.toggle("active", state.profile === "sewerage");
+  }
+
+  function setProfile(profile) {
+    if (profile !== "general" && profile !== "sewerage") return;
+    state.profile = profile;
+    try {
+      localStorage.setItem(PROFILE_KEY, profile);
+    } catch (_) {
+      // Ignore storage errors
+    }
+    updateProfileButtons();
+    render();
   }
 
   function savePersisted() {
@@ -149,6 +181,7 @@
             card.category,
             card.hintPrompt,
             card.essayExplanation,
+            card.examTip,
             card.sewerageBridge,
             ...(card.essayAngles || []),
             ...(card.examRefs || [])
@@ -311,7 +344,17 @@
       el.backAngles.appendChild(chip);
     }
 
-    el.backBridge.textContent = card.sewerageBridge || "";
+    if (state.profile === "sewerage") {
+      el.backCalloutTitle.textContent = "💧 下水道技術者向けの着眼点・対比";
+      el.backCalloutBox.classList.remove("is-general");
+      el.backCalloutBox.classList.add("is-sewerage");
+      el.backBridge.textContent = card.sewerageBridge || card.examTip || "";
+    } else {
+      el.backCalloutTitle.textContent = "🎯 合格答案の着眼点（一般受験者向け）";
+      el.backCalloutBox.classList.remove("is-sewerage");
+      el.backCalloutBox.classList.add("is-general");
+      el.backBridge.textContent = card.examTip || card.sewerageBridge || "";
+    }
     el.cardMemoInput.value = state.memos[String(card.id)] || "";
 
     el.rateWeakBtn.classList.toggle("active", st === "weak");
@@ -431,6 +474,9 @@
   }
 
   // Event Listeners
+  el.profileGeneralBtn.addEventListener("click", () => setProfile("general"));
+  el.profileSewerageBtn.addEventListener("click", () => setProfile("sewerage"));
+
   el.themeToggleBtn.addEventListener("click", () => {
     const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", cur);

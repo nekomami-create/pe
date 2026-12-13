@@ -13,10 +13,14 @@
         <div class="brand-badge">PE 10-1 水道</div>
         <div>
           <h1>技術士（上下水道・上水道）論文切り口 単語カード</h1>
-          <p class="subtitle">過去問（R08〜H16）＋公式シラバス・国最新資料 キーワード78選 × 約300字 論文構成解説（下水道技術士向け）</p>
+          <p class="subtitle">過去問（R08〜H16）＋公式シラバス・国最新資料 キーワード84選 × 約300字 論文構成解説</p>
         </div>
       </div>
       <div class="header-actions">
+        <div class="profile-switch" role="group" aria-label="受験者モード切替">
+          <button id="profileGeneralBtn" class="profile-btn active" type="button" data-profile="general">👤 一般受験者</button>
+          <button id="profileSewerageBtn" class="profile-btn" type="button" data-profile="sewerage">💧 下水道技術士</button>
+        </div>
         <button id="themeToggleBtn" class="btn btn-ghost" type="button" title="ライト/ダーク切替">🌙 テーマ</button>
         <button id="viewModeBtn" class="btn btn-secondary" type="button">📋 一覧ビュー</button>
       </div>
@@ -31,7 +35,7 @@
         <div class="stat-item"><span class="dot dot-review"></span>あやふや（復習）: <strong id="countReview">0</strong></div>
         <div class="stat-item"><span class="dot dot-weak"></span>要強化（苦手）: <strong id="countWeak">0</strong></div>
         <div class="stat-item"><span class="dot dot-unseen"></span>未学習: <strong id="countUnseen">0</strong></div>
-        <div class="stat-total">全体: <strong id="countTotal">78</strong>問（表示中: <strong id="countFiltered">78</strong>問）</div>
+        <div class="stat-total">全体: <strong id="countTotal">84</strong>問（表示中: <strong id="countFiltered">84</strong>問）</div>
       </div>
       <div class="progress-bar-track" aria-hidden="true">
         <div id="barMastered" class="bar-seg bar-mastered"></div>
@@ -99,7 +103,7 @@
 
       <div id="cardStage" class="card-stage">
         <div class="stage-meta">
-          <span id="cardCounter" class="card-counter">1 / 78</span>
+          <span id="cardCounter" class="card-counter">1 / 84</span>
           <span id="cardRegimeBadge" class="badge badge-regime">現行・旧両方</span>
         </div>
 
@@ -148,8 +152,8 @@
                   <div id="backAngles" class="angles-list"></div>
                 </div>
 
-                <div class="bridge-box">
-                  <div class="section-mini-title">💧 下水道技術者向けの着眼点・対比</div>
+                <div id="backCalloutBox" class="bridge-box is-general">
+                  <div id="backCalloutTitle" class="section-mini-title">🎯 合格答案の着眼点（一般受験者向け）</div>
                   <p id="backBridge" class="bridge-text"></p>
                 </div>
 
