@@ -98,7 +98,7 @@
 
   <!-- Bottom Panel: 3 Backwash Methods -->
   <rect x="20" y="288" width="600" height="120" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
-  <text x="34" y="307" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 逆流洗浄方式の比較（水温による粘性変化＝膨張率20〜30%管理が鍵）</text>
+  <text x="34" y="307" font-size="10.8" font-weight="700" fill="var(--svg-ink)">③ 逆流洗浄方式（標準 0.6〜0.9 m/min・4〜6分／膨張率20〜30%：冬低速・夏高速）</text>
 
   <rect x="34" y="316" width="182" height="82" rx="6" fill="var(--svg-blue-soft)" />
   <text x="125" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">水単独逆洗</text>
@@ -108,13 +108,13 @@
 
   <rect x="229" y="316" width="182" height="82" rx="6" fill="var(--svg-teal-soft)" />
   <text x="320" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">表面洗浄併用逆洗（標準）</text>
-  <text x="237" y="350" font-size="9.5" fill="var(--svg-ink)">・表洗（固定/回転）＋水逆洗</text>
+  <text x="237" y="350" font-size="8.6" fill="var(--svg-ink)">・表洗(固定0.15-0.2/回転0.05-0.1m/min)</text>
   <text x="237" y="366" font-size="9.5" fill="var(--svg-ink)">・表層の泥塊・付着物を強力破砕</text>
   <text x="237" y="382" font-size="9.5" fill="var(--svg-teal)">・砂層膨張率・トラフ水平度管理</text>
 
   <rect x="424" y="316" width="182" height="82" rx="6" fill="var(--svg-green-soft)" />
   <text x="515" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-green)">空気洗浄併用逆洗</text>
-  <text x="432" y="350" font-size="9.5" fill="var(--svg-ink)">・空気攪拌で砂粒同士を擦り洗い</text>
+  <text x="432" y="350" font-size="8.8" fill="var(--svg-ink)">・空気(0.8-0.9m³/m²・min)で擦り洗い</text>
   <text x="432" y="366" font-size="9.5" fill="var(--svg-ink)">・洗浄水量を大幅節減（多層向き）</text>
   <text x="432" y="382" font-size="9.5" fill="var(--svg-amber)">・空気＋水同時時の砂流出に注意</text>
 </svg>
