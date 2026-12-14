@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="スマート水道メーターの通信構成と3大便益・計量法8年満期対応">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="スマート水道メーターの通信構成と3大便益・計量法10年延長対応">
   <defs>
     <marker id="arr-c55" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
@@ -25,7 +25,7 @@
   <text x="134" y="129" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">無線通信端末</text>
   <text x="134" y="146" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">IP68防水電池</text>
   <text x="110" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">地下ピット・過酷環境対応</text>
-  <text x="110" y="189" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">計量法：8年検定満期交換</text>
+  <text x="110" y="189" text-anchor="middle" font-size="8.8" fill="var(--svg-red)">計量法：羽根車8年／電磁・超音波10年</text>
 
   <!-- Wireless link 1 -->
   <line x1="188" y1="140" x2="246" y2="140" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-c55)" />
@@ -75,13 +75,13 @@
   <text x="362" y="241" font-size="11.5" font-weight="700" fill="var(--svg-amber)">導入課題と技術・制度的対策</text>
 
   <rect x="360" y="250" width="248" height="54" rx="6" fill="var(--svg-amber-soft)" />
-  <text x="370" y="267" font-size="10" font-weight="700" fill="var(--svg-red)">課題① 計量法8年満期交換コスト</text>
-  <text x="370" y="284" font-size="9.5" fill="var(--svg-ink)">電子部は8年超再利用・電気ガス共同検針</text>
+  <text x="370" y="267" font-size="10" font-weight="700" fill="var(--svg-red)">課題① 検定満期交換（8年→10年延長）</text>
+  <text x="370" y="284" font-size="9.5" fill="var(--svg-ink)">電磁・超音波式は10年延長／共同検針活用</text>
   <text x="370" y="300" font-size="9.5" fill="var(--svg-teal)">＋難検針地区優先導入で投資最適化</text>
 
   <rect x="360" y="310" width="248" height="43" rx="6" fill="var(--svg-blue-soft)" />
   <text x="370" y="327" font-size="10" font-weight="700" fill="var(--svg-blue)">課題② 地下ピット浸水・通信・電池</text>
-  <text x="370" y="344" font-size="9.5" fill="var(--svg-ink)">IP68防水・LPWA省電力・8年超電池保証</text>
+  <text x="370" y="344" font-size="9.5" fill="var(--svg-ink)">IP68防水・LPWA省電力・10年超電池確保</text>
 
   <rect x="360" y="359" width="248" height="39" rx="6" fill="var(--svg-red-soft)" />
   <text x="370" y="375" font-size="10" font-weight="700" fill="var(--svg-red)">課題③ 通信途絶・情報漏洩リスク</text>

@@ -14,7 +14,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
     ],
     "highFreq": true,
     "revisionNote": "",
-    "clue": "従属栄養細菌等の多寡から浄水処理・消毒・配水系全体の衛生状態の指標となる（100mLではなく1mLあたりで判定）。",
+    "clue": "標準寒天培地（36±1℃・24時間）で培養される細菌数の指標（従属栄養細菌は別途・水質管理目標設定項目）。浄水処理・消毒・配水系全体の衛生状態の指標となる（100mLではなく1mLあたりで判定）。",
     "peNote": "1mLの検水で集落数100以下。大腸菌（検出されないこと）と混同注意。配水系での滞留や消毒不備の指標となる。",
     "relatedCardId": 67
   },
@@ -33,7 +33,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
     ],
     "highFreq": true,
     "revisionNote": "平成16年改正で「大腸菌群」から「大腸菌」へ変更",
-    "clue": "糞便汚染の直接的指標であり、原水で検出された場合はクリプトスポリジウム等汚染のおそれ判断（レベル3）の根拠となる。",
+    "clue": "糞便汚染の直接的指標であり、原水で検出された場合はクリプトスポリジウム等汚染のおそれ判断（地表水以外ならレベル3、地表水ならレベル4）の根拠となる。",
     "peNote": "水道水（給水栓）では検出されないこと。原水では嫌気性芽胞菌とともにクリプトスポリジウム等対策指針の指標菌として必須。",
     "relatedCardId": 2
   },
@@ -298,7 +298,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "0.1 mg/L以下"
     ],
     "highFreq": false,
-    "revisionNote": "",
+    "revisionNote": "平成21年4月改正でシス体単独からシス体・トランス体合算へ変更",
     "clue": "テトラ・トリクロロエチレンの嫌気的微生物分解（脱塩素化）により地下水中で生成する異性体合算のVOC項目。",
     "peNote": "シス体＋トランス体の合算値で0.04 mg/L以下。揮発性が高いためエアレーション（曝気）やGACが有効。",
     "relatedCardId": 6
@@ -518,7 +518,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
     "shortName": "総トリハロメタン",
     "group": "健康",
     "subGroup": "消毒副生成物（トリハロメタン）",
-    "standard": "0.1 mg/L以下であること",
+    "standard": "クロロホルム、ジブロモクロロメタン、ブロモジクロロメタン及びブロモホルムのそれぞれの濃度の総和が0.1 mg/L以下であること",
     "shortValue": "0.1 mg/L以下",
     "distractors": [
       "0.06 mg/L以下",
@@ -640,9 +640,9 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "0.05 mg/L以下"
     ],
     "highFreq": true,
-    "revisionNote": "快適水質目標は 0.1 mg/L以下",
+    "revisionNote": "水質管理目標設定項目（目標値）は 0.1 mg/L以下",
     "clue": "PAC等のアルミ系凝集剤を使用すると、高pH・低水温時や過不足注入時に浄水中に溶出・残留して白濁の原因となる。",
-    "peNote": "超重要：水質基準は「0.2 mg/L以下」（※快適水質目標値は「0.1 mg/L以下」）。高塩基度PACやPSI選定・pH管理で出題。",
+    "peNote": "超重要：水質基準は「0.2 mg/L以下」（※水質管理目標設定項目の目標値は「0.1 mg/L以下」）。高塩基度PACやPSI選定・pH管理で出題。",
     "relatedCardId": 11
   },
   {
@@ -716,9 +716,9 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "0.2 mg/L以下"
     ],
     "highFreq": true,
-    "revisionNote": "水質管理目標設定項目（快適水質）は 0.01 mg/L以下",
+    "revisionNote": "水質管理目標設定項目（目標値）は 0.01 mg/L以下",
     "clue": "ダム底泥や深井戸の還元環境から溶出し、通常の急速砂ろ過では除去困難で配水管内付着後の黒水（黒い水）原因となる。",
-    "peNote": "超重要：水質基準は「0.05 mg/L以下」（※管内黒水障害防止の快適水質目標は「0.01 mg/L以下」）。マンガン砂・生物接触・オゾンが対策。",
+    "peNote": "超重要：水質基準は「0.05 mg/L以下」（※管内黒水障害防止の水質管理目標設定項目の目標値は「0.01 mg/L以下」）。マンガン砂・生物接触・オゾンが対策。",
     "relatedCardId": 7
   },
   {
@@ -754,10 +754,10 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "500 mg/L以下"
     ],
     "highFreq": true,
-    "revisionNote": "快適水質目標（おいしい水・スケール防止）は 10〜100 mg/L",
+    "revisionNote": "水質管理目標設定項目（目標値：おいしい水・スケール防止）は 10〜100 mg/L",
     "clue": "過剰であると石けんの泡立ち低下、ボイラー・給湯器・膜設備のスケーリング、味覚悪化を引き起こす指標。",
-    "peNote": "水質基準は「300 mg/L以下」（※快適水質目標は10〜100 mg/L）。Na200・Cl200 ＜ 硬度300 ＜ 蒸発残留物500 の順に大きくなる！",
-    "relatedCardId": 18
+    "peNote": "水質基準は「300 mg/L以下」（※水質管理目標設定項目の目標値は10〜100 mg/L）。Na200・Cl200 ＜ 硬度300 ＜ 蒸発残留物500 の順に大きくなる！",
+    "relatedCardId": null
   },
   {
     "no": 41,
@@ -773,7 +773,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "1000 mg/L以下"
     ],
     "highFreq": false,
-    "revisionNote": "快適水質目標は 30〜200 mg/L",
+    "revisionNote": "水質管理目標設定項目（目標値）は 30〜200 mg/L",
     "clue": "水を蒸発乾固した後に残る溶解性塩類・有機物等の総量であり、味覚・白粉付着の指標として用いられる。",
     "peNote": "基準値500 mg/L以下（52項目中のmg/L数値として最大）。",
     "relatedCardId": null
@@ -887,9 +887,9 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "1 mg/L以下"
     ],
     "highFreq": true,
-    "revisionNote": "平成16年に過マンガン酸カリウム消費量からTOC（3 mg/L以下）へ変更",
+    "revisionNote": "平成16年4月にKMnO4消費量（10 mg/L）からTOC 5 mg/L以下へ移行後、平成21年4月に3 mg/L以下へ強化",
     "clue": "トリハロメタン等の消毒副生成物前駆物質や管内生物膜（スライム）増殖源となる溶存有機物の包括的指標。",
-    "peNote": "基準値「3 mg/L以下」（旧基準KMnO4消費量10 mg/Lから改正）。凝集沈殿・オゾン＋BACでの有機物低減評価に使う。",
+    "peNote": "基準値「3 mg/L以下」（H16にKMnO4消費量10 mg/L→TOC 5 mg/L、H21に3 mg/Lへ強化）。凝集沈殿・オゾン＋BACでの有機物低減評価に使う。",
     "relatedCardId": 8
   },
   {
@@ -906,9 +906,9 @@ window.PE_WATER_QUALITY_STANDARDS = [
       "6.0以上8.5以下"
     ],
     "highFreq": true,
-    "revisionNote": "快適水質目標（腐食防止等）は 7.5程度（中性付近）",
+    "revisionNote": "水質管理目標設定項目（目標値：腐食防止等）は 7.5程度（中性付近）",
     "clue": "低すぎると金属管・モルタルライニングの腐食・鉛溶出を招き、高すぎると次亜塩素酸の消毒力低下や残留アルミ溶出が増す。",
-    "peNote": "5.8〜8.6が法定基準（快適水質は7.5程度）。凝集処理最適pH（6.5〜7.5）やモルタル管初期通水時のpH上昇（Card #28）で頻出。",
+    "peNote": "5.8〜8.6が法定基準（水質管理目標設定項目の目標値は7.5程度）。凝集処理最適pH（6.5〜7.5）やモルタル管初期通水時のpH上昇（Card #28）で頻出。",
     "relatedCardId": 11
   },
   {
@@ -946,7 +946,7 @@ window.PE_WATER_QUALITY_STANDARDS = [
     "highFreq": false,
     "revisionNote": "",
     "clue": "かび臭・カルキ臭・油臭・クロロフェノール臭など、機器分析だけでは捉えにくい不快臭の有無を確認する項目。",
-    "peNote": "法定基準は「異常でないこと」（※快適水質目標では臭気強度TON 3以下、かび臭物質は10 ng/L以下で別途規定）。",
+    "peNote": "法定基準は「異常でないこと」（※水質管理目標設定項目では臭気強度TON 3以下；かび臭物質のジェオスミン・2-MIBは水質基準項目No.43・44で10 ng/L以下と別途規定）。",
     "relatedCardId": 4
   },
   {

@@ -22,9 +22,9 @@
   <rect x="236" y="56" width="384" height="72" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.8" />
   <rect x="246" y="65" width="76" height="22" rx="5" fill="var(--svg-red)" />
   <text x="284" y="80" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">レベル 4</text>
-  <text x="332" y="80" font-size="12.5" font-weight="700" fill="var(--svg-red)">汚染のおそれが高い（地表水・影響あり）</text>
+  <text x="332" y="80" font-size="11.5" font-weight="700" fill="var(--svg-red)">汚染のおそれが高い（地表水＋検出歴等）</text>
   <text x="246" y="101" font-size="11" font-weight="700" fill="var(--svg-ink)">▶ 必須措置：ろ過設備（出口濁度 0.1度以下 常時維持）</text>
-  <text x="256" y="118" font-size="10.5" fill="var(--svg-muted)">※急速ろ過＋凝集／緩速ろ過／膜ろ過、または ろ過＋紫外線（単独UVは不可）</text>
+  <text x="250" y="118" font-size="9.8" fill="var(--svg-muted)">※急速ろ過＋凝集／緩速／膜ろ過（安全性向上でUV併用可・単独UV不可）</text>
 
   <!-- Arrow down to Q2 -->
   <line x1="104" y1="104" x2="104" y2="146" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c02)" />
@@ -44,7 +44,7 @@
   <text x="284" y="166" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">レベル 3</text>
   <text x="332" y="166" font-size="12.5" font-weight="700" fill="var(--svg-amber)">汚染のおそれがある（地下水等で検出）</text>
   <text x="246" y="187" font-size="11" font-weight="700" fill="var(--svg-ink)">▶ 必須措置：ろ過設備（0.1度以下） または 紫外線（UV）処理</text>
-  <text x="256" y="204" font-size="10.5" fill="var(--svg-muted)">※UV条件：95%以上水量に 10mJ/cm²以上（99.9%・3Log不活化）｜濁度≦2度・色度≦5度・UVT＞75%</text>
+  <text x="246" y="204" font-size="9.5" fill="var(--svg-muted)">※UV要件（対象水全般）：95%以上に10mJ/cm²以上(3Log)｜濁度≦2・色度≦5・UVT＞75%</text>
 
   <!-- Arrow down to Q3 -->
   <line x1="104" y1="198" x2="104" y2="238" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c02)" />
@@ -52,32 +52,33 @@
 
   <!-- Q3 -->
   <rect x="20" y="242" width="168" height="48" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.5" />
-  <text x="104" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-blue)">Q3. 周辺の環境条件</text>
-  <text x="104" y="279" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">（家畜・排水・浅井戸等）</text>
+  <text x="104" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">Q3. 被圧地下水のみか？</text>
+  <text x="104" y="279" text-anchor="middle" font-size="10" fill="var(--svg-ink)">（地表水等の混入なし）</text>
 
   <line x1="188" y1="266" x2="232" y2="266" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c02)" />
-  <text x="209" y="259" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">あり</text>
+  <text x="209" y="259" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">NO</text>
 
   <!-- Level 2 Box -->
   <rect x="236" y="236" width="384" height="54" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.5" />
   <rect x="246" y="246" width="76" height="22" rx="5" fill="var(--svg-teal)" />
   <text x="284" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">レベル 2</text>
-  <text x="332" y="261" font-size="12" font-weight="700" fill="var(--svg-teal)">当面は不検出だが汚染可能性あり</text>
-  <text x="246" y="281" font-size="10.5" fill="var(--svg-ink)">▶ 原水検査（年1回以上）：大腸菌・嫌気性芽胞菌の定期監視</text>
+  <text x="332" y="261" font-size="11.5" font-weight="700" fill="var(--svg-teal)">被圧地下水以外で指標菌未検出</text>
+  <text x="246" y="281" font-size="10.2" fill="var(--svg-ink)">▶ 原水指標菌検査（3か月に1回以上）：大腸菌・嫌気性芽胞菌を監視</text>
 
   <!-- Level 1 Path -->
   <line x1="104" y1="290" x2="104" y2="320" stroke="var(--svg-muted)" stroke-width="1.6" />
   <line x1="104" y1="320" x2="232" y2="320" stroke="var(--svg-muted)" stroke-width="1.6" marker-end="url(#arr-c02)" />
-  <text x="155" y="313" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">おそれなし</text>
+  <text x="155" y="313" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-green)">YES（被圧のみ）</text>
 
   <rect x="236" y="298" width="384" height="48" rx="8" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.5" />
   <rect x="246" y="308" width="76" height="22" rx="5" fill="var(--svg-green)" />
   <text x="284" y="323" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">レベル 1</text>
-  <text x="332" y="321" font-size="12" font-weight="700" fill="var(--svg-green)">おそれ低い（深層地下水等）</text>
-  <text x="332" y="338" font-size="10.5" fill="var(--svg-ink)">▶ 原水検査（概ね3年に1回）で継続確認</text>
+  <text x="332" y="320" font-size="11.5" font-weight="700" fill="var(--svg-green)">被圧地下水のみで指標菌未検出</text>
+  <text x="332" y="337" font-size="10" fill="var(--svg-ink)">▶ 原水検査（年1回）＋ 井戸内部点検（撮影等・3年に1回）</text>
 
   <!-- Bottom Critical Operation Bar -->
-  <rect x="20" y="358" width="600" height="48" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
-  <text x="32" y="378" font-size="11.5" font-weight="700" fill="var(--svg-blue)">運転・監視の急所（論文必記ポイント）</text>
-  <text x="32" y="396" font-size="10.5" fill="var(--svg-ink)">① 逆洗直後の初期濁度漏出を防ぐ「捨水・スロースタート」 ② 各ろ過池出口の連続濁度監視（0.1度超で警報・停止） ③ 上澄水返送時の原虫再循環対策</text>
+  <rect x="20" y="354" width="600" height="58" rx="8" fill="var(--svg-card)" stroke="var(--svg-blue)" stroke-width="1.4" />
+  <text x="32" y="372" font-size="11" font-weight="700" fill="var(--svg-blue)">運転・監視の急所（論文必記ポイント）</text>
+  <text x="32" y="389" font-size="9.5" fill="var(--svg-ink)">① 逆洗直後の初期濁度漏出を防ぐ「捨水・スロースタート」 ② 各ろ過池出口の連続濁度監視（0.1度超で警報・停止）</text>
+  <text x="32" y="404" font-size="9.5" fill="var(--svg-ink)">③ 排水・上澄水返送時の原虫再循環防止対策（返送水処理・監視）</text>
 </svg>

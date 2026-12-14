@@ -67,7 +67,7 @@
   <text x="155" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
   <text x="262" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
   <text x="372" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公的資金・公有</text>
-  <text x="477" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">公費支援対象</text>
+  <text x="477" y="211" text-anchor="middle" font-size="9" fill="var(--svg-ink)">公的/民間資金・公有</text>
   <text x="575" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">民間資金・公有</text>
 
   <!-- Row 5: Fit & Scale -->
@@ -79,7 +79,7 @@
   <text x="372" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場新設・</text>
   <text x="372" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模更新</text>
   <text x="477" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">旧ウォーターPPP</text>
-  <text x="477" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">R9以降支援要件</text>
+  <text x="477" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">下水汚水管R9要件</text>
   <text x="575" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模・広域</text>
   <text x="575" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">議会・住民合意</text>
 
@@ -89,7 +89,7 @@
   <rect x="20" y="289" width="192" height="119" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />
   <text x="116" y="308" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--svg-blue)">① VFM確保・要求水準書</text>
   <text x="30" y="328" font-size="9.5" fill="var(--svg-ink)">・小規模単独は採算難 →</text>
-  <text x="30" y="345" font-size="9.5" font-weight="700" fill="var(--svg-blue)">　広域バンドリング＋上下水道</text>
+  <text x="30" y="345" font-size="9.5" font-weight="700" fill="var(--svg-blue)">　広域バンドリング＋上下水道一体</text>
   <text x="30" y="362" font-size="9.5" fill="var(--svg-ink)">・水質・水圧・漏水率をKPI化し</text>
   <text x="30" y="379" font-size="9.5" fill="var(--svg-ink)">　民間創意工夫を引出す性能発注</text>
   <text x="30" y="397" font-size="9.5" fill="var(--svg-muted)">・適切な官民リスク分担明文化</text>

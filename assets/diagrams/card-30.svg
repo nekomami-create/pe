@@ -34,7 +34,7 @@
   <!-- Electron & Current arrows -->
   <line x1="120" y1="150" x2="218" y2="150" stroke="var(--svg-ink)" stroke-width="1.8" marker-end="url(#arr-c30-b)" />
   <text x="168" y="177" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">管内電子 e⁻ 移動 →</text>
-  <path d="M 232 166 Q 166 192 102 166" fill="none" stroke="var(--svg-red)" stroke-width="1.6" marker-end="url(#arr-c30)" />
+  <path d="M 102 166 Q 166 192 232 166" fill="none" stroke="var(--svg-red)" stroke-width="1.6" marker-end="url(#arr-c30)" />
   <text x="166" y="192" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-red)">土壌中電流</text>
 
   <text x="34" y="218" font-size="9.5" fill="var(--svg-ink)">・異種土壌接触・埋戻土不均質・異種金属接続で加速</text>

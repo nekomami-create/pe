@@ -20,8 +20,8 @@
   <!-- Axes -->
   <line x1="66" y1="262" x2="342" y2="262" stroke="var(--svg-ink)" stroke-width="1.6" marker-end="url(#arr-c03)" />
   <line x1="66" y1="262" x2="66" y2="96" stroke="var(--svg-ink)" stroke-width="1.6" marker-end="url(#arr-c03)" />
-  <text x="58" y="102" text-anchor="end" font-size="9.5" fill="var(--svg-ink)">C/C₀</text>
-  <text x="58" y="122" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">1.0</text>
+  <text x="64" y="102" text-anchor="end" font-size="9" fill="var(--svg-ink)">処理水濃度C</text>
+  <text x="58" y="122" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">C₀</text>
   <text x="58" y="264" text-anchor="end" font-size="9.5" fill="var(--svg-muted)">0</text>
   <text x="204" y="278" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">通水期間・通水倍率（Bed Volumes）</text>
 

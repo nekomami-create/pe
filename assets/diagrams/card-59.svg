@@ -55,20 +55,20 @@
   <text x="534" y="170" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">下流必要水圧・水質確保</text>
 
   <!-- Electricity routing to Battery / BCP -->
-  <path d="M 315 130 L 315 218 L 444 218" fill="none" stroke="var(--svg-green)" stroke-width="2" stroke-dasharray="4 3" />
+  <path d="M 392 118 L 408 118 L 408 218 L 444 218" fill="none" stroke="var(--svg-green)" stroke-width="2" stroke-dasharray="4 3" />
   <line x1="534" y1="188" x2="534" y2="218" stroke="var(--svg-amber)" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-c59-a)" />
 
   <rect x="32" y="204" width="218" height="66" rx="6" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.2" />
   <text x="42" y="222" font-size="10" font-weight="700" fill="var(--svg-red)">厳守：飲用水接触部の材質規制</text>
   <text x="42" y="240" font-size="9.5" fill="var(--svg-ink)">・水道法に基づく資機材材質基準</text>
-  <text x="42" y="257" font-size="9.5" font-weight="700" fill="var(--svg-teal)">　（浸出性能基準・JWWA認証適合）</text>
+  <text x="42" y="257" font-size="9.5" font-weight="700" fill="var(--svg-teal)">　（浸出性能基準適合・JWWA認証等）</text>
 
   <rect x="444" y="204" width="162" height="66" rx="6" fill="var(--svg-green-soft)" stroke="var(--svg-green)" stroke-width="1.3" />
   <text x="525" y="223" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-green)">蓄電池・所内電源</text>
   <text x="525" y="241" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">系統電力・CO2削減＋</text>
   <text x="525" y="258" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">災害停電時の自立電源</text>
 
-  <text x="348" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">発電電力</text>
+  <text x="408" y="234" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-green)">発電電力</text>
 
   <!-- Bottom 3 Key Points -->
   <rect x="20" y="292" width="192" height="114" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.3" />

@@ -76,7 +76,7 @@
   <text x="565" y="138" font-size="10" font-weight="700" fill="var(--svg-teal)">約60°</text>
   <text x="565" y="153" font-size="9.5" fill="var(--svg-ink)">自然滑落</text>
 
-  <text x="472" y="232" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">有効水面積 A' = A + Σ(板水平投影面積)</text>
+  <text x="472" y="232" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">有効沈降面積 A'≒Σ(傾斜板水平投影面積)</text>
   <text x="472" y="252" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">・沈降距離の大幅短縮 → 見かけ Q/A' を激減</text>
   <text x="472" y="270" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">・微細フロックも捕捉 ＋ 整流効果</text>
   <text x="472" y="286" text-anchor="middle" font-size="10" fill="var(--svg-amber)">注意：藻類・汚泥付着による閉塞 → 高圧洗浄必須</text>

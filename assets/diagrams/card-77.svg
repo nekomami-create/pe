@@ -44,7 +44,7 @@
 
   <!-- Foundation Bar: 9 Background Info -->
   <rect x="30" y="213" width="394" height="35" rx="5" fill="var(--svg-bg)" stroke="var(--svg-line)" />
-  <text x="227" y="229" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">主要背景情報（9項目）：給水人口・管路延長・水源種別・地形等</text>
+  <text x="227" y="229" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-ink)">主要背景情報（9項目）：給水人口・単位管延長・有収水量密度等</text>
   <text x="227" y="243" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">※ 事業規模・立地条件の前提を踏まえてPIを公平比較するための基礎データ</text>
 
   <!-- Right Panel: MIC Comparative Analysis Table -->

@@ -81,7 +81,7 @@
   <text x="405" y="196" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">小粒径 0.45〜0.7mm</text>
 
   <rect x="339" y="200" width="132" height="14" fill="var(--svg-line)" />
-  <text x="405" y="211" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">砂利（多層はガーネット可）</text>
+  <text x="405" y="211" text-anchor="middle" font-size="8.6" fill="var(--svg-ink)">支持砂利(三層は砂下にガーネット層)</text>
 
   <!-- Head loss mini graph (gentle rise) -->
   <rect x="479" y="92" width="128" height="122" rx="6" fill="var(--svg-teal-soft)" />
