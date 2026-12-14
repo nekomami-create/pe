@@ -18,21 +18,21 @@
   --mastered-soft: #dcfce7;
   --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.05);
   --radius: 14px;
-  --svg-bg: #f8fafc;
+  --svg-bg: #f6f8fb;
   --svg-card: #ffffff;
-  --svg-ink: #0f172a;
-  --svg-muted: #475569;
-  --svg-line: #cbd5e1;
-  --svg-blue: #0369a1;
-  --svg-blue-soft: #e0f2fe;
-  --svg-teal: #0f766e;
-  --svg-teal-soft: #ccfbf1;
-  --svg-amber: #b45309;
-  --svg-amber-soft: #fef3c7;
-  --svg-red: #dc2626;
-  --svg-red-soft: #fee2e2;
-  --svg-green: #15803d;
-  --svg-green-soft: #dcfce7;
+  --svg-ink: #1e293b;
+  --svg-muted: #64748b;
+  --svg-line: #d8e0ea;
+  --svg-blue: #235789;
+  --svg-blue-soft: #eef4fa;
+  --svg-teal: #1f7a7a;
+  --svg-teal-soft: #ebf6f5;
+  --svg-amber: #b4652a;
+  --svg-amber-soft: #fbf3eb;
+  --svg-red: #bd4251;
+  --svg-red-soft: #fbeef0;
+  --svg-green: #2f7758;
+  --svg-green-soft: #edf6f1;
 }
 
 [data-theme="dark"] {
@@ -54,21 +54,21 @@
   --mastered: #4ade80;
   --mastered-soft: rgba(74, 222, 128, 0.16);
   --shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.45);
-  --svg-bg: #0f172a;
-  --svg-card: #1e293b;
-  --svg-ink: #f1f5f9;
+  --svg-bg: #101722;
+  --svg-card: #182232;
+  --svg-ink: #e6edf5;
   --svg-muted: #94a3b8;
-  --svg-line: #475569;
-  --svg-blue: #38bdf8;
-  --svg-blue-soft: rgba(56, 189, 248, 0.16);
-  --svg-teal: #2dd4bf;
-  --svg-teal-soft: rgba(45, 212, 191, 0.15);
-  --svg-amber: #fbbf24;
-  --svg-amber-soft: rgba(251, 191, 36, 0.16);
-  --svg-red: #f87171;
-  --svg-red-soft: rgba(248, 113, 113, 0.16);
-  --svg-green: #4ade80;
-  --svg-green-soft: rgba(74, 222, 128, 0.16);
+  --svg-line: #314155;
+  --svg-blue: #60a0d8;
+  --svg-blue-soft: rgba(96, 160, 216, 0.14);
+  --svg-teal: #4ab2a8;
+  --svg-teal-soft: rgba(74, 178, 168, 0.14);
+  --svg-amber: #dc9757;
+  --svg-amber-soft: rgba(220, 151, 87, 0.14);
+  --svg-red: #df7783;
+  --svg-red-soft: rgba(223, 119, 131, 0.14);
+  --svg-green: #5cb38a;
+  --svg-green-soft: rgba(92, 179, 138, 0.14);
 }
 
 * {
@@ -1779,22 +1779,24 @@ kbd {
 
 .diagram-canvas {
   cursor: zoom-in;
-  border-radius: 8px;
+  border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--border);
   background: var(--svg-bg);
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.04);
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .diagram-canvas:hover {
   border-color: var(--primary);
-  box-shadow: 0 4px 12px rgba(3, 105, 161, 0.14);
+  box-shadow: 0 6px 18px rgba(35, 87, 137, 0.14);
 }
 
 .diagram-canvas svg {
   width: 100%;
   height: auto;
   display: block;
+  text-rendering: geometricPrecision;
 }
 
 .diagram-caption {
@@ -1849,6 +1851,7 @@ kbd {
   border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--svg-bg);
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.04);
   overflow: hidden;
 }
 
@@ -1857,6 +1860,22 @@ kbd {
   max-height: 68vh;
   height: auto;
   display: block;
+  text-rendering: geometricPrecision;
+}
+
+.diagram-canvas svg rect[fill="var(--svg-card)"],
+.diagram-modal-canvas svg rect[fill="var(--svg-card)"] {
+  filter: drop-shadow(0 1px 2px rgba(30, 41, 59, 0.05));
+}
+
+[data-theme="dark"] .diagram-canvas svg rect[fill="var(--svg-card)"],
+[data-theme="dark"] .diagram-modal-canvas svg rect[fill="var(--svg-card)"] {
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.28));
+}
+
+[data-theme="dark"] .diagram-canvas svg text[fill="#ffffff"],
+[data-theme="dark"] .diagram-modal-canvas svg text[fill="#ffffff"] {
+  fill: #0f172a;
 }
 
 .diagram-modal-caption {
