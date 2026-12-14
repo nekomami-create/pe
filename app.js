@@ -12,6 +12,8 @@
   const diagrams = window.PE_WATER_DIAGRAMS && typeof window.PE_WATER_DIAGRAMS === "object"
     ? window.PE_WATER_DIAGRAMS
     : {};
+  const glossary = Array.isArray(window.PE_WATER_GLOSSARY) ? window.PE_WATER_GLOSSARY : [];
+  const cardTitleById = new Map(cards.map((c) => [c.id, c.keyword]));
   const OUTLINE_PAPER_ORDER = ["必須Ⅰ", "Ⅱ-1", "Ⅱ-2", "Ⅲ"];
 
   const STATUS_LABELS = {
@@ -41,6 +43,7 @@
     profileGeneralBtn: document.getElementById("profileGeneralBtn"),
     profileSewerageBtn: document.getElementById("profileSewerageBtn"),
     themeToggleBtn: document.getElementById("themeToggleBtn"),
+    glossaryBtn: document.getElementById("glossaryBtn"),
     viewModeBtn: document.getElementById("viewModeBtn"),
     countMastered: document.getElementById("countMastered"),
     countReview: document.getElementById("countReview"),
@@ -115,6 +118,14 @@
     diagramModalCloseBtn: document.getElementById("diagramModalCloseBtn"),
     diagramModalCanvas: document.getElementById("diagramModalCanvas"),
     diagramModalCaption: document.getElementById("diagramModalCaption"),
+    glossaryModal: document.getElementById("glossaryModal"),
+    glossaryModalCloseBtn: document.getElementById("glossaryModalCloseBtn"),
+    glossarySearchInput: document.getElementById("glossarySearchInput"),
+    glossaryCategoryBar: document.getElementById("glossaryCategoryBar"),
+    glossaryAlphaBar: document.getElementById("glossaryAlphaBar"),
+    glossaryContextBtn: document.getElementById("glossaryContextBtn"),
+    glossaryCount: document.getElementById("glossaryCount"),
+    glossaryList: document.getElementById("glossaryList"),
     listView: document.getElementById("listView"),
     listGrid: document.getElementById("listGrid")
   };
@@ -769,6 +780,241 @@
     el.outlineModal.hidden = true;
   }
 
+  // --- Technical Glossary Modal ---
+  const GLOSSARY_ALPHA_GROUPS = [
+    { key: "all", label: "すべて" },
+    { key: "英数", label: "英数" },
+    { key: "あ", label: "あ", chars: "あいうえお" },
+    { key: "か", label: "か", chars: "かきくけこがぎぐげご" },
+    { key: "さ", label: "さ", chars: "さしすせそざじずぜぞ" },
+    { key: "た", label: "た", chars: "たちつてとだぢづでど" },
+    { key: "な", label: "な", chars: "なにぬねの" },
+    { key: "は", label: "は", chars: "はひふへほばびぶべぼぱぴぷぺぽ" },
+    { key: "ま", label: "ま", chars: "まみむめも" },
+    { key: "や", label: "や", chars: "やゆよ" },
+    { key: "ら", label: "ら", chars: "らりるれろ" },
+    { key: "わ", label: "わ", chars: "わをん" }
+  ];
+
+  const glossaryState = {
+    search: "",
+    category: "all",
+    alpha: "all",
+    contextOnly: false
+  };
+
+  function getCurrentCardId() {
+    const filtered = getFilteredCards();
+    if (filtered.length === 0) return null;
+    const card = filtered[state.currentIndex];
+    return card ? card.id : null;
+  }
+
+  function jumpToCard(cardId) {
+    closeGlossaryModal();
+    closeOutlineModal();
+    closeDiagramModal();
+
+    let filtered = getFilteredCards();
+    let idx = filtered.findIndex((c) => c.id === cardId);
+    if (idx === -1) {
+      state.category = "all";
+      state.paper = "all";
+      state.mastery = "all";
+      state.search = "";
+      el.paperFilter.value = "all";
+      el.masteryFilter.value = "all";
+      el.searchInput.value = "";
+      filtered = getFilteredCards();
+      idx = filtered.findIndex((c) => c.id === cardId);
+    }
+    if (idx === -1) return;
+
+    state.viewMode = "study";
+    state.currentIndex = idx;
+    setFlipped(false);
+    render();
+    el.cardStage.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function matchesGlossaryAlpha(item, alphaKey) {
+    if (alphaKey === "all") return true;
+    if (alphaKey === "英数") {
+      return /^[A-Za-z0-9]/.test(item.term || "") || /^[a-z0-9]/i.test(item.reading || "");
+    }
+    const group = GLOSSARY_ALPHA_GROUPS.find((g) => g.key === alphaKey);
+    if (!group || !group.chars) return true;
+    const first = (item.reading || "").trim().charAt(0);
+    return group.chars.includes(first);
+  }
+
+  function renderGlossaryCategories() {
+    const counts = {};
+    for (const g of glossary) {
+      counts[g.category] = (counts[g.category] || 0) + 1;
+    }
+    const cats = ["all", ...Object.keys(counts)];
+    el.glossaryCategoryBar.innerHTML = "";
+    for (const cat of cats) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn" + (glossaryState.category === cat ? " active" : "");
+      const cnt = cat === "all" ? glossary.length : counts[cat];
+      btn.textContent = `${cat === "all" ? "すべて" : cat} (${cnt})`;
+      btn.addEventListener("click", () => {
+        glossaryState.category = cat;
+        renderGlossaryCategories();
+        renderGlossaryList();
+      });
+      el.glossaryCategoryBar.appendChild(btn);
+    }
+  }
+
+  function renderGlossaryAlphaBar() {
+    el.glossaryAlphaBar.innerHTML = "";
+    for (const grp of GLOSSARY_ALPHA_GROUPS) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "glossary-alpha-btn" + (glossaryState.alpha === grp.key ? " active" : "");
+      btn.textContent = grp.label;
+      btn.addEventListener("click", () => {
+        glossaryState.alpha = grp.key;
+        renderGlossaryAlphaBar();
+        renderGlossaryList();
+      });
+      el.glossaryAlphaBar.appendChild(btn);
+    }
+  }
+
+  function renderGlossaryList() {
+    const q = glossaryState.search.trim().toLowerCase();
+    const curId = getCurrentCardId();
+
+    el.glossaryContextBtn.classList.toggle("active", glossaryState.contextOnly);
+    el.glossaryContextBtn.disabled = curId === null;
+
+    const items = glossary.filter((item) => {
+      if (glossaryState.contextOnly && curId !== null) {
+        if (!Array.isArray(item.relatedCards) || !item.relatedCards.includes(curId)) return false;
+      }
+      if (glossaryState.category !== "all" && item.category !== glossaryState.category) return false;
+      if (!matchesGlossaryAlpha(item, glossaryState.alpha)) return false;
+      if (q) {
+        const hay = `${item.term} ${item.reading} ${item.en || ""} ${item.shortDef} ${item.detail} ${item.keyNumbers || ""}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    el.glossaryCount.textContent = `${items.length} / ${glossary.length} 語`;
+    el.glossaryList.innerHTML = "";
+
+    if (items.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "glossary-empty";
+      empty.textContent = "一致する用語が見つかりません。検索語やフィルタを緩めてお試しください。";
+      el.glossaryList.appendChild(empty);
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    for (const item of items) {
+      const cardEl = document.createElement("article");
+      cardEl.className = "glossary-item";
+
+      const head = document.createElement("div");
+      head.className = "glossary-item-head";
+
+      const titleWrap = document.createElement("div");
+      titleWrap.className = "glossary-title-wrap";
+      const termEl = document.createElement("h3");
+      termEl.className = "glossary-term";
+      termEl.textContent = item.term;
+      titleWrap.appendChild(termEl);
+
+      const metaSub = document.createElement("span");
+      metaSub.className = "glossary-reading";
+      metaSub.textContent = item.en ? `${item.reading} ／ ${item.en}` : item.reading;
+      titleWrap.appendChild(metaSub);
+
+      const catBadge = document.createElement("span");
+      catBadge.className = "badge badge-cat";
+      catBadge.textContent = item.category;
+
+      head.appendChild(titleWrap);
+      head.appendChild(catBadge);
+      cardEl.appendChild(head);
+
+      const shortEl = document.createElement("p");
+      shortEl.className = "glossary-short";
+      shortEl.textContent = item.shortDef;
+      cardEl.appendChild(shortEl);
+
+      const detailEl = document.createElement("p");
+      detailEl.className = "glossary-detail";
+      detailEl.textContent = item.detail;
+      cardEl.appendChild(detailEl);
+
+      const foot = document.createElement("div");
+      foot.className = "glossary-item-foot";
+
+      if (item.keyNumbers) {
+        const numBadge = document.createElement("span");
+        numBadge.className = "glossary-numbers";
+        numBadge.textContent = `🔢 ${item.keyNumbers}`;
+        foot.appendChild(numBadge);
+      }
+
+      if (Array.isArray(item.relatedCards) && item.relatedCards.length > 0) {
+        const linksWrap = document.createElement("div");
+        linksWrap.className = "glossary-card-links";
+        for (const cid of item.relatedCards) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "glossary-card-pill" + (cid === curId ? " is-current" : "");
+          btn.title = cardTitleById.get(cid) || `Card #${cid}`;
+          btn.textContent = `Card #${cid}`;
+          btn.addEventListener("click", () => jumpToCard(cid));
+          linksWrap.appendChild(btn);
+        }
+        foot.appendChild(linksWrap);
+      }
+
+      if (foot.childElementCount > 0) {
+        cardEl.appendChild(foot);
+      }
+      frag.appendChild(cardEl);
+    }
+    el.glossaryList.appendChild(frag);
+  }
+
+  function openGlossaryModal(contextOnly = false) {
+    glossaryState.contextOnly = Boolean(contextOnly);
+    renderGlossaryCategories();
+    renderGlossaryAlphaBar();
+    renderGlossaryList();
+    el.glossaryModal.hidden = false;
+    setTimeout(() => el.glossarySearchInput.focus(), 20);
+  }
+
+  function closeGlossaryModal() {
+    el.glossaryModal.hidden = true;
+  }
+
+  el.glossaryBtn.addEventListener("click", () => openGlossaryModal(false));
+  el.glossaryModalCloseBtn.addEventListener("click", closeGlossaryModal);
+  el.glossaryModal.addEventListener("click", (e) => {
+    if (e.target === el.glossaryModal) closeGlossaryModal();
+  });
+  el.glossarySearchInput.addEventListener("input", (e) => {
+    glossaryState.search = e.target.value;
+    renderGlossaryList();
+  });
+  el.glossaryContextBtn.addEventListener("click", () => {
+    glossaryState.contextOnly = !glossaryState.contextOnly;
+    renderGlossaryList();
+  });
+
   el.flipBtn.addEventListener("click", () => {
     el.flashcard.classList.toggle("is-flipped");
   });
@@ -848,6 +1094,13 @@
       }
       return;
     }
+    if (!el.glossaryModal.hidden) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeGlossaryModal();
+      }
+      return;
+    }
     if (!el.outlineModal.hidden) {
       if (e.key === "Escape") {
         e.preventDefault();
@@ -879,6 +1132,8 @@
       rateCurrent("mastered");
     } else if (e.key === "o" || e.key === "O") {
       openOutlineModal();
+    } else if (e.key === "d" || e.key === "D") {
+      openGlossaryModal(false);
     } else if (e.key === "s" || e.key === "S") {
       shuffleCards();
     }

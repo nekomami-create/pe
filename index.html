@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>技術士（上下水道・水道）論文切り口 単語カードクイズ</title>
-  <link rel="stylesheet" href="styles.css?v=20261214c">
+  <link rel="stylesheet" href="styles.css?v=20261214f">
 </head>
 <body>
   <header class="app-header">
@@ -23,6 +23,7 @@
         </div>
         <a href="guide.html" class="btn btn-ghost">📝 論文構成ガイド</a>
         <a href="water_quality.html" class="btn btn-ghost">🧪 水質基準クイズ</a>
+        <button id="glossaryBtn" class="btn btn-ghost" type="button" title="ショートカット: D">📖 用語辞典</button>
         <button id="themeToggleBtn" class="btn btn-ghost" type="button" title="ライト/ダーク切替">🌙 テーマ</button>
         <button id="viewModeBtn" class="btn btn-secondary" type="button">📋 一覧ビュー</button>
       </div>
@@ -211,7 +212,7 @@
         </div>
 
         <p class="shortcut-hint">
-          ショートカット: <kbd>Space</kbd> 裏返す / <kbd>←</kbd><kbd>→</kbd> 前後移動 / <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 習熟度評価 / <kbd>O</kbd> 骨子表示 / <kbd>S</kbd> シャッフル
+          ショートカット: <kbd>Space</kbd> 裏返す / <kbd>←</kbd><kbd>→</kbd> 前後移動 / <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 習熟度評価 / <kbd>O</kbd> 骨子表示 / <kbd>D</kbd> 用語辞典 / <kbd>S</kbd> シャッフル
         </p>
       </div>
     </section>
@@ -269,9 +270,41 @@
     </div>
   </div>
 
+  <!-- Glossary Modal -->
+  <div id="glossaryModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="glossaryModalTitle">
+    <div class="modal-dialog modal-dialog-wide glossary-modal-dialog card-surface">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-chars">辞典・220語超</span>
+          <h2 id="glossaryModalTitle" class="modal-title">水道・技術士 専門用語辞典</h2>
+        </div>
+        <button id="glossaryModalCloseBtn" class="btn btn-secondary btn-sm modal-close-btn" type="button" aria-label="閉じる" title="閉じる">×</button>
+      </div>
+      <div class="glossary-controls">
+        <div class="glossary-search-row">
+          <div class="search-box">
+            <input id="glossarySearchInput" type="search" placeholder="用語・読み（ひらがな）・英語略称・数値で検索（例: CT値, ALT, 0.15, 逆洗）..." autocomplete="off">
+          </div>
+          <button id="glossaryContextBtn" class="btn btn-outline btn-sm" type="button" title="現在表示中のカードに関連する用語のみ表示">📌 今のカード関連のみ</button>
+          <span id="glossaryCount" class="badge badge-cat">0 語</span>
+        </div>
+        <div id="glossaryCategoryBar" class="category-chips glossary-cat-bar" role="group" aria-label="用語カテゴリ"></div>
+        <div id="glossaryAlphaBar" class="glossary-alpha-bar" role="group" aria-label="50音・英数索引"></div>
+      </div>
+      <div class="modal-body glossary-body">
+        <div id="glossaryList" class="glossary-list"></div>
+      </div>
+      <div class="modal-footer">
+        <span class="modal-esc-hint">用語内の <strong>Card #</strong> バッジをクリックすると該当カードへジャンプします</span>
+        <span class="modal-esc-hint"><kbd>Esc</kbd> で閉じる</span>
+      </div>
+    </div>
+  </div>
+
   <script src="data/cards.js?v=20261214e"></script>
   <script src="data/outlines.js?v=20261214e"></script>
   <script src="data/diagrams.js?v=20261214e"></script>
-  <script src="app.js?v=20261214b"></script>
+  <script src="data/glossary.js?v=20261214f"></script>
+  <script src="app.js?v=20261214f"></script>
 </body>
 </html>

@@ -1924,3 +1924,201 @@ kbd {
   line-height: 1;
   flex-shrink: 0;
 }
+
+/* Dictionary-grade Technical Glossary Modal */
+.glossary-modal-dialog {
+  width: min(1080px, 96vw);
+  height: min(88vh, 860px);
+}
+
+.glossary-controls {
+  padding: 0.75rem 1.25rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-alt);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+
+.glossary-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.glossary-search-row .search-box {
+  flex: 1;
+  min-width: 230px;
+}
+
+#glossaryContextBtn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.glossary-cat-bar {
+  gap: 0.35rem;
+}
+
+.glossary-cat-bar .chip-btn {
+  padding: 0.22rem 0.62rem;
+  font-size: 0.76rem;
+}
+
+.glossary-alpha-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+
+.glossary-alpha-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  border-radius: 6px;
+  padding: 0.16rem 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s ease;
+}
+
+.glossary-alpha-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.glossary-alpha-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.glossary-body {
+  padding: 0.85rem 1.25rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.glossary-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+  gap: 0.75rem;
+}
+
+.glossary-item {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.glossary-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.glossary-title-wrap {
+  min-width: 0;
+}
+
+.glossary-term {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.35;
+}
+
+.glossary-reading {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 0.08rem;
+}
+
+.glossary-short {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.glossary-detail {
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.52;
+  color: var(--text-muted);
+}
+
+.glossary-item-foot {
+  margin-top: auto;
+  padding-top: 0.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.glossary-numbers {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.14rem 0.5rem;
+  border-radius: 6px;
+}
+
+.glossary-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.glossary-card-pill {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary);
+  border-radius: 999px;
+  padding: 0.12rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s ease;
+}
+
+.glossary-card-pill:hover,
+.glossary-card-pill.is-current {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.glossary-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .glossary-list {
+    grid-template-columns: 1fr;
+  }
+  .glossary-controls,
+  .glossary-body {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+}
