@@ -107,7 +107,7 @@
   <rect x="434" y="295" width="172" height="98" rx="6" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.2" />
   <text x="520" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-teal)">リスク備え：渇水・ピーク</text>
   <text x="442" y="331" font-size="9.5" fill="var(--svg-ink)">・配水池の有効調整容量</text>
-  <text x="442" y="347" font-size="9.5" fill="var(--svg-ink)">　（12h分以上）の確保</text>
+  <text x="442" y="347" font-size="9.5" fill="var(--svg-ink)">　（12h分標準）の確保</text>
   <text x="442" y="365" font-size="9.5" fill="var(--svg-ink)">・連絡管による近隣融通</text>
   <text x="442" y="382" font-size="9.5" fill="var(--svg-ink)">・管網再編と追加塩素</text>
 </svg>

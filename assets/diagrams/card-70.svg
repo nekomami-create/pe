@@ -23,7 +23,7 @@
   <text x="304" y="109" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">設計思想転換</text>
 
   <rect x="352" y="56" width="268" height="66" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.8" />
-  <text x="486" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">新：2024年版（持続可能・再構築型）</text>
+  <text x="486" y="76" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--svg-teal)">新：2024年版(2025.3発行・再構築型)</text>
   <text x="486" y="95" text-anchor="middle" font-size="9.8" font-weight="700" fill="var(--svg-ink)">・需要減を見据えたLCC・再構築重視</text>
   <text x="486" y="112" text-anchor="middle" font-size="9.8" fill="var(--svg-ink)">・複合災害・脱炭素・DXを標準実装</text>
 

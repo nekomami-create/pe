@@ -101,7 +101,7 @@
   <text x="125" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-red)">豪雨・高濁度時</text>
   <text x="44" y="310" font-size="9.5" fill="var(--svg-ink)">・荷電中和不足による濁質漏出</text>
   <text x="44" y="326" font-size="9.5" fill="var(--svg-ink)">・対策：ジャーテスト即応増注</text>
-  <text x="44" y="342" font-size="9.5" fill="var(--svg-ink)">・PSI併用／前塩素・排泥強化</text>
+  <text x="44" y="342" font-size="9.5" fill="var(--svg-ink)">・凝集剤増量・アルカリ剤・PSI</text>
 
   <rect x="229" y="274" width="182" height="86" rx="6" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.1" />
   <text x="320" y="292" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-blue)">冬季・低水温・低濁度</text>

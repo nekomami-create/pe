@@ -13,15 +13,15 @@
   <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
 
   <!-- Header -->
-  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">浄水処理対応困難物質・突発的水質汚染事故の防衛フロー</text>
-  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">農薬・油類・シアン等の突発流出に対し「早期検知」「取水遮断・貯留」「流域連携」で健康被害を阻止</text>
+  <text x="20" y="28" font-size="13.5" font-weight="700" fill="var(--svg-ink)">浄水処理対応困難物質（前駆物質）と突発的水質汚染事故防衛</text>
+  <text x="20" y="45" font-size="10" fill="var(--svg-muted)">塩素等で基準項目を高率生成する物質(H27指定:HMT等)や農薬・油・シアンの突発流出を検知・遮断</text>
 
   <!-- River / Upstream Incident Box -->
   <rect x="20" y="60" width="144" height="104" rx="8" fill="var(--svg-red-soft)" stroke="var(--svg-red)" stroke-width="1.5" />
   <rect x="28" y="68" width="128" height="22" rx="4" fill="var(--svg-red)" />
   <text x="92" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">上流での汚染事故</text>
-  <text x="28" y="106" font-size="9.5" fill="var(--svg-ink)">・農薬・油類・化学物質</text>
-  <text x="28" y="123" font-size="9.5" fill="var(--svg-ink)">・工場排水・道路事故</text>
+  <text x="28" y="106" font-size="9.2" fill="var(--svg-ink)">・対応困難物質(HMT等)＋</text>
+  <text x="28" y="123" font-size="9.2" fill="var(--svg-ink)">　農薬・油類・シアン等流出</text>
   <text x="28" y="140" font-size="9.5" font-weight="700" fill="var(--svg-red)">▶ 到達時間を評価</text>
   <text x="28" y="156" font-size="9.5" fill="var(--svg-muted)">（流下速度・距離から算出）</text>
 

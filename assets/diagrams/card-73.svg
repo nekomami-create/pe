@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水の官民連携（旧ウォーターPPP）レベル3.5の位置づけと4要件">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="水の官民連携（ウォーターPPP）レベル3.5の位置づけと4要件">
   <defs>
     <marker id="arr-c73" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-muted)" />
@@ -6,8 +6,8 @@
   </defs>
   <rect x="0" y="0" width="640" height="420" rx="10" fill="var(--svg-bg)" />
 
-  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">「水の官民連携（旧ウォーターPPP）」レベル3.5の位置づけと4要件</text>
-  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">Lv.1〜3は包括的民間委託の段階、Lv.3.5とLv.4が「水の官民連携（旧ウォーターPPP）」</text>
+  <text x="20" y="28" font-size="14" font-weight="700" fill="var(--svg-ink)">「水の官民連携（ウォーターPPP）」レベル3.5の位置づけと4要件</text>
+  <text x="20" y="45" font-size="11" fill="var(--svg-muted)">Lv.1〜3は包括的民間委託の段階、Lv.3.5とLv.4が「水の官民連携（ウォーターPPP）」</text>
 
   <!-- Step Ladder Bar -->
   <rect x="20" y="60" width="102" height="72" rx="7" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.2" />

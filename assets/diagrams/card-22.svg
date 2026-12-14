@@ -79,13 +79,13 @@
 
   <!-- Bottom Section: Efficiency Improvement & Risks -->
   <rect x="20" y="280" width="600" height="126" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />
-  <text x="34" y="300" font-size="11.5" font-weight="700" fill="var(--svg-ink)">② 濃縮・脱水効率の低下要因と改善策（藻類・高濁度変動・無毒性配慮）</text>
+  <text x="34" y="300" font-size="11" font-weight="700" fill="var(--svg-ink)">② 濃縮・脱水効率の低下要因と改善策（低濁度ALT比上昇・藻類・高濁度時量増）</text>
 
   <rect x="34" y="310" width="182" height="84" rx="6" fill="var(--svg-amber-soft)" />
   <text x="125" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-amber)">原水変動による比抵抗上昇</text>
-  <text x="42" y="345" font-size="9.5" fill="var(--svg-ink)">・高濁度や藻類・有機物増で</text>
-  <text x="42" y="360" font-size="9.5" fill="var(--svg-ink)">　親水性が増し脱水性急落</text>
-  <text x="42" y="376" font-size="9.5" fill="var(--svg-red)">・凝集剤過多も脱水阻害要因</text>
+  <text x="42" y="345" font-size="9.5" fill="var(--svg-ink)">・低濁度(ALT比高)や藻類で</text>
+  <text x="42" y="360" font-size="9.5" fill="var(--svg-ink)">　親水性増→比抵抗上昇</text>
+  <text x="42" y="376" font-size="9.3" fill="var(--svg-red)">・高濁度期は発生量急増で逼迫</text>
 
   <rect x="229" y="310" width="182" height="84" rx="6" fill="var(--svg-teal-soft)" />
   <text x="320" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">薬注・脱水機最適化</text>

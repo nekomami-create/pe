@@ -25,7 +25,7 @@
   <text x="134" y="129" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">無線通信端末</text>
   <text x="134" y="146" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">IP68防水電池</text>
   <text x="110" y="172" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">地下ピット・過酷環境対応</text>
-  <text x="110" y="189" text-anchor="middle" font-size="8.8" fill="var(--svg-red)">計量法：羽根車8年／電磁・超音波10年</text>
+  <text x="110" y="189" text-anchor="middle" font-size="8.4" fill="var(--svg-red)">計量法：羽根8年/電磁等10年(予定)</text>
 
   <!-- Wireless link 1 -->
   <line x1="188" y1="140" x2="246" y2="140" stroke="var(--svg-teal)" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-c55)" />
@@ -75,8 +75,8 @@
   <text x="362" y="241" font-size="11.5" font-weight="700" fill="var(--svg-amber)">導入課題と技術・制度的対策</text>
 
   <rect x="360" y="250" width="248" height="54" rx="6" fill="var(--svg-amber-soft)" />
-  <text x="370" y="267" font-size="10" font-weight="700" fill="var(--svg-red)">課題① 検定満期交換（8年→10年延長）</text>
-  <text x="370" y="284" font-size="9.5" fill="var(--svg-ink)">電磁・超音波式は10年延長／共同検針活用</text>
+  <text x="370" y="267" font-size="9.8" font-weight="700" fill="var(--svg-red)">課題① 検定満期（10年延長予定）</text>
+  <text x="370" y="284" font-size="9.2" fill="var(--svg-ink)">2026.12施行予定(電磁・超音波)／共同検針</text>
   <text x="370" y="300" font-size="9.5" fill="var(--svg-teal)">＋難検針地区優先導入で投資最適化</text>
 
   <rect x="360" y="310" width="248" height="43" rx="6" fill="var(--svg-blue-soft)" />

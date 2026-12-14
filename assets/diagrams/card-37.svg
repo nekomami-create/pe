@@ -32,7 +32,7 @@
 
   <!-- Labels in Headspace -->
   <text x="203" y="130" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-amber)">気相部（高湿度・揮発塩素ガス環境）</text>
-  <text x="203" y="147" text-anchor="middle" font-size="9.5" fill="var(--svg-red)">・塩素気相塩害＋中性化（pH低下→鉄筋腐食・剥落）</text>
+  <text x="203" y="147" text-anchor="middle" font-size="9.2" fill="var(--svg-red)">・塩素による化学的侵食＋中性化（鉄筋腐食）</text>
   <text x="203" y="163" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">・かぶり不足やひび割れから劣化が加速</text>
 
   <!-- Crack & Spalling symbol -->
@@ -69,7 +69,7 @@
   <text x="394" y="225" font-size="9.5" fill="var(--svg-ink)">・断面修復工法（はつり＋防錆＋充填）</text>
   <text x="394" y="241" font-size="9.5" fill="var(--svg-ink)">・表面被覆・ライニング（塩素遮断・水密）</text>
   <text x="394" y="257" font-size="9.5" fill="var(--svg-ink)">・電気防食・ひび割れ注入（進行抑制）</text>
-  <text x="394" y="274" font-size="9.5" fill="var(--svg-muted)">※接水材料は浸出性能基準適合品を使用</text>
+  <text x="394" y="274" font-size="9.2" fill="var(--svg-muted)">※接水部は施設基準省令第1条浸出基準適合品</text>
 
   <!-- Bottom Panel: Statutory Lifecycle -->
   <rect x="20" y="308" width="600" height="98" rx="8" fill="var(--svg-card)" stroke="var(--svg-line)" stroke-width="1.3" />

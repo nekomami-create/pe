@@ -11,7 +11,7 @@
 
   <!-- Title -->
   <text x="20" y="27" font-size="14" font-weight="700" fill="var(--svg-ink)">都道府県の広域化推進プランと「水道の基盤強化基本方針」</text>
-  <text x="20" y="44" font-size="10.5" fill="var(--svg-muted)">改正水道法に基づき、国の基本方針の下で都道府県が協議会を通じて地域ごとの多様な広域連携を設計</text>
+  <text x="20" y="44" font-size="10.2" fill="var(--svg-muted)">法第5条の2〜4（基本方針・基盤強化計画・協議会）と通知に基づく広域化推進プランの連携体制</text>
 
   <!-- Top Governance Flow -->
   <rect x="20" y="56" width="180" height="92" rx="8" fill="var(--svg-blue-soft)" stroke="var(--svg-blue)" stroke-width="1.4" />
@@ -19,15 +19,15 @@
   <text x="110" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">国（国土交通省）</text>
   <text x="110" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">水道の基盤強化に関する</text>
   <text x="110" y="119" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-blue)">「基本的な方針」</text>
-  <text x="110" y="137" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">改正水道法・全国目標を提示</text>
+  <text x="110" y="137" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">水道法第5条の2・全国目標</text>
 
   <line x1="200" y1="102" x2="222" y2="102" stroke="var(--svg-blue)" stroke-width="2.2" marker-end="url(#arr-c76)" />
 
   <rect x="226" y="56" width="194" height="92" rx="8" fill="var(--svg-teal-soft)" stroke="var(--svg-teal)" stroke-width="1.6" />
   <rect x="236" y="64" width="174" height="22" rx="4" fill="var(--svg-teal)" />
   <text x="323" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">都道府県（調整・計画主体）</text>
-  <text x="323" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-teal)">広域連携推進協議会</text>
-  <text x="323" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">『広域化推進プラン』策定</text>
+  <text x="323" y="103" text-anchor="middle" font-size="9" font-weight="700" fill="var(--svg-teal)">広域的連携等推進協議会(法5条の4)</text>
+  <text x="323" y="119" text-anchor="middle" font-size="8.6" font-weight="700" fill="var(--svg-ink)">基盤強化計画(法5条の3)／推進プラン(通知)</text>
   <text x="323" y="137" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">構成団体の利害調整・工程表</text>
 
   <line x1="420" y1="102" x2="442" y2="102" stroke="var(--svg-teal)" stroke-width="2.2" marker-end="url(#arr-c76-t)" />

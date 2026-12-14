@@ -78,7 +78,7 @@
   <text x="262" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-muted)">短期で更新分離</text>
   <text x="372" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">浄水場新設・</text>
   <text x="372" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模更新</text>
-  <text x="477" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">旧ウォーターPPP</text>
+  <text x="477" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--svg-teal)">ウォーターPPP</text>
   <text x="477" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">下水汚水管R9要件</text>
   <text x="575" y="238" text-anchor="middle" font-size="9.5" fill="var(--svg-ink)">大規模・広域</text>
   <text x="575" y="255" text-anchor="middle" font-size="9.5" fill="var(--svg-amber)">議会・住民合意</text>
