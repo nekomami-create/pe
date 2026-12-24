@@ -26,3 +26,7 @@ GitHub リポジトリの **Settings → Pages** から以下を設定すると�
 
 - **Source**: `Deploy from a branch`
 - **Branch**: `main` / `/ (root)`
+
+## ライセンス
+
+MIT License（[LICENSE](LICENSE)）。自由に使ってかまいません。
